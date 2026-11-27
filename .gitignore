@@ -1,0 +1,5 @@
+.env
+.venv/
+.omx/
+__pycache__/
+.ipynb_checkpoints/
