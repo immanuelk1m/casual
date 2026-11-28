@@ -40,7 +40,7 @@ COLUMNS = [
     "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct",
 ]
 EXTRA = [  # added 2026-11-27 (docs/issue_copper.md)
-    # release-dated actuals (dt = official release day); new twins start 2022-12 reference periods
+    # release-dated actuals (dt = official release day); new twins start 2019-10 reference periods (2026-11-28 backfill)
     *(f"{c}__release_actual" for c in [
         "Com_ICSG_Cu_refined_balance", "Com_ICSG_Cu_stock_change", "Com_ICSG_Cu_refined_usage",
         "Com_Copper_Import_China", "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct",
