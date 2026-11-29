@@ -1,0 +1,49 @@
+# /// script
+# dependencies = ["pandas", "pyarrow", "psycopg[binary]"]
+# ///
+"""Rebuild db/corn.parquet from the local `commodity` DB (same rules as build_copper_parquet.py).
+Run: uv run db/build_corn_parquet.py [out.parquet]
+"""
+from build_copper_parquet import build
+
+COLUMNS = [
+    # original 26 exogenous columns (order kept)
+    "fed_h10_nominal_broad_dollar_index_daily",
+    "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales",
+    "Com_EPU_Gpr_Daily_Gprd", "Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level",
+    "Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel", "Com_WorldBank_CMO_Monthly_Price_WheatUsSrw",
+    "Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Change_From_Previous_Release",
+    "Com_WorldBank_CMO_Monthly_Price_Soybeans", "Com_Conab_Brazil_Corn_Production_Estimate_Million_Tonnes",
+    "Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level",
+    "Com_USDA_WASDE_World_Corn_Ending_Stocks_Latest_Projected_Level",
+    "Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day",
+    "Com_USDA_NASS_QuickStats_Corn_June_Acreage_Acres", "Com_USDA_NASS_Quickstats_CORN_GRAIN_STOCKS_Measured_IN_BU",
+    "Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week",
+    "Com_USDA_NASS_Quickstats_CORN_Progress_Measured_IN_PCT_Planted",
+    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_United_States_Corn_Production",
+    "Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level",
+    "Com_USDA_NASS_QuickStats_CORN_FOR_FUEL_ALCOHOL_USAGE_MEASURED_IN_BU",
+    "Com_USDA_NASS_QuickStats_Corn_Grain_Sales_Pct_Of_Marketing_Year",
+    "Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Fuel_Ethanol_Thousand_Barrels",
+    "nass_weekly_crop_progress_corn_harvested_18_states_pct", "Com_USDA_NASS_Prospective_Plantings_CORN_ACRES_Planted",
+    "Com_MDIC_ComexStat_Brazil_Corn_Exports_Million_Tonnes",
+    "Com_USDA_WASDE_World_Corn_Production_Latest_Projected_Level",
+    "conab_weekly_brazil_safrinha_corn_planting_progress_pct",
+]
+EXTRA = [  # added 2026-11-28 (docs/issue_corn.md): answer-sheet variables with >=10 rows missing from parquet
+    "Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level",
+    "Com_EC_Cereals_Exports_And_Imports_Data_Customs_Surveillance_Imports_Maize",
+    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_United_States_Corn_Domestic_Consumption",
+    "Com_USDA_NASS_QuickStats_CORN_CONDITION_MEASURED_IN_PCT_GOOD_EXCELLENT",
+    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_China_Corn_Imports",
+    "Com_NASS_Crop_Progress_Corn_Condition_18_States_Good_Excellent_Pct",
+    "Com_WorldBank_CMO_Monthly_Index_Energy",
+    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_World_Corn_Domestic_Consumption",
+    "Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury",
+    "Com_CME_Group_Corn_Open_Interest",
+    "Com_CFTC_Commitments_Of_Traders_Legacy_Report_CORN_Chicago_BOARD_OF_TRADE_Commercial_Long_Positions_All",
+    # no __release_actual / __release_forecast twins exist in the DB for corn variables yet
+]
+
+if __name__ == "__main__":
+    build("corn", COLUMNS + [c for c in EXTRA if c not in COLUMNS])
