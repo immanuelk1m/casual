@@ -1,0 +1,1 @@
+{"type":"object","additionalProperties":false,"required":["results"],"properties":{"results":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["row","target_col","reason"],"properties":{"row":{"type":"integer"},"target_col":{"type":"string"},"reason":{"type":"string"}}}}}}

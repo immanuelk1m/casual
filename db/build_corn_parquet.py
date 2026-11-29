@@ -42,8 +42,14 @@ EXTRA = [  # added 2026-11-28 (docs/issue_corn.md): answer-sheet variables with 
     "Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury",
     "Com_CME_Group_Corn_Open_Interest",
     "Com_CFTC_Commitments_Of_Traders_Legacy_Report_CORN_Chicago_BOARD_OF_TRADE_Commercial_Long_Positions_All",
-    # no __release_actual / __release_forecast twins exist in the DB for corn variables yet
+    # round 5 (2026-11-29): World Bank monthly soybean price rows -> daily cash index; FAS net sales with actual release dates
+    "Com_Barchart_Cash_National_Soybean_Index",
+    "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual",
+    # round 5 remap targets (codex, docs/issue_corn.md 5차)
+    "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Total_Commitments",
+    "Com_USDA_FAS_ESR_401_Standard_AccumulatedExport_MT", "Com_USDA_FAS_ESR_401_Standard_NextYearOutstandingSales_MT",
+    "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel", "Com_Barchart_Cash_Soft_Red_Wheat_Index",
 ]
 
 if __name__ == "__main__":
-    build("corn", COLUMNS + [c for c in EXTRA if c not in COLUMNS])
+    build("corn", COLUMNS + [c for c in EXTRA if c not in COLUMNS], fronts=("wheat",))  # wheat_front: CBOT SRW wheat
