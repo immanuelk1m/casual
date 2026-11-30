@@ -1,0 +1,285 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-07-01",
+      "release_dt": "2023-07-20",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-08-01",
+      "release_dt": "2023-08-23",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-09-01",
+      "release_dt": "2023-09-21",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-10-23",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2023-11-22",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2023-12-20",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Com_Eurostat_Euro_Area_Consumer_Confidence_Indicator",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-01-23",
+      "evidence_url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/download-business-and-consumer-survey-data/press-releases_en",
+      "tier": "official_page",
+      "note": "DG ECFIN 유로지역 소비자신뢰 속보."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2022-08-01",
+      "release_dt": "2022-08-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/documents/2995521/14675409/2-31082022-AP-EN.pdf/e4217618-3fbe-4f54-2a3a-21c72be44c53",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 9.1%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2022-09-01",
+      "release_dt": "2022-09-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/documents/2995521/14698140/2-30092022-AP-EN.pdf",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 10.0%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2022-10-01",
+      "release_dt": "2022-10-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-31102022-AP",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 10.7%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2022-11-01",
+      "release_dt": "2022-11-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-30112022-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 10.0%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2022-12-01",
+      "release_dt": "2023-01-06",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-06012023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 9.2%. 이듬해 1월 공개."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-01-01",
+      "release_dt": "2023-02-01",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01022023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 8.5%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-02-01",
+      "release_dt": "2023-03-02",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-02032023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 8.5%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-03-01",
+      "release_dt": "2023-03-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31032023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 6.9%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-04-01",
+      "release_dt": "2023-05-02",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-02052023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 7.0%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-05-01",
+      "release_dt": "2023-06-01",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01062023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 6.1%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-06-01",
+      "release_dt": "2023-06-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30062023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 5.5%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-07-01",
+      "release_dt": "2023-07-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31072023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 5.3%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-08-01",
+      "release_dt": "2023-08-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31082023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 5.3%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-09-01",
+      "release_dt": "2023-09-29",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-29092023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 4.3%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-10-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31102023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.9%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2023-11-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30112023-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.4%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2024-01-05",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-05012024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.9%. 이듬해 1월 공개."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-02-01",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01022024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.8%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-03-01",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01032024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.6%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-04-03",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-03042024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.4%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-04-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30042024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.4%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-05-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31052024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.6%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-06-01",
+      "release_dt": "2024-07-02",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-02072024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.5%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-07-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31072024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.6%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-08-01",
+      "release_dt": "2024-08-30",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-30082024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.2%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-10-01",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01102024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 1.8%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-10-31",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-31102024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.0%."
+    },
+    {
+      "col_name": "Macro_Eurostat_Euro_Area_HICP_YoY_Percent",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2024-11-29",
+      "evidence_url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-29112024-ap",
+      "tier": "official_page",
+      "note": "전체 품목 HICP 전년동월비 속보 2.3%."
+    }
+  ],
+  "notes": "35건 모두 공식 발표문 또는 공식 보도자료 아카이브에서 확인했다. dt_convention과 measure_basis가 비어 있어 freq=M에 따라 ref_dt를 기준월로 해석하고, 지표가 처음 공개된 속보의 현지 발행일을 적용했다. DB에 저장된 개별 수치의 발표 버전은 미확인이다. Exa 크레딧 한도 오류(402)로 대체 웹 검색을 사용했다."
+}

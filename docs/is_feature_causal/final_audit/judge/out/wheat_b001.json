@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 2956,
+      "news_claim": "기사는 러시아를 포함한 주요 생산국의 농산물 생산이 늘었고 러시아의 전년 밀 수출이 사상 최대였다고 보도한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT",
+      "data_dir": "na",
+      "data_evidence": "2월 26일~3월 3일 신규 발표 없음. 전주와 이번 주 모두 2월 8일 발표치인 91.0백만 톤이다. 91.5백만 톤으로의 상향은 다음 주인 3월 8일에 발표됐다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "오매핑",
+      "note": "상승 방향은 기사에 나온 전반적 생산 증가에 해당한다. 러시아 밀에 한정한 근거는 전년 수출 기록이므로 요인을 ‘러시아 밀 수출 사상 최대’로 고치고 전망치와의 주간 일치를 별도로 확인한다.",
+      "reading": "none"
+    },
+    {
+      "row": 3205,
+      "news_claim": "기사는 러시아가 2년 연속 밀 풍작을 거둔 뒤 저가 밀 수출을 늘렸다고 보도한다.",
+      "news_dir": "none",
+      "mapping": "partial",
+      "better_col": "Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT",
+      "data_dir": "na",
+      "data_evidence": "4월 15~21일 신규 발표 없음. 전주와 이번 주 모두 4월 11일 발표치인 91.5백만 톤이며, 3월 8일 발표치도 91.5백만 톤이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "오매핑",
+      "note": "연속 풍작만으로 생산량 증가를 확인할 수 없다. 기사에서 확인되는 변화는 저가 밀 수출 확대이며, 이는 밀 가격 하락과 부합한다.",
+      "reading": "none"
+    }
+  ]
+}

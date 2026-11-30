@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 3475,
+      "news_claim": "기사는 FAO-AMIS가 세계 곡물 생산 전망을 28억 4,600만 톤에서 28억 5,400만 톤으로 상향했다고 전한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "7월 8~14일 IGC 신규 발표가 없었다. 전주와 이번 주의 최신값은 모두 6월 27일 발표치 2299.5457백만 톤이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 FAO-AMIS를 명시하고 IGC 주간 매핑을 해제한다. 7월 18일 IGC 발표치 2320.908백만 톤도 기사 인용치와 다르다.",
+      "reading": "none"
+    },
+    {
+      "row": 3785,
+      "news_claim": "기사는 FAO가 세계 곡물 생산 전망을 280만 톤 낮춘 28억 5,100만 톤으로 제시했다고 전한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 2~8일 IGC 신규 발표가 없었다. 전주와 이번 주의 최신값은 모두 8월 15일 발표치 2314.874백만 톤이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 FAO를 명시하고 IGC 주간 매핑을 해제한다. DB의 −0.26%는 8월 15일 IGC 발표 당시의 변동률이다.",
+      "reading": "none"
+    }
+  ]
+}

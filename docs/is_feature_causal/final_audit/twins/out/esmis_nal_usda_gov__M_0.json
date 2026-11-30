@@ -1,0 +1,221 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-08-23",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/7h14cg096/3f463w70t/cofd0824.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-08-01",
+      "release_dt": "2024-09-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/zp38z592b/t435j6178/cofd0924.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-10-25",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/tb09m065p/6682zx83w/cofd1024.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-11-22",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/n5840p85t/c247gm73j/cofd1124.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2024-12-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/4m90gq886/3x818g54h/cofd1224.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2024-12-01",
+      "release_dt": "2025-01-24",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/s7528629n/8w32t1620/cofd0125.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-01-01",
+      "release_dt": "2025-02-21",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/7w62h5953/h989sz858/cofd0225.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-02-01",
+      "release_dt": "2025-03-21",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/1257cq52n/hq37xk29c/cofd0325.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-03-01",
+      "release_dt": "2025-04-17",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/w0894802v/x920hw28d/cofd0425.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-04-01",
+      "release_dt": "2025-05-23",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/1v53mt99d/8c97nk96j/cofd0525.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-05-01",
+      "release_dt": "2025-06-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/xw42q682r/x633gz89p/cofd0625.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-06-01",
+      "release_dt": "2025-07-25",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/ff3674731/4q77hq252/cofd0725.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-07-01",
+      "release_dt": "2025-08-22",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/nv937149k/qn59s391t/cofd0825.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-08-01",
+      "release_dt": "2025-09-19",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/m326m174z/h128qg703/vx023f138/cofd0925.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-10-01",
+      "release_dt": "2025-11-21",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795656/cofd1125.pdf",
+      "tier": "official_page",
+      "note": "10월 입식 실적과 셧다운으로 공개가 지연된 9월 입식 실적이 같은 보고서에서 공개됐다."
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-11-01",
+      "release_dt": "2025-12-19",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795694/cofd1225.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2025-12-01",
+      "release_dt": "2026-01-23",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795739/cofd0126.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-02-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795783/cofd0226.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-02-01",
+      "release_dt": "2026-03-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795826/cofd0326.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-03-01",
+      "release_dt": "2026-04-17",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795863/cofd0426.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-04-01",
+      "release_dt": "2026-05-22",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795913/cofd0526.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-05-01",
+      "release_dt": "2026-06-18",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795942/cofd0626.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-06-01",
+      "release_dt": "2026-07-24",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/795993/cofd0726.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-07-01",
+      "release_dt": "2026-08-21",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796026/cofd0826.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-08-01",
+      "release_dt": "2026-09-18",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796064/cofd0926.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-09-01",
+      "release_dt": "2026-10-23",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796119/cofd1026.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_Esmis_Nal_Usda_Cattle_On_Feed_Placements_By_Month_And_Year_1_000_Capacity_Feedlots_US",
+      "ref_dt": "2026-10-01",
+      "release_dt": "2026-11-20",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796154/cofd1126.pdf",
+      "tier": "official_page",
+      "note": ""
+    }
+  ],
+  "notes": "Exa 검색은 크레딧 한도 오류로 실패해 웹 검색으로 USDA ESMIS 공식 아카이브를 찾았다. dt_convention이 비어 있어 월별 ref_dt를 해당 월의 입식 실적으로 해석했다. 요청된 27개 기준월 모두 USDA NASS 원본 PDF에서 입식 대상월과 실제 발행일을 확인했다."
+}

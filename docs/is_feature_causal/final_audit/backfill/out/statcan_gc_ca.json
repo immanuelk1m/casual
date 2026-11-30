@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_StatCan_Statistics_Canada_Table_32_10_0007_01_Wheat_Stocks_Farm_And_Commercial_Total_Canada",
+      "dt": "2026-03-01",
+      "value": 19473,
+      "is_check": true,
+      "evidence_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260506/t001c-eng.htm",
+      "tier": "official_page",
+      "note": "2026-05-06 발표판의 3월 31일 캐나다 전체 밀 재고. 천 톤 단위에서 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_StatCan_Statistics_Canada_Table_32_10_0007_01_Wheat_Stocks_Farm_And_Commercial_Total_Canada",
+      "dt": "2026-07-01",
+      "value": 6649,
+      "is_check": true,
+      "evidence_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260909/t001b-eng.htm",
+      "tier": "official_page",
+      "note": "2026-09-09 발표판의 7월 31일 캐나다 전체 밀 재고. 천 톤 단위에서 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_StatCan_Statistics_Canada_Table_32_10_0359_01_Wheat_Production_Canada",
+      "dt": "2023-01-01",
+      "value": 33413600,
+      "is_check": true,
+      "evidence_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901&request_locale=en",
+      "tier": "official_page",
+      "note": "캐나다 전체 밀 생산량 수정치. 톤 단위에서 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_StatCan_Statistics_Canada_Table_32_10_0359_01_Wheat_Production_Canada",
+      "dt": "2024-01-01",
+      "value": 35938839,
+      "is_check": true,
+      "evidence_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901&request_locale=en",
+      "tier": "official_page",
+      "note": "캐나다 전체 밀 생산량 수정치. 2025년 12월 발표판과 현재 원표에서 같은 값이며 DB 표본과 일치."
+    }
+  ],
+  "notes": "백필 0건. 밀 재고 표 32-10-0007-01은 3월 31일, 7월 31일, 12월 31일만 관측한다. 요청한 11개 월에는 공식 관측치가 없다. [Statistics Canada 재고 원표](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210000701)\n\n밀 생산량의 2025년 DB 표본 39,954,807톤은 2025년 11월 조사에 따른 12월 4일 발표판과 일치한다. 현재 원표의 2025년 수정치는 40,561,984톤이다. [2025년 공식 발표](https://www150.statcan.gc.ca/n1/en/daily-quotidien/251204/dq251204a-eng.pdf) · [톤 단위 전재표](https://saskwheat.ca/wp-content/uploads/2026/01/Sask-Wheat-January-5.pdf) · [생산량 원표](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210035901&request_locale=en)\n\n2026-01-01은 같은 11월 조사 발표판을 적용해 보류했다. 2026년 11월 30일 기준 원표의 36,121,549톤은 9월에 발표된 모형 예비치이며, 조사 기반 최종 추정치는 2026년 12월 4일 발표 예정이다. [Statistics Canada 2026년 예비치 발표](https://www150.statcan.gc.ca/n1/daily-quotidien/260916/dq260916b-eng.htm)"
+}

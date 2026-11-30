@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 3045,
+      "news_claim": "부에노스아이레스 곡물거래소가 아르헨티나 대두 생산 전망을 1월 USDA WASDE 전망보다 높은 수준으로 상향했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 29일~2월 4일 WASDE 발표가 없었다. 전주 말과 이번 주 말 기준 최신값은 모두 1월 12일 발표된 5,000만 톤이다. x +4.1667%는 12월 8일 4,800만 톤에서 1월 12일 5,000만 톤으로 오른 변화다. 2월 8일 발표도 5,000만 톤이었다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "상향 주체는 부에노스아이레스 곡물거래소다. 기사는 1월 WASDE를 비교 기준으로 인용했고, 해당 주 WASDE 갱신은 없었다.",
+      "reading": "none"
+    },
+    {
+      "row": 3046,
+      "news_claim": "기사에 인용된 시장 분석가는 아르헨티나가 대두 생산 전망을 5,250만 톤으로 높이면서 곡물 가격이 하락했다고 설명했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 29일~2월 4일 WASDE 발표가 없었다. 전주 말과 이번 주 말 기준 최신값은 모두 1월 12일 발표된 5,000만 톤이다. 2월 8일과 3월 8일 발표도 5,000만 톤으로, 기사에 나온 5,250만 톤은 제공된 WASDE 계열에 없다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 현지 전망 5,250만 톤은 집계 기관이 명시되지 않았다. 해당 주 WASDE 발표가 없었고 후속 두 발표에도 이 수치가 반영되지 않았다.",
+      "reading": "none"
+    }
+  ]
+}

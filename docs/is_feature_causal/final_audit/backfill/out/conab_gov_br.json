@@ -1,0 +1,131 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-01-18",
+      "value": 1.2,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/copy6_of_acompanhamento-das-lavouras-dd-mm/monitoramentozdaszcondicoeszdaszlavourasz-zsuinfz20-01zaz27-01.pdf",
+      "tier": "official_file",
+      "note": "1월 20일 Conab 주간 발표의 전국 수확률. 원표 종료일 1월 19일을 4월 대조 행에서 확인한 DB의 같은 주 토요일 키로 표기."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-01-25",
+      "value": 3.2,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/copy3_of_acompanhamento-das-lavouras-dd-mm/monitoramentozdaszcondicoeszdaszlavourasz-zsuinfz27-01zaz03-02.pdf",
+      "tier": "official_file",
+      "note": "1월 27일 Conab 주간 발표의 전국 수확률. 원표 종료일 1월 26일을 DB의 같은 주 토요일 키로 표기."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-02-01",
+      "value": 8,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/copy_of_acompanhamento-das-lavouras-dd-mm/monitoramentozdaszcondicoeszdaszlavourasz-zsuinfz03-02zaz10-02.pdf",
+      "tier": "official_file",
+      "note": "2월 3일 Conab 주간 발표의 전국 수확률. 원표 종료일 2월 2일을 DB의 같은 주 토요일 키로 표기."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-02-08",
+      "value": 14.8,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/copy11_of_acompanhamento-das-lavouras-dd-mm/monitoramentozdaszcondicoeszdaszlavourasz-zsuinfz10-02zaz17-02.pdf",
+      "tier": "official_file",
+      "note": "2월 10일 Conab 주간 발표의 전국 수확률. 원표 종료일 2월 9일을 DB의 같은 주 토요일 키로 표기."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-02-15",
+      "value": 25.5,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/copy8_of_acompanhamento-das-lavouras-dd-mm/monitoramentozdaszcondicoeszdaszlavourasz-zsuinfz17-02zaz24-02.pdf",
+      "tier": "official_file",
+      "note": "2월 17일 Conab 주간 발표의 전국 수확률. 원표 종료일 2월 16일을 DB의 같은 주 토요일 키로 표기."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-04-19",
+      "value": 92.5,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-14-04-a-20-04-25/monitoramento-das-condicoes-das-lavouras.pdf",
+      "tier": "official_file",
+      "note": "4월 20일 종료 주간의 공식 발표값 92.5%는 DB 92.535726%를 소수 첫째 자리로 반올림한 값과 일치."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-04-26",
+      "value": 94.8,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-21-04-a-27-04-25/monitoramento-das-condicoes-das-lavouras.pdf",
+      "tier": "official_file",
+      "note": "4월 27일 종료 주간의 공식 발표값이 DB의 4월 26일 행과 일치."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2025-05-03",
+      "value": 97.7,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/8o-levantamento-safra-2024-25/boletim-da-safra-de-graos",
+      "tier": "official_file",
+      "note": "Conab 제8차 보고서의 5월 첫 주 수확률. 주간 원표 종료일은 5월 3일이며 DB와 일치."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2026-01-17",
+      "value": 2.3,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-12-01-a-18-01-26/monitoramento-das-condicoes-das-lavouras",
+      "tier": "official_file",
+      "note": "1월 17일 종료 원표에 대응하는 1월 19일 Conab 주간 발표의 전국 수확률."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2026-01-24",
+      "value": 6.6,
+      "is_check": false,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-19-01-a-25-01-26/monitoramento-das-condicoes-das-lavouras",
+      "tier": "official_file",
+      "note": "1월 24일 종료 원표에 대응하는 1월 26일 Conab 주간 발표값. 다음 주 Conab 시장 보고서의 1월 24일 비교값도 6.6%."
+    },
+    {
+      "col_name": "Com_Conab_Brazil_Soybean_Harvest_Progress_Pct",
+      "dt": "2026-06-12",
+      "value": 100,
+      "is_check": true,
+      "evidence_url": "https://www.carloscogo.com.br/docs/group1/group2/soja/soja_conj_39237.shtml",
+      "tier": "news_secondary",
+      "note": "Broadcast Agro의 Conab 주간 집계 인용. 6월 12일 전국 수확률 100%로 DB와 일치."
+    },
+    {
+      "col_name": "conab_weekly_brazil_wheat_harvest_progress_pct",
+      "dt": "2026-08-28",
+      "value": 8.1,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-24-08-a-30-08-26/monitoramento-das-condicoes-das-lavouras",
+      "tier": "official_file",
+      "note": "8월 28일 종료 주간 발표값. DB 8.0972%와 소수 첫째 자리에서 일치."
+    },
+    {
+      "col_name": "conab_weekly_brazil_wheat_harvest_progress_pct",
+      "dt": "2026-11-06",
+      "value": 78.4,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-02-11-a-08-11-26/monitoramento-das-condicoes-das-lavouras.pdf",
+      "tier": "official_file",
+      "note": "11월 6일 종료 주간 발표값. DB 78.366313%와 소수 첫째 자리에서 일치."
+    },
+    {
+      "col_name": "conab_weekly_brazil_wheat_harvest_progress_pct",
+      "dt": "2026-11-13",
+      "value": 88.8,
+      "is_check": true,
+      "evidence_url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-09-11-a-15-11-26/monitoramento-das-condicoes-das-lavouras.pdf/@@download/file",
+      "tier": "official_file",
+      "note": "11월 13일 종료 주간 발표값. DB 88.773395%와 소수 첫째 자리에서 일치."
+    }
+  ],
+  "notes": "보충 7행과 대조 7행을 확인했다. 대조 결과는 당시 Conab 주간 발표와 일치하거나 공개 정밀도에서 일치한다. XLSX의 원시 셀 정밀도와 수정판 이력은 확인하지 못했다. 대두 2026-01-10은 [공식 주간 원표](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/progresso-de-safra/acompanhamento-das-lavouras-05-01-a-11-01-26/plantio-e-colheita-04-01-a-10-01/view) 위치까지 찾았으나 전국 수확률 셀을 확인하지 못했다. 밀 2024-10-25·11-01·11-08은 [Conab 공식 발표 자료](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/2o-levantamento-safra-2024-25/apresentacao-de-safra)에서 같은 주의 일요일 종료 관측치 56.0%·69.3%·79.4%를 확인했다. 해당 수치가 요청한 금요일 종료 관측치에도 해당하는지 확인하지 못해 행을 생략했다. 밀 2023-03-03·03-10·03-17은 [Conab 2023년 3월 보고서](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/6o-levantamento-safra-2022-23/site_boletim_de_safras-6o-levantamento.pdf/@@download/file)상 직전 겨울작물 수확 종료 후이며 2023년 작기 파종 예정인 4월 전이다. 요청 주간의 공식 밀 수확률은 확인되지 않았다."
+}

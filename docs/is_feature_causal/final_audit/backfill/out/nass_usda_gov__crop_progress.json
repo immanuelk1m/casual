@@ -1,0 +1,131 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-07-30",
+      "value": 2,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/hd76tg15j/8336jj22q/prog3023.pdf",
+      "tier": "official_file",
+      "note": "7월 31일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-08-06",
+      "value": 11,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/f7624v982/ff366p28b/prog3123.pdf",
+      "tier": "official_file",
+      "note": "8월 7일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-08-13",
+      "value": 24,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/gb19gp25x/vq2814891/prog3223.pdf",
+      "tier": "official_file",
+      "note": "8월 14일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-08-20",
+      "value": 39,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/0r968m29b/nk323x16d/prog3323.pdf",
+      "tier": "official_file",
+      "note": "8월 21일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-08-27",
+      "value": 54,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/hx11zz54j/js957z69p/prog3423.pdf",
+      "tier": "official_file",
+      "note": "8월 28일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-09-03",
+      "value": 74,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/rf560r376/0k226v25q/prog3523.pdf",
+      "tier": "official_file",
+      "note": "9월 5일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-09-10",
+      "value": 87,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/1257cb32w/5d86qg85g/prog3623.pdf",
+      "tier": "official_file",
+      "note": "9월 11일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2023-09-17",
+      "value": 93,
+      "is_check": false,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/qz20v964k/0v839j28h/prog3723.pdf",
+      "tier": "official_file",
+      "note": "9월 18일 발표의 6개 주 수확률. 다음 호 전주 열과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2021-07-25",
+      "value": 3,
+      "is_check": true,
+      "evidence_url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/prog3121.pdf",
+      "tier": "official_file",
+      "note": "7월 26일 발표값 3%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2021-08-01",
+      "value": 17,
+      "is_check": true,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/s4656d25r/02871t177/prog3221.pdf",
+      "tier": "official_file",
+      "note": "8월 2일 발표값 17%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2021-08-08",
+      "value": 38,
+      "is_check": true,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/8336h188j/m900pr962/t435h950r/prog3321.pdf",
+      "tier": "official_file",
+      "note": "8월 9일 발표값 38%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2026-08-30",
+      "value": 77,
+      "is_check": true,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796042/prog3526.pdf",
+      "tier": "official_file",
+      "note": "8월 31일 발표값 77%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2026-09-06",
+      "value": 86,
+      "is_check": true,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796051/prog3626.pdf",
+      "tier": "official_file",
+      "note": "9월 8일 발표값 86%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_NASS_Crop_Progress_Spring_Wheat_Harvested_6_States_Pct",
+      "dt": "2026-09-20",
+      "value": 96,
+      "is_check": true,
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/796068/prog3826_0.pdf",
+      "tier": "official_file",
+      "note": "9월 21일 발표값 96%가 DB 표본과 일치."
+    }
+  ],
+  "notes": "요청한 8개 집계일을 모두 확인했다. DB 표본 6건이 USDA NASS Crop Progress의 해당 주 발표값과 일치해 2023년에도 같은 발표값을 사용했다. 2023년 8건 모두 다음 호의 전주 열에서도 같은 값이었다. dt는 집계 주의 마지막 날인 일요일이며, value는 6개 주 합산 누적 수확률을 보고서의 % 스케일 그대로 기록했다."
+}

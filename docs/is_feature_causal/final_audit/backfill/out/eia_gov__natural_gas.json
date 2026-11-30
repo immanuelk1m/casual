@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_EIA_Natural_Gas_US_Shale_Gas_Gross_Withdrawals_Monthly_Bcf_Per_Day",
+      "dt": "2024-10-01",
+      "value": 96.757,
+      "is_check": true,
+      "evidence_url": "https://www.eia.gov/DNAV/NG/hist/ngm_epg0_fgs_nus_mmcfm.htm",
+      "tier": "official_page",
+      "note": "EIA 2026-10-30 공개판의 월 합계 2,999,481 MMcf를 31일과 1,000으로 나누고 소수 셋째 자리로 반올림한 값이 DB와 일치."
+    },
+    {
+      "col_name": "Com_EIA_Natural_Gas_US_Shale_Gas_Gross_Withdrawals_Monthly_Bcf_Per_Day",
+      "dt": "2024-11-01",
+      "value": 96.799,
+      "is_check": true,
+      "evidence_url": "https://www.eia.gov/DNAV/NG/hist/ngm_epg0_fgs_nus_mmcfm.htm",
+      "tier": "official_page",
+      "note": "EIA 2026-10-30 공개판의 월 합계 2,903,960 MMcf를 30일과 1,000으로 나누고 소수 셋째 자리로 반올림한 값이 DB와 일치."
+    },
+    {
+      "col_name": "Com_EIA_Natural_Gas_US_Shale_Gas_Gross_Withdrawals_Monthly_Bcf_Per_Day",
+      "dt": "2024-12-01",
+      "value": 98.252,
+      "is_check": true,
+      "evidence_url": "https://www.eia.gov/DNAV/NG/hist/ngm_epg0_fgs_nus_mmcfm.htm",
+      "tier": "official_page",
+      "note": "EIA 2026-10-30 공개판의 월 합계 3,045,807 MMcf를 31일과 1,000으로 나누고 소수 셋째 자리로 반올림한 값이 DB와 일치."
+    }
+  ],
+  "notes": "백필 0건, 대조 3건 일치. DB와 일치한 EIA 2026-10-30 공식 월별 이력에서 2025년 7~11월은 모두 NA(자료 미제공)로 표시되어 해당 월의 행을 생성하지 않았다. 이 시계열의 공식 월별 이력은 2007년 1월부터 시작한다. [EIA 월별 원표](https://www.eia.gov/DNAV/NG/hist/ngm_epg0_fgs_nus_mmcfm.htm)"
+}

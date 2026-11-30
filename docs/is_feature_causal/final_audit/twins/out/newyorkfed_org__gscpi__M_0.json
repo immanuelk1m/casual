@@ -1,0 +1,77 @@
+{
+  "releases": [
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-06-30",
+      "release_dt": "2022-07-07",
+      "evidence_url": "https://gcaptain.com/global-supply-chain-pressures-continue-slide/",
+      "tier": "news_secondary",
+      "note": "해운 전문지 gCaptain이 당일 6월 초도치 2.41을 보도했다."
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-07-31",
+      "release_dt": "2022-08-04",
+      "evidence_url": "https://www.investing.com/news/economy/global-supply-stress-eases-in-july-to-112-year-low-ny-feds-index-shows-2863853",
+      "tier": "news_secondary",
+      "note": "Reuters가 뉴욕 연은의 7월 지수 발표를 당일 보도했다."
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-08-31",
+      "release_dt": "2022-09-07",
+      "evidence_url": "https://investinglive.com/news/ny-fed-says-global-supply-chain-pressures-fell-in-august-20220907",
+      "tier": "news_secondary",
+      "note": "InvestingLive가 뉴욕 연은의 8월 지수 발표를 당일 보도했다."
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-09-30",
+      "release_dt": "2022-10-06",
+      "evidence_url": "https://i.ifeng.com/c/8JtpEaf4pLk",
+      "tier": "news_secondary",
+      "note": "중국 재련사(财联社)가 9월 초도치 1.05를 베이징 시각 10월 6일 22시 03분에 보도했다. 뉴욕 시각으로 같은 날 10시 03분이다."
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-10-31",
+      "release_dt": "2022-11-04",
+      "evidence_url": "https://web.archive.org/web/20230203102548id_/https://www.newyorkfed.org/research/calendars/i-nov22.html",
+      "tier": "official_calendar",
+      "note": "뉴욕 연은 11월 일정표에 4일 10시로 기재돼 있고, BMO가 당일 보고서에서 10월 초도치 1.00을 확인했다. [BMO 보고서](https://economics.bmo.com/en/publications/detail/379ad5d8-2141-4b27-84f0-f02eb91120b1/)"
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-11-30",
+      "release_dt": "2022-12-06",
+      "evidence_url": "https://web.archive.org/web/20221204152052id_/https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "tier": "official_calendar",
+      "note": "12월 4일에 보존된 뉴욕 연은 일정표에 6일 10시로 기재돼 있고, 당일 시장 속보에서 11월 지수 공개를 확인했다. [당일 시장 속보](https://www.edwardconard.com/macro-roundup/the-newyorkfed-global-supply-chain-pressure-index-increased-slightly-in-november-to-1-1-from-1-0-in-october-driven-by-chinese-delivery-times-the-index-remains-far-below-its-peak-of-4-3-in-december/)"
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2022-12-31",
+      "release_dt": "2023-01-06",
+      "evidence_url": "https://libertystreeteconomics.newyorkfed.org/2023/01/global-supply-chain-pressure-index-the-china-factor/",
+      "tier": "official_page",
+      "note": "뉴욕 연은이 1월 6일 공식 글에서 12월까지의 지수를 공개했고, Reuters도 당일 발표를 보도했다. [Reuters 보도](https://gcaptain.com/chinas-covid-woes-puts-supply-chains-return-to-normal-on-pause/)"
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2023-01-31",
+      "release_dt": "2023-02-06",
+      "evidence_url": "https://web.archive.org/web/20230215030729id_/https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "tier": "official_calendar",
+      "note": "뉴욕 연은 2월 일정표에 6일 10시로 기재돼 있고, PrefBlog가 당일 1월 지수 발표 내용을 인용했다. [당일 발표 기록](https://prefblog.com/?p=44772)"
+    },
+    {
+      "col_name": "Macro_Newyorkfed_Global_Supply_Chain_Pressure_Index",
+      "ref_dt": "2023-02-28",
+      "release_dt": "2023-03-06",
+      "evidence_url": "https://web.archive.org/web/20230308013750id_/https://www.newyorkfed.org/research/calendars/nationalecon_cal",
+      "tier": "official_calendar",
+      "note": "뉴욕 연은 3월 일정표에 6일 10시로 기재돼 있고, Reuters가 당일 2월 초도치 -0.26을 보도했다. [Reuters 보도](https://www.investing.com/news/economy/ny-fed-says-supply-chain-pressures-normalized-in-february-3023098)"
+    }
+  ],
+  "notes": "9개 기준월의 최초 공개일을 모두 뉴욕 현지 날짜로 확인했다. Exa가 크레딧 한도 오류를 반환해 일반 웹 검색과 웹 아카이브로 확인했다."
+}

@@ -43,6 +43,31 @@ EXTRA = [  # added 2026-11-28 (docs/issue_gold.md)
     "Macro_NYFed_Empire_State_General_Business_Conditions_Index", "Com_Fed_H10_EX_CNY_USD",
     "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015",
     "Com_EPU_Epu_Gepu_Current", "Auto_investing_com_economic__99",
+    # release-dated twins of M/Q/A variables (2026-11-29, docs/release_dates_monthly.csv)
+    "Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual",
+    "Com_BLS_CPS_Unemployment_Rate_Pct__release_actual",
+    "Com_BLS_CPI_All_Items_US_MoM_Pct__release_actual",
+    "Com_Econ_US_cpi_yoy__release_actual",
+    "Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual",
+    "Macro_BEA_PCE_Price_Index_MoM_Pct__release_actual",
+    "Com_Econ_US_real_gdp_qoq_annual_rate__release_actual",
+    "Macro_Census_M3ADV_Durable_Goods_New_Orders_MoM_Pct_SA__release_actual",
+    "Macro_Census_NRC_Housing_Starts_SAAR_Thousand_Units__release_actual",
+    "Com_Econ_US_ism_manufacturing_pmi_official__release_actual",
+    "Com_Econ_US_michigan_sentiment__release_actual",
+    "Com_Econ_US_cb_consumer__release_actual",
+    "Com_Econ_UK_interest_rate__release_actual",
+    "Macro_PhiladelphiaFed_MBOS_General_Activity_Current_Index__release_actual",
+    "Macro_NYFed_Empire_State_General_Business_Conditions_Index__release_actual",
+    "Auto_investing_com_economic__99__release_actual",
+    "Macro_PBOC_China_Gold_Reserves_Million_Troy_Ounces__release_actual",
+    "Com_WGC_Gold_Demand_Trends_Central_Bank_Net_Purchases_Tonnes__release_actual",
+    "Com_WGC_Gold_Demand_Trends_Investment_Demand_Tonnes__release_actual",
+    "Com_WGC_Central_Banks_Dashboard_Russia_Gold_Reserves_Tonnes__release_actual",
+    "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+    # follow-up (2026-11-29): Michigan preliminary (dt = prelim release), EPU (ALFRED upper bound), CBR monthly physical gold
+    "Econ_UMich_Consumer_Sentiment_Index_Preliminary_Release", "Com_EPU_Epu_Gepu_Current__release_actual",
+    "Com_CBR_Monthly_Gold_Reserves_Volume_Mn_Troy_Oz__release_actual",
 ]
 
 if __name__ == "__main__":

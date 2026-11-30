@@ -22,17 +22,17 @@ START = "2015-01-04"  # first week_end
 DATA_START = "2015-01-01"  # rows before this are ignored (no carry-in)
 warnings.filterwarnings("ignore")  # pandas read_sql on a raw psycopg connection
 
-COLUMNS = [  # col_name frequency >= Q3(9) in the copper answer sheet, by frequency (2026-11-29)
+COLUMNS = [  # col_name frequency >= Q3(9) in the copper answer sheet, by frequency (2026-11-29); M vars use release-dated twins
     "fed_h10_nominal_broad_dollar_index_daily", "Com_Westmetall_LME_Copper_Stock",
     "Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury", "Com_SHFE_Cu_Inv",
-    "Com_EPU_Gpr_Daily_Gprd", "lme_daily_copper_live_warrants_tonnes", "Com_PMI_Manufacturing_HSBC_China",
-    "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel", "Com_Econ_CN_pmi_mfg", "Com_CME_Cu_inv",
-    "Com_Copper_Import_China", "Com_Fed_H10_EX_CNY_USD", "Com_Econ_CN_industrial_prod_yoy",
+    "Com_EPU_Gpr_Daily_Gprd", "lme_daily_copper_live_warrants_tonnes", "Com_PMI_Manufacturing_HSBC_China__release_actual",
+    "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel", "Com_Econ_CN_pmi_mfg__release_actual", "Com_CME_Cu_inv",
+    "Com_Copper_Import_China__release_actual", "Com_Fed_H10_EX_CNY_USD", "Com_Econ_CN_industrial_prod_yoy__release_actual",
     "Macro_FRED_US_10Y_Treasury_Yield", "Com_Copper_Prod", "Com_FRED_Federal_Funds_Target_Range_Upper_Limit",
     "Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All",
     "Com_Econ_US_gdp_qoq__release_actual", "Com_Econ_US_retail_sales_mom__release_actual",
-    "Com_Copper_Prod_Peru_gov", "Com_Econ_US_ppi_yoy__release_actual", "Com_ICSG_Cu_mine_prod_conc_sxew",
-    "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct", "Com_Petronet_Daily_Crude_Brent_Spot_USD_BBL",
+    "Com_Copper_Prod_Peru_gov__release_actual", "Com_Econ_US_ppi_yoy__release_actual", "Com_ICSG_Cu_mine_prod_conc_sxew",
+    "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct__release_actual", "Com_Petronet_Daily_Crude_Brent_Spot_USD_BBL",
 ]
 MEAN_DAILY = {"Com_EPU_Gpr_Daily_Gprd"}  # article-count index: weekly mean; other daily series use the week's last value
 

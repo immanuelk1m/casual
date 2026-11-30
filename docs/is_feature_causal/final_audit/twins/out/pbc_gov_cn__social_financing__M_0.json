@@ -1,0 +1,189 @@
+{
+  "releases": [
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-01-01",
+      "release_dt": "2023-02-10",
+      "evidence_url": "https://news.cqnews.net/1/detail/1073874070999695360/web/content_1073874070999695360.html",
+      "tier": "news_secondary",
+      "note": "중국망 재게재 기사에서 인민은행의 2월 10일 발표를 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-02-01",
+      "release_dt": "2023-03-10",
+      "evidence_url": "https://finance.caixin.com/2023-03-10/102006955.html",
+      "tier": "news_secondary",
+      "note": ""
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-03-01",
+      "release_dt": "2023-04-11",
+      "evidence_url": "https://m.cls.cn/detail/1319081",
+      "tier": "news_secondary",
+      "note": "1분기 통계 발표 당일 3월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-04-01",
+      "release_dt": "2023-05-11",
+      "evidence_url": "https://paper.people.com.cn/rmrbhwb/html/2023-05/12/content_25982992.htm",
+      "tier": "news_secondary",
+      "note": "5월 12일자 인민일보 해외판이 실제 발표일을 5월 11일로 명시."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-05-01",
+      "release_dt": "2023-06-13",
+      "evidence_url": "https://www.yicai.com/news/101781980.html",
+      "tier": "news_secondary",
+      "note": "인민은행 발표 페이지의 보존본에도 같은 날짜가 표시됨. [발표문 보존본](https://rocks.wisburg.com/5a56a4cb-95c4-420b-8da4-e23de0a915cb.pdf)"
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-06-01",
+      "release_dt": "2023-07-11",
+      "evidence_url": "https://www.nbd.com.cn/articles/2023-07-11/2911737.html",
+      "tier": "news_secondary",
+      "note": "상반기 통계 발표 당일 6월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-07-01",
+      "release_dt": "2023-08-11",
+      "evidence_url": "https://finance.caixin.com/2023-08-11/102092314.html",
+      "tier": "news_secondary",
+      "note": ""
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-08-01",
+      "release_dt": "2023-09-11",
+      "evidence_url": "https://finance.caixin.com/2023-09-11/102102490.html",
+      "tier": "news_secondary",
+      "note": "인민은행이 9월 11일 정오에 발표했다고 보도."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-09-01",
+      "release_dt": "2023-10-13",
+      "evidence_url": "https://finance.caixin.com/2023-10-13/102116527.html",
+      "tier": "news_secondary",
+      "note": "1~3분기 누계 통계 발표 당일 9월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-11-13",
+      "evidence_url": "https://www.thepaper.cn/newsDetail_forward_25280544",
+      "tier": "news_secondary",
+      "note": ""
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2023-12-13",
+      "evidence_url": "https://www.cls.cn/detail/1542963",
+      "tier": "news_secondary",
+      "note": ""
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2024-01-12",
+      "evidence_url": "https://www.thepaper.cn/newsDetail_forward_25992171",
+      "tier": "news_secondary",
+      "note": "2023년 연간 통계 발표 당일 12월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-02-09",
+      "evidence_url": "https://m.21jingji.com/article/20240209/herald/a614a72075e33f6bf72b6b7a8bcf9086.html",
+      "tier": "news_secondary",
+      "note": ""
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-03-15",
+      "evidence_url": "https://huacheng.gz-cmc.com/pages/2024/03/15/SF116883301248a2fa63a54b37ab0533.html",
+      "tier": "news_secondary",
+      "note": "1~2월 누계 발표 당일 2월 단월 증분도 확인. 1월 수치는 2월 9일에 먼저 공개됨."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-04-12",
+      "evidence_url": "https://finance.caixin.com/2024-04-12/102185620.html",
+      "tier": "news_secondary",
+      "note": "1분기 통계 발표 당일 3월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-05-11",
+      "evidence_url": "https://finance.caixin.com/2024-05-11/102195446.html",
+      "tier": "news_secondary",
+      "note": "1~4월 누계 발표에 근거한 4월 단월 증분을 당일 보도에서 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-06-14",
+      "evidence_url": "https://finance.caixin.com/2024-06-14/102206155.html",
+      "tier": "news_secondary",
+      "note": "1~5월 누계 발표 당일 5월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-06-01",
+      "release_dt": "2024-07-12",
+      "evidence_url": "https://www.thepaper.cn/newsDetail_forward_28050227",
+      "tier": "news_secondary",
+      "note": "상반기 통계 발표 당일 6월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-08-13",
+      "evidence_url": "https://finance.caixin.com/m/2024-08-13/102226182.html",
+      "tier": "news_secondary",
+      "note": "1~7월 누계 발표 당일 7월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-08-01",
+      "release_dt": "2024-09-13",
+      "evidence_url": "https://finance.sina.com.cn/roll/2024-09-14/doc-incpciyn1571694.shtml",
+      "tier": "news_secondary",
+      "note": "9월 14일자 경제관찰망 기사가 실제 발표일을 9월 13일로 명시하고 8월 단월 증분을 제시."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-10-14",
+      "evidence_url": "https://finance.sina.com.cn/jjxw/2024-10-14/doc-incspmqt1981596.shtml",
+      "tier": "news_secondary",
+      "note": "1~3분기 누계 통계 발표 당일 9월 단월 증분도 확인."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-11-11",
+      "evidence_url": "https://m.eeo.com.cn/2024/1111/697387.shtml",
+      "tier": "news_secondary",
+      "note": "경제관찰망이 1~10월 누계 통계 발표 당일 10월 단월 증분을 산출해 보도."
+    },
+    {
+      "col_name": "Macro_PBOC_AFRE_Flow_Billion_Yuan",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2024-12-13",
+      "evidence_url": "https://finance.caixin.com/m/2024-12-13/102267848.html",
+      "tier": "news_secondary",
+      "note": "1~11월 누계 발표 당일 11월 단월 증분도 확인."
+    }
+  ],
+  "notes": "23개 기준월의 공개일을 중국 현지 날짜로 확인했다. dt_convention이 비어 있어 freq=M과 ref_dt의 월을 기준으로 삼았다. 인민은행 연도별 통계표에서 월간 증분 계열을 확인했고, 공개일은 각 보도의 인민은행 발표일을 적용했다. Exa 검색은 크레딧 한도 오류로 결과를 반환하지 않아 대체 웹 검색을 사용했다."
+}

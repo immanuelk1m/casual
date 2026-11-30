@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 10103,
+      "news_claim": "기사는 여름 후반에 라니냐가 찾아오면 허리케인 활동이 활발해져 미국 걸프 연안의 정유·해상운송 차질 위험이 커질 수 있다고 전망했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주와 이번 주의 마지막 DB 값은 모두 0.22였고 이번 주 신규 관측은 없었다. 5월 0.49에서 6월 0.22로의 −0.27은 월 기준기간 간 차이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘여름 후반 라니냐 발생 가능성에 따른 걸프 연안 정유·운송 차질 우려’로 수정. 해당 주 ONI 신규값 없음.",
+      "reading": "none"
+    }
+  ]
+}

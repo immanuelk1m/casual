@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 706,
+      "news_claim": "기사는 인도의 연료 소비가 늘고 있다고 전한다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "5월 18~24일 신규 발표가 없어 전주와 이번 주의 최신 공개값은 모두 5월 9일 발표치 9,373천 톤이다. DB의 −41.165%는 4월 9일 발표치 15,931천 톤 대비 변화이며, 다음 발표인 6월 10일에는 15,392천 톤으로 증가했다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "5월 19일 기사가 전한 소비 회복은 해당 주에 공개된 PPAC 수치로 확인할 수 없다. 6월 10일 발표에서 증가가 확인된다.",
+      "reading": "none"
+    }
+  ]
+}

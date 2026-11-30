@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 1803,
+      "news_claim": "OPEC이 원유 생산 감축을 발표하자 월요일 원유 가격이 뛰었고, 그 여파로 커피 가격도 올랐다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 3~9일 신규 발표가 없고, 전주와 이번 주의 최신 공개값이 모두 null이며 제공된 원계열도 비어 있다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 ‘감축 발표’를 명시한다. 해당 주 OPEC 실측 생산량은 제공 자료에서 확인할 수 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 1804,
+      "news_claim": "사우디아라비아·이라크·러시아 등 OPEC+ 산유국이 예방적 원유 감산을 발표한 뒤 원유 가격이 올랐고, 커피도 주요 농산물과 함께 상승했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 3~9일 신규 발표가 없고, 전주와 이번 주의 최신 공개값이 모두 null이다. 기사에 나온 배럴당 70달러는 원유 가격이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘OPEC+ 감산 발표’로 수정한다. 러시아를 포함한 감산 발표에 대응하는 생산량 계열은 후보에 없다.",
+      "reading": "none"
+    }
+  ]
+}

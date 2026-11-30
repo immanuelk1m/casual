@@ -20,7 +20,6 @@ COLUMNS = [
     "Com_USDA_NASS_QuickStats_Corn_June_Acreage_Acres", "Com_USDA_NASS_Quickstats_CORN_GRAIN_STOCKS_Measured_IN_BU",
     "Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week",
     "Com_USDA_NASS_Quickstats_CORN_Progress_Measured_IN_PCT_Planted",
-    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_United_States_Corn_Production",
     "Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level",
     "Com_USDA_NASS_QuickStats_CORN_FOR_FUEL_ALCOHOL_USAGE_MEASURED_IN_BU",
     "Com_USDA_NASS_QuickStats_Corn_Grain_Sales_Pct_Of_Marketing_Year",
@@ -33,12 +32,9 @@ COLUMNS = [
 EXTRA = [  # added 2026-11-28 (docs/issue_corn.md): answer-sheet variables with >=10 rows missing from parquet
     "Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level",
     "Com_EC_Cereals_Exports_And_Imports_Data_Customs_Surveillance_Imports_Maize",
-    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_United_States_Corn_Domestic_Consumption",
     "Com_USDA_NASS_QuickStats_CORN_CONDITION_MEASURED_IN_PCT_GOOD_EXCELLENT",
-    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_China_Corn_Imports",
     "Com_NASS_Crop_Progress_Corn_Condition_18_States_Good_Excellent_Pct",
     "Com_WorldBank_CMO_Monthly_Index_Energy",
-    "Com_USDA_FAS_Production_Supply_And_Distribution_PSD_Online_World_Corn_Domestic_Consumption",
     "Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury",
     "Com_CME_Group_Corn_Open_Interest",
     "Com_CFTC_Commitments_Of_Traders_Legacy_Report_CORN_Chicago_BOARD_OF_TRADE_Commercial_Long_Positions_All",
@@ -49,6 +45,17 @@ EXTRA = [  # added 2026-11-28 (docs/issue_corn.md): answer-sheet variables with 
     "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Total_Commitments",
     "Com_USDA_FAS_ESR_401_Standard_AccumulatedExport_MT", "Com_USDA_FAS_ESR_401_Standard_NextYearOutstandingSales_MT",
     "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel", "Com_Barchart_Cash_Soft_Red_Wheat_Index",
+    # release-dated twins of M/Q/A variables (2026-11-29, docs/release_dates_monthly.csv)
+    "Com_USDA_NASS_Quickstats_CORN_GRAIN_STOCKS_Measured_IN_BU__release_actual",
+    "Com_USDA_NASS_QuickStats_Corn_June_Acreage_Acres__release_actual",
+    "Com_USDA_NASS_Prospective_Plantings_CORN_ACRES_Planted__release_actual",
+    "Com_WorldBank_CMO_Monthly_Price_WheatUsSrw__release_actual",
+    "Com_WorldBank_CMO_Monthly_Price_Soybeans__release_actual",
+    "Com_WorldBank_CMO_Monthly_Index_Energy__release_actual",
+    "Com_MDIC_ComexStat_Brazil_Corn_Exports_Million_Tonnes__release_actual",
+    "Com_USDA_NASS_QuickStats_CORN_FOR_FUEL_ALCOHOL_USAGE_MEASURED_IN_BU__release_actual",
+    "Com_USDA_NASS_QuickStats_Corn_Grain_Sales_Pct_Of_Marketing_Year__release_actual",
+    # FAS PSD annual (US production/consumption, world consumption, China imports) removed 2026-11-29: 0 answer rows, no vintage history
 ]
 
 if __name__ == "__main__":

@@ -1,0 +1,37 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_StatGovKZ_Monthly_Exports_HS2709_Crude_Petroleum_Oils_NetWeight_Tonnes",
+      "ref_dt": "2023-01-01",
+      "release_dt": "",
+      "evidence_url": "https://new.stat.gov.kz/upload/iblock/d9b/7ylfjczw46i4u10nzw48sbymsndj7d11/%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%20%D0%A0%D0%9A.pdf",
+      "tier": "none",
+      "note": "3월 14일 통계청 보고서에서 원유의 수출액 비중을 확인했다. 1월 전체 교역 상대국 대상 HS 2709 수출 순중량의 최초 공개일은 확인되지 않았다."
+    },
+    {
+      "col_name": "Com_StatGovKZ_Monthly_Exports_HS2709_Crude_Petroleum_Oils_NetWeight_Tonnes",
+      "ref_dt": "2023-02-01",
+      "release_dt": "",
+      "evidence_url": "https://stat.gov.kz/upload/iblock/7f3/qtfcsc6trad12tru0uw6xacy3gln1b2s/%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%20%D0%A0%D0%9A.pdf",
+      "tier": "none",
+      "note": "4월 14일 통계청 보고서에서 1~2월 누적 원유 수출액 비중을 확인했다. 2월 HS 2709 수출 순중량의 최초 공개일은 확인되지 않았다."
+    },
+    {
+      "col_name": "Com_StatGovKZ_Monthly_Exports_HS2709_Crude_Petroleum_Oils_NetWeight_Tonnes",
+      "ref_dt": "2023-03-01",
+      "release_dt": "",
+      "evidence_url": "https://stat.gov.kz/upload/iblock/c44/0eet31uih0vswone45ohugbwcejp2gym/%D0%92%D0%BD%D0%B5%D1%88%D0%BD%D0%B5%D1%82%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BE%D0%B1%D0%BE%D1%80%D0%BE%D1%82%20%D0%A0%D0%9A.pdf",
+      "tier": "none",
+      "note": "5월 15일 통계청 보고서에서 1~3월 누적 대외무역 발표를 확인했다. 3월 HS 2709 수출 순중량의 최초 공개일은 확인되지 않았다."
+    },
+    {
+      "col_name": "Com_StatGovKZ_Monthly_Exports_HS2709_Crude_Petroleum_Oils_NetWeight_Tonnes",
+      "ref_dt": "2023-04-01",
+      "release_dt": "",
+      "evidence_url": "https://azh.kz/ru/news/view/92272",
+      "tier": "none",
+      "note": "6월 29일 현지 기사가 통계청의 1~4월 누적 원유 수출량 약 2,350만 톤을 인용했다. 4월 HS 2709 수출 순중량의 최초 공개일은 확인되지 않았다."
+    }
+  ],
+  "notes": "Exa 크레딧 소진으로 일반 웹 검색을 사용했다. 통계청 품목별 자료실에서 확인한 2024-07-25 게시물은 2023년 연간 확정본이다. 월별 최초 공개를 입증하는 근거를 확보하지 못해 4개 기간의 release_dt를 비워 뒀다. [통계청 HS 4·6·10자리 자료실](https://stat.gov.kz/ru/industries/economy/foreign-market/spreadsheets/?name=40113&period=&type=&year=2023)"
+}

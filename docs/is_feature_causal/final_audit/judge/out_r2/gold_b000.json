@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 3069,
+      "news_claim": "기사는 전주 금요일 발표된 자료에서 12월 미국 임금 상승세가 둔화됐다고 전했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 9~15일 신규 발표가 없어 전주와 이번 주의 마지막 공개값은 모두 4.9379%다. 직전 발표 간 하락(12월 2일 5.0913% → 1월 6일 4.9379%)은 전주에 확인됐다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "1월 9일 기사는 1월 6일 발표를 인용했다. 임금 둔화는 1월 2~8일 주에 기록한다.",
+      "reading": "none"
+    }
+  ]
+}

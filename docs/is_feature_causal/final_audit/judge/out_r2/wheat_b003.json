@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 6370,
+      "news_claim": "기사는 캐나다 통계청이 캐나다 밀 수확량을 전년 기록보다 소폭 적은 3,550만 톤으로 전망했으며, 이 물량이 세계 공급을 안정적으로 유지할 만큼 많다고 설명한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "Com_StatCan_Statistics_Canada_Table_32_10_0359_01_Wheat_Production_Canada__release_actual",
+      "data_dir": "na",
+      "data_evidence": "8월 25~31일 AAFC 신규 발표가 없어 두 주말의 최신값은 모두 3,485.5만 톤이다. 8월 20일 AAFC 발표는 직전 3,443.3만 톤 대비 1.2256% 상향이었다. 대체 계열의 발표값은 입력에 없다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "no",
+      "verdict": "오매핑",
+      "note": "캐나다 통계청 생산량 계열로 교체하고 3,550만 톤의 공개일을 확인할 것. 감소는 전년 대비이며, 기사는 여전히 충분한 공급을 밀 가격 하락의 배경으로 설명한다.",
+      "reading": "none"
+    }
+  ]
+}

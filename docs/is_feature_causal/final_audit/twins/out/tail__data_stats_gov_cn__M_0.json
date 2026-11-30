@@ -1,0 +1,69 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2020-09-01",
+      "release_dt": "2020-09-30",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900863.html",
+      "tier": "official_page",
+      "note": "현지 09:00 공개. 건설업 비즈니스 활동지수 60.2%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2020-10-01",
+      "release_dt": "2020-10-31",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900899.html",
+      "tier": "official_page",
+      "note": "현지 09:00 공개. 건설업 비즈니스 활동지수 59.8%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2020-11-01",
+      "release_dt": "2020-11-30",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900921.html",
+      "tier": "official_page",
+      "note": "현지 09:00 공개. 건설업 비즈니스 활동지수 60.5%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2020-12-01",
+      "release_dt": "2020-12-31",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900951.html",
+      "tier": "official_page",
+      "note": "현지 09:00 공개. 건설업 비즈니스 활동지수 60.7%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-03-01",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202403/t20240318_1948006.html",
+      "tier": "official_page",
+      "note": "공식 사전 일정대로 2월분을 3월 1일 현지 09:30에 공개. 건설업 비즈니스 활동지수 53.5%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-03-31",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202404/t20240411_1948446.html",
+      "tier": "official_page",
+      "note": "발표문에 표시된 공개 시각은 3월 31일 현지 09:30. 건설업 비즈니스 활동지수 56.2%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-04-30",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202404/t20240430_1948787.html",
+      "tier": "official_page",
+      "note": "현지 09:30 공개. 건설업 비즈니스 활동지수 56.3%."
+    },
+    {
+      "col_name": "Com_NBS_China_Construction_PMI_Seasonlly_Adjusted",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-05-31",
+      "evidence_url": "https://www.stats.gov.cn/sj/zxfb/202405/t20240531_1954176.html",
+      "tier": "official_page",
+      "note": "현지 09:30 공개. 건설업 비즈니스 활동지수 54.4%."
+    }
+  ],
+  "notes": "Exa 크레딧 한도 오류로 대체 웹 검색을 사용했다. 8건 모두 중국 국가통계국의 월별 PMI 발표문에서 계절조정 건설업 비즈니스 활동지수(建筑业商务活动指数)와 중국 현지 공개일을 확인했다."
+}

@@ -1,0 +1,93 @@
+{
+  "releases": [
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2023-09-01",
+      "release_dt": "2023-09-18",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2023/09/high-mortgage-rates-continue-to-weaken-builder-confidence",
+      "tier": "official_page",
+      "note": "9월 전국 HMI 최초 발표치는 45. 이후 10월 발표에서 44로 하향 수정됐다."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-10-17",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2023/10/mortgage-rates-well-above-7-percent-continue-to-hammer-builder-confidence",
+      "tier": "official_page",
+      "note": "10월 전국 HMI 최초 발표치는 40."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2023-11-16",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2023/11/builder-sentiment-down-again-but-better-building-conditions-are-in-view",
+      "tier": "official_page",
+      "note": "11월 전국 HMI 최초 발표치는 34."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2023-12-18",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2023/12/builder-sentiment-rises-on-falling-interest-rates",
+      "tier": "official_page",
+      "note": "12월 전국 HMI 최초 발표치는 37."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-01-17",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/01/builder-sentiment-surges-on-falling-interest-rates",
+      "tier": "official_page",
+      "note": "1월 전국 HMI 최초 발표치는 44."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-02-15",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/02/builder-sentiment-posts-third-consecutive-monthly-gain",
+      "tier": "official_page",
+      "note": "2월 전국 HMI 최초 발표치는 48."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-03-18",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/03/builder-sentiment-rises-above-breakeven-point",
+      "tier": "official_page",
+      "note": "3월 전국 HMI 최초 발표치는 51."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-04-15",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/04/builder-sentiment-unchanged-in-april",
+      "tier": "official_page",
+      "note": "4월 전국 HMI 최초 발표치는 51."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-05-15",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/05/higher-mortgage-rates-hammer-builder-confidence-in-may",
+      "tier": "official_page",
+      "note": "5월 전국 HMI 최초 발표치는 45."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-06-01",
+      "release_dt": "2024-06-19",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/06/high-mortgage-rates-act-as-a-drag-on-builder-confidence",
+      "tier": "official_page",
+      "note": "6월 전국 HMI 최초 발표치는 43."
+    },
+    {
+      "col_name": "Auto_nahb_org__nahb_wells_fargo_national_hmi_index_sa",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-07-16",
+      "evidence_url": "https://www.nahb.org/news-and-economics/press-releases/2024/07/high-mortgage-rates-continue-to-hold-back-builder-confidence",
+      "tier": "official_page",
+      "note": "7월 전국 HMI 최초 발표치는 42."
+    }
+  ],
+  "notes": "dt_convention이 비어 있어 월간 빈도(M)에 따라 ref_dt가 속한 달을 기준기간으로 해석했다. 11개 기준월 모두 해당 월에 공개됐으며, 최초 공개일은 NAHB 공식 보도자료에 표시된 미국 동부 현지 날짜로 확인했다. Exa 검색은 크레딧 한도 오류(HTTP 402)로 결과를 반환하지 않아 기본 웹 검색으로 공식 보도자료를 확인했다."
+}

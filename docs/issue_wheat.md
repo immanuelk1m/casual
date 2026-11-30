@@ -68,3 +68,14 @@
 1. **db**: WASDE 미국 밀 기말재고와 러시아 월간 계열을 추가하고, 연간 PSD를 발표 차수별로 저장한다. 그다음 답지의 연간 PSD 행을 옮긴다.
 2. **db**: 발표일 계열과 밀 parquet를 만든다.
 3. **노트북**: 밀 노트북이 없다.
+
+
+## 최종 검토 (2026-11-30): 답지 ↔ DB 100% 대조
+기준은 Postgres `value`·`value_manifest`다(parquet는 기준이 아니다). 합격 기준은 `docs/is_feature_causal/final_audit/audit.py`이고, 6탭 모두 위반 0으로 exit 0이다.
+- 검사: F1 manifest 없음, F2 값 없음, F3 계열 시작 전, F4 빈도 창보다 오래된 값, F5 발표일 계열인데 그 주 발표 없음, F6 등락률 ≠ `raw.futures_front_weekly`, F7 중복·작용 값, F8/F9 월·분기·연 원 계열(발표일 쌍둥이로 바꿔야 함).
+- 밀 탭: 9,485행 → **8,601행**. 쌍둥이·동일 계열 전환 1,323행, 행 삭제 884행(발표 주 아님·중복), D열 비움 92행(그 주 DB 값·발표일 공식 출처 없음), 더 맞는 변수로 이동 57행, 예외 유지 5행(`final_audit/accepted.csv`).
+- DB(6탭 공통): codex 백필 493값·42열(`docs/backfill_values.csv`, 열마다 DB와 겹치는 값 2개 이상 일치할 때만 넣음), 새 발표일 쌍둥이 `__release_actual` 153열 2,948행(근거 `docs/release_dates_monthly.csv`), riotinto handler 백필(petronet·worldbank·api·esmis·comtrade·ECB), 발표일 계열 20열에 `dt_basis='publication'` 표시.
+- 행별 판정: codex 3차례(3,464·503·48행). 기록은 `docs/issue_final_review.csv`(round = judge_r2~r4). 규칙은 18차와 같다(시점불일치 → 삭제, 오매핑 → 이동 또는 비움, 발표일을 공식 출처로 확인하지 못한 기준기간에 걸린 행은 삭제하지 않고 D열만 비움).
+- WASDE 국가별 계열 16개(1,484행)를 riotinto `usda_gov__wasde`로 새로 넣고, FAS PSD 행 899개를 발표일 기준 WASDE 열로 옮겼다.
+- 남은 사항: Comtrade 우크라이나는 2025-09 이후 보고가 없다. 겨울밀 작황(12~3월)은 USDA 주간 전국치가 없다.
+- 답지 `db/answer.xlsx`를 시트에서 다시 내려받았다(감사 스냅샷과 col_name·grain_id 일치 확인).

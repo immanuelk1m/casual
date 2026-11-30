@@ -1,0 +1,13 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_GACC_Refined_Petroleum_Products_Major_Export_Commodities_In_Quantity_And_Value_Current_Month_Quantity",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-04-08",
+      "evidence_url": "http://english.customs.gov.cn/Statics/271edd94-6eea-432e-9b1b-ff10c742cd9b.html",
+      "tier": "official_page",
+      "note": "확인된 가장 이른 단월 표의 게시일이다. 해관총서 영문 월보 제13표에 2026년 1월 정제유 수출량 431만 톤이 직접 기재돼 있다."
+    }
+  ],
+  "notes": "3월 10일 보도에는 1~2월 누계와 2월 단월 수치가 함께 실려 1월분을 역산할 수 있었다. 공식 일정표에는 3월 18일에 1월과 2월 월보를 함께 공개할 예정이라고 명시돼 있었으나, 그날 정제유 1월 단월 표가 실제로 게시됐는지는 확인되지 않았다. Exa 크레딧 한도로 대체 웹 검색과 원문 조회를 사용했다. [3월 10일 보도](https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=9fefbd55-780d-4df0-ac93-2da09a543a51) · [해관총서 공개 일정](https://xinwen.bjd.com.cn/content/s6938c3c2e4b0377c883a6b75.html)"
+}

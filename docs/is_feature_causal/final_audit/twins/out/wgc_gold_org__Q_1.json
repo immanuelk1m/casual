@@ -1,0 +1,29 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2025-03-31",
+      "release_dt": "2025-04-30",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2025",
+      "tier": "official_page",
+      "note": "WGC 1분기 보고서와 같은 날 나온 보도자료에서 OTC 포함 세계 금 총수요 1,206톤을 공개했다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2025-06-30",
+      "release_dt": "2025-07-31",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2025",
+      "tier": "official_page",
+      "note": "WGC 2분기 보고서와 같은 날 나온 보도자료에서 OTC 포함 세계 금 총수요 1,249톤을 공개했다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2025-09-30",
+      "release_dt": "2025-10-30",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2025",
+      "tier": "official_page",
+      "note": "WGC 3분기 보고서와 같은 날 나온 보도자료에서 OTC 포함 세계 금 총수요 1,313톤을 공개했다."
+    }
+  ],
+  "notes": "기준일은 각 분기 말일로 해석했다. Exa가 사용 한도 오류(402)를 반환해 일반 웹 검색으로 WGC 공식 보고서와 보도자료의 런던 현지 발행일을 확인했다."
+}

@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 2866,
+      "news_claim": "앵글로아메리칸은 로스브론세스 광산의 원광 품위 저하와 물류 문제로 회사 구리 생산을 약 20만 톤 줄인다고 밝혔다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2월 8일 발표값 229,900톤이 전주와 이번 주에 동일하게 유지됐으며 4월 8~14일 신규 발표는 없었다. 4월 23일에는 198,100톤이 발표됐다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 로스브론세스 운영 차질에 따른 회사 전체 감산 계획이라고 명시. 기사 속 약 20만 톤은 감산 규모다.",
+      "reading": "none"
+    },
+    {
+      "row": 2872,
+      "news_claim": "앵글로아메리칸이 구리 생산을 약 20만 톤 줄이겠다고 밝힌 것이 공급 부족 우려를 키웠다고 기사는 전한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2월 8일 발표값 229,900톤이 전주와 이번 주에 동일하게 유지됐으며 4월 8~14일 신규 발표는 없었다. 이후 4월 23일 발표값은 198,100톤으로 직전 발표보다 31,800톤 줄었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 약 20만 톤은 회사가 밝힌 감산 규모다. 4월 23일 실적 감소와 감산 계획의 연결은 제공 자료에서 확인되지 않는다.",
+      "reading": "none"
+    },
+    {
+      "row": 4820,
+      "news_claim": "앵글로아메리칸은 2025년 1~9월 구리 생산량이 감소했고 연초보다 공급이 빠듯해졌다고 밝혔다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "10월 28일 발표값 183,500톤이 전주와 이번 주에 동일하게 유지됐다. 11월 24~30일 신규 발표가 없고, 기사에서 언급한 1~9월 누계의 비교 수치도 제공되지 않았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "10월 발표를 11월 기사에서 재인용했다. 요인 문구는 앵글로아메리칸 1~9월 구리 생산 감소로 수정. 연간 생산 전망을 하향한 회사는 글렌코어다.",
+      "reading": "none"
+    }
+  ]
+}

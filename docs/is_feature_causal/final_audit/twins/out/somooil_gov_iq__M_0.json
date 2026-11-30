@@ -1,0 +1,157 @@
+{
+  "releases": [
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-02-02",
+      "evidence_url": "https://en.964media.com/11238/",
+      "tier": "news_secondary",
+      "note": "이라크 석유부가 SOMO 잠정치 103,508,438배럴과 일평균 3,338,982배럴을 공개했다. 확정치는 3월 2일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-03-03",
+      "evidence_url": "https://t.me/s/ministry_of_oil?before=4312",
+      "tier": "official_page",
+      "note": "이라크 석유부 공식 채널에 잠정치 99,592,311배럴과 일평균 3,434,218배럴이 게시됐다. 확정치는 3월 28일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-04-04",
+      "evidence_url": "https://www.iraqoilreport.com/news/iraq-crude-exports-steady-in-march-46420/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 입수한 석유부 자료에서 월평균 3.423백만 배럴/일을 공개했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-05-02",
+      "evidence_url": "https://www.iraqoilreport.com/news/april-oil-exports-dip-slightly-46487/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 석유부 고위 관계자를 인용해 월평균 3.413백만 배럴/일을 보도했다. 석유부 확정치는 5월 29일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-06-05",
+      "evidence_url": "https://www.iraqoilreport.com/news/iraqs-may-exports-fall-as-opec-plus-extends-cuts-46556/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report는 최초 기사에서 3.350백만 배럴/일을 보도했고 이후 석유부 수치인 3.359백만 배럴/일로 수정했다. 기사의 수정일은 확인되지 않았다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-06-01",
+      "release_dt": "2024-07-28",
+      "evidence_url": "https://shafaq.com/en/Economy/Iraq-s-oil-exports-hit-102-million-barrels-in-June-official-data-shows",
+      "tier": "news_secondary",
+      "note": "Shafaq이 석유부의 당일 발표를 인용해 SOMO 확정치 102,314,548배럴을 보도했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-08-10",
+      "evidence_url": "https://www.iraqoilreport.com/news/july-crude-exports-continue-upward-trend-46625/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 이라크 석유 당국자를 인용해 월 전체 수출을 3.486백만 배럴/일로 보도했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-08-01",
+      "release_dt": "2024-09-06",
+      "evidence_url": "https://www.iraqoilreport.com/news/august-crude-exports-dip-as-opec-plus-compliance-pressure-rises-46655/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 석유부 자료의 3.414백만 배럴/일을 보도했다. 석유부 확정치는 9월 26일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-10-04",
+      "evidence_url": "https://www.iraqoilreport.com/news/september-exports-fall-as-iraq-claims-opec-quota-compliance-46698/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 석유부 자료의 3.310백만 배럴/일을 보도했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-11-01",
+      "evidence_url": "https://www.cnbcarabia.com/130035/2024/01/11/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82..-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%81%D9%8A-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A5%D9%84%D9%89-3.327-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D9%8B",
+      "tier": "news_secondary",
+      "note": "CNBC Arabia가 Reuters를 인용해 3.327백만 배럴/일을 보도했다. 석유부 확정치는 11월 26일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2024-12-05",
+      "evidence_url": "https://www.iraqoilreport.com/news/oil-exports-recede-as-opec-plus-extends-cuts-46826/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 석유부 고위 관계자를 인용해 3.296백만 배럴/일을 보도했다. SOMO 수출표 발행일은 12월 25일이다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2024-12-01",
+      "release_dt": "2025-01-07",
+      "evidence_url": "https://www.iraqoilreport.com/news/iraqs-2024-oil-exports-recede-to-9-year-low-46864/",
+      "tier": "news_secondary",
+      "note": "Iraq Oil Report가 석유부 자료의 3.259백만 배럴/일을 보도했다. 석유부는 1월 23일 월간 수출량을 발표했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2025-11-01",
+      "release_dt": "2025-12-14",
+      "evidence_url": "https://www.somooil.gov.iq/en/researches",
+      "tier": "official_page",
+      "note": "SOMO 원유·석유제품 수출 월간 보고서 목록에 표시된 게시일이다. 석유부 확정치는 12월 25일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2025-12-01",
+      "release_dt": "2026-01-04",
+      "evidence_url": "https://www.somooil.gov.iq/en/researches",
+      "tier": "official_page",
+      "note": "SOMO 원유·석유제품 수출 월간 보고서 목록에 표시된 게시일이다. 석유부는 1월 25일 월간 수출량을 발표했다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-02-01",
+      "evidence_url": "https://www.somooil.gov.iq/en/researches",
+      "tier": "official_page",
+      "note": "SOMO 원유·석유제품 수출 월간 보고서 목록에 표시된 게시일이다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2026-02-01",
+      "release_dt": "2026-03-01",
+      "evidence_url": "https://www.somooil.gov.iq/en/researches",
+      "tier": "official_page",
+      "note": "SOMO 원유·석유제품 수출 월간 보고서 목록에 표시된 게시일이다. 석유부 확정치는 3월 26일 발표됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2026-03-01",
+      "release_dt": "2026-04-13",
+      "evidence_url": "https://ina.iq/ar/economie/260679-.html",
+      "tier": "news_secondary",
+      "note": "이라크 국영통신 INA가 석유부의 당일 발표를 인용해 콘덴세이트 포함 18,604,951배럴을 보도했다. SOMO 상세 보고서는 4월 15일 게시됐다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2026-04-01",
+      "release_dt": "2026-05-18",
+      "evidence_url": "https://en.964media.com/47719/",
+      "tier": "news_secondary",
+      "note": "964media가 호르무즈 해협 운송 차질 기간의 석유부 당일 발표를 인용했다. 콘덴세이트 포함 월간 수출량은 9,884,130배럴이다."
+    },
+    {
+      "col_name": "Energy_SOMO_Iraq_Crude_Oil_Exports_MBD",
+      "ref_dt": "2026-08-01",
+      "release_dt": "2026-09-06",
+      "evidence_url": "https://www.somooil.gov.iq/en/researches",
+      "tier": "official_page",
+      "note": "SOMO 보고서는 바스라와 제이한 경로를 합산해 73,687,617배럴, 일평균 2.377백만 배럴을 공개했다. 앞선 보도에서 동일 범위의 합계는 확인되지 않았다."
+    }
+  ],
+  "notes": "19개 기준월을 `freq=M`에 따라 해석했다. 공개일은 이라크 현지 날짜이며, SOMO 또는 석유부의 월 전체 원유 수출 잠정 실적을 인용한 동시대 기사도 최초 공개 근거로 사용했다. Exa 크레딧 한도 오류로 기본 웹 검색을 사용했다. SOMO 보고서 목록은 직접 열람이 차단되어 검색 색인에 표시된 보고서 제목과 게시일을 확인했다. 명목 일정으로 날짜를 보정하지 않았다."
+}

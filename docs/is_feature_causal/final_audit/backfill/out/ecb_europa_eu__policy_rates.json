@@ -1,0 +1,149 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "1999-01-01",
+      "value": 2.0,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "ECB 공식 이력의 1월 1일 시행 금리 2.00%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "1999-01-02",
+      "value": 2.0,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "1월 1일 시행 금리 2.00%가 1월 4일 변경 전까지 유효해 주말 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "1999-01-03",
+      "value": 2.0,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "1월 1일 시행 금리 2.00%가 1월 4일 변경 전까지 유효해 주말 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-12",
+      "value": 2.5,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "9월 16일 시행된 ECB 공식 금리 2.50%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-13",
+      "value": 2.5,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "9월 16일 시행된 ECB 공식 금리 2.50%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-14",
+      "value": 2.5,
+      "is_check": true,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "9월 16일 시행된 ECB 공식 금리 2.50%가 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-19",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-20",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-21",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-22",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-23",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-26",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-27",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-28",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "tier": "official_page",
+      "note": "DB 표본과 일치하는 9월 16일 시행 금리 2.50%가 이날도 유효."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-29",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "tier": "official_page",
+      "note": "ECB가 10월 29일 DB 표본과 같은 2.50%로 동결을 발표."
+    },
+    {
+      "col_name": "Com_ECB_Deposit_Facility_Date_Of_Changes_Raw_Data_Level",
+      "dt": "2026-10-30",
+      "value": 2.5,
+      "is_check": false,
+      "evidence_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "tier": "official_page",
+      "note": "10월 29일 동결 결정으로 2.50%가 이날도 유효."
+    }
+  ],
+  "notes": "요청한 거래일 10개 모두 연 2.50%이며, DB 표본 6개는 ECB 공식 시행 금리와 일치했다. ECB 일별 CSV에 접근할 수 없어 공식 금리 이력의 시행 구간과 10월 29일 동결 결정으로 날짜별 적용값을 확인했다. 예비치·수정치 구분이 없는 정책 결정 금리다. Exa 크레딧 한도로 웹 검색을 사용했다."
+}

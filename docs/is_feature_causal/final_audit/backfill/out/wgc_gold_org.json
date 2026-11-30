@@ -1,0 +1,140 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2022-07-01",
+      "value": 1215.2,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2022/supply",
+      "tier": "official_page",
+      "note": "2022년 3분기 최초 발표의 총공급 수치다. WGC 정의상 OTC 포함 총수요와 같으며, Reuters가 같은 발표의 Total Demand 행에서 1215.2t를 확인했다. 후속 2022년 연간판은 1204.5t다. [Reuters 보도](https://www.marketscreener.com/news/latest/Record-central-bank-buying-lifts-global-gold-demand-WGC-says-42158229/)"
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2022-10-01",
+      "value": 1217.0,
+      "is_check": false,
+      "evidence_url": "https://www.investing.com/news/economy/central-banks-bought-the-most-gold-on-record-last-year-wgc-says-2998175",
+      "tier": "news_secondary",
+      "note": "Reuters가 전재한 WGC 2022년 연간 보고서의 Q4 22 열과 Total Demand 행에서 확인한 최초 발표치다. OTC를 포함한다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2023-01-01",
+      "value": 1174.4,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2023",
+      "tier": "official_page",
+      "note": "2023년 1분기 최초 보고서의 OTC 포함 총수요다. 다음 분기 보고서에서 1204.9t로 수정됐다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2023-04-01",
+      "value": 1255.2,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2023",
+      "tier": "official_page",
+      "note": "2023년 2분기 최초 보고서의 OTC 포함 총수요다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2024-01-01",
+      "value": 1238.3,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2024",
+      "tier": "official_page",
+      "note": "2024년 1분기 최초 보고서의 OTC 포함 총수요다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2024-04-01",
+      "value": 1258.2,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2024",
+      "tier": "official_page",
+      "note": "2024년 2분기 최초 보고서의 OTC 포함 총수요다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2024-07-01",
+      "value": 1313.0,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2024",
+      "tier": "official_page",
+      "note": "2024년 3분기 최초 보고서의 OTC 포함 총수요다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2024-10-01",
+      "value": 1297.4,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024",
+      "tier": "official_page",
+      "note": "2024년 연간 보고서에 처음 발표된 4분기 OTC 포함 총수요다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2025-01-01",
+      "value": 1206.0,
+      "is_check": false,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2025",
+      "tier": "official_page",
+      "note": "2025년 1분기 최초 보고서의 OTC 포함 총수요다. DB 표본 2025-03-31과 같은 분기다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2025-03-31",
+      "value": 1206.0,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2025",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 발표치가 일치한다. 다음 분기 보고서의 수정치는 1174.5t다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2025-06-30",
+      "value": 1248.8,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2025",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 발표치가 일치한다. 다음 분기 보고서의 수정치는 1226.8t다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2025-09-30",
+      "value": 1313.1,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2025",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 발표치가 일치한다. 2026년 1분기 보고서의 수정치는 1357.3t다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2026-03-31",
+      "value": 1230.9,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2026",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 발표치가 일치한다. 다음 분기 보고서의 수정치는 1253.1t다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2026-06-30",
+      "value": 1268.9,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q2-2026",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 발표치가 일치한다. 다음 분기 보고서의 수정치는 1254.5t다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "dt": "2026-09-30",
+      "value": 1368.6,
+      "is_check": true,
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026",
+      "tier": "official_page",
+      "note": "DB 표본과 최초 보고서의 OTC 포함 총수요가 일치한다."
+    }
+  ],
+  "notes": "요청 9개 날짜의 값을 모두 확인했다. DB 표본 6개는 모두 해당 분기 최초 발표의 OTC 포함 총수요와 일치해 백필에도 최초 발표치를 적용했다. need와 dt_convention은 분기 시작일을 가리키고 DB 표본은 분기 종료일로 저장돼 있어 각 입력 날짜를 그대로 사용했다. 따라서 2025-01-01과 2025-03-31은 같은 분기다. Exa 크레딧 한도로 일반 웹 검색을 사용했다."
+}

@@ -1,0 +1,57 @@
+너는 commodity DB의 빈 구간을 채우기 위해 공식 과거 값을 찾는다. 셸 명령은 쓰지 않는다. exa 웹 검색·크롤 도구(없으면 웹 검색)로 직접 찾는다.
+
+## 규칙
+- 대상 열마다 `need`에 적힌 날짜(dt)의 값을 찾는다. dt 규칙은 `dt_convention`과 `db_sample`(DB에 이미 있는 행)을 그대로 따른다. 단위·스케일·부호도 db_sample과 같게 맞춘다.
+- 출처 우선순위: 1) 발표 기관의 공식 아카이브·보고서·데이터 파일(`source_hint`) 2) 공식 수치를 그대로 옮긴 통신 기사(Reuters, Bloomberg, S&P Global, Argus, 해당국 통신사) 3) 데이터 벤더 캘린더(investing.com 등).
+- 같은 기간 값이 여러 판(예비치·수정치)으로 있으면, db_sample과 겹치는 기간에서 DB가 어느 판을 저장했는지 먼저 확인하고 같은 판을 쓴다. 판단 근거를 note에 쓴다.
+- db_sample의 dt 가운데 최소 2개를 `check` 행으로 다시 찾아 넣는다(값이 DB와 같은지 대조용). check 행은 is_check=true.
+- 찾지 못한 dt는 행을 만들지 않는다. 추측·보간·계산으로 만들지 않는다. 다만 공식 표가 수준값만 주고 대상이 그 차분(주간 변화 등)이면, 공식 수준값 두 개의 차로 계산해도 되고 note에 "차분 계산"이라고 쓴다.
+- 대상 열이 공식적으로 존재하지 않던 기간(예: 그룹 결성 전, 통계 개시 전)은 notes에 적는다.
+- tier: official_page | official_file | news_secondary | data_vendor.
+
+```json
+{
+ "source": "franceagrimer_fr__balance_sheet",
+ "targets": [
+  {
+   "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+   "name": "FranceAgriMer French Grain Maize Market Ending Stocks Forecast",
+   "unit": "Mt",
+   "freq": "M",
+   "weekly_lag": 0,
+   "dt_convention": "발표일(공개일)",
+   "measure_basis": null,
+   "source_hint": null,
+   "db_sample": [
+    [
+     "2026-05-15",
+     2.365567590462675
+    ],
+    [
+     "2026-06-22",
+     2.4969618404626743
+    ],
+    [
+     "2026-07-17",
+     2.496904040462674
+    ],
+    [
+     "2026-06-22",
+     2.4969618404626743
+    ],
+    [
+     "2026-07-17",
+     2.496904040462674
+    ],
+    [
+     "2026-10-01",
+     1.4584085919999998
+    ]
+   ],
+   "need": [
+    "2023-11-18 ~ 2024-02-18 사이의 모든 발표 (dt = 발표일)"
+   ]
+  }
+ ]
+}
+```

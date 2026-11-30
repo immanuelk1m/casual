@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 11250,
+      "news_claim": "기사는 전주 공개된 중국 주택가격이 9년 만에 가장 빠른 속도로 하락했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "8월 19~25일 신규 발표가 없었다. 전주와 이번 주에 확인 가능한 최신값은 모두 8월 15일 발표된 -4.5%였다. 직전 발표값은 7월 15일 -3.9%로, -0.6%p는 8월 15일 발표 당시의 변화다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "8월 25일 주의 신규 발표로 쓰려면 제외한다. 기사 근거는 8월 18일 종료 주의 8월 15일 발표다.",
+      "reading": "none"
+    },
+    {
+      "row": 11553,
+      "news_claim": "기사는 중국의 8월 신규주택 가격 상승세가 둔화됐다고 보도했으며 비교 기준과 수치는 제시하지 않았다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 2~8일 신규 발표가 없었다. 전주와 이번 주에 확인 가능한 최신값은 모두 8월 15일 발표된 -4.5%였다. 다음 발표는 9월 14일 -4.9%로, 이 계열의 전년 대비 하락폭은 0.4%p 확대됐다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 신규주택 가격 상승률이 전월비인지 전년비인지 확인이 필요하다. 현 계열의 8월 수치는 기사 게재 후인 9월 14일에 공개됐다.",
+      "reading": "none"
+    }
+  ]
+}

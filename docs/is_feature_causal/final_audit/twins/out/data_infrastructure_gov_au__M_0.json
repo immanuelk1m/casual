@@ -1,0 +1,277 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-07-01",
+      "release_dt": "2023-09-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jul-2023",
+      "tier": "official_page",
+      "note": "당시 보고서명은 International Trade in Goods and Services, Australia."
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-08-01",
+      "release_dt": "2023-10-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/aug-2023",
+      "tier": "official_page",
+      "note": "당시 보고서명은 International Trade in Goods and Services, Australia."
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-09-01",
+      "release_dt": "2023-11-02",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/sep-2023",
+      "tier": "official_page",
+      "note": "이 기준월부터 보고서명이 International Trade in Goods로 변경됐다. 당시 업계 보도에서도 같은 날 밀을 포함한 곡물 수출 데이터가 공개됐음을 확인했다. [Grain Journal](https://www.grainjournal.com/article/307750/australia-repeats-record-year-of-grain-exports)"
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-12-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2023",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2024-01-11",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/nov-2023",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2024-02-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/dec-2023",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-03-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jan-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-04-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/feb-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-05-02",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/mar-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-06-06",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/apr-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-07-04",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/may-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-06-01",
+      "release_dt": "2024-08-01",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jun-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-07-01",
+      "release_dt": "2024-09-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jul-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-08-01",
+      "release_dt": "2024-10-03",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/aug-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-11-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/sep-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-12-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2025-01-09",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/nov-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2024-12-01",
+      "release_dt": "2025-02-06",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/dec-2024",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-01-01",
+      "release_dt": "2025-03-06",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jan-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-02-01",
+      "release_dt": "2025-04-03",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/feb-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-03-01",
+      "release_dt": "2025-05-01",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/mar-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-04-01",
+      "release_dt": "2025-06-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/apr-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-05-01",
+      "release_dt": "2025-07-03",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/may-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-06-01",
+      "release_dt": "2025-08-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jun-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-07-01",
+      "release_dt": "2025-09-04",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jul-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-08-01",
+      "release_dt": "2025-10-02",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/aug-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-09-01",
+      "release_dt": "2025-11-06",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/sep-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-10-01",
+      "release_dt": "2025-12-04",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/oct-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-11-01",
+      "release_dt": "2026-01-08",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/nov-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2025-12-01",
+      "release_dt": "2026-02-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/dec-2025",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-03-05",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/jan-2026",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2026-02-01",
+      "release_dt": "2026-04-02",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/feb-2026",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2026-03-01",
+      "release_dt": "2026-05-07",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/mar-2026",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_ABS_Australia_Wheat_Exports_Tonnes",
+      "ref_dt": "2026-04-01",
+      "release_dt": "2026-06-04",
+      "evidence_url": "https://www.abs.gov.au/statistics/economy/international-trade/international-trade-goods/apr-2026",
+      "tier": "official_page",
+      "note": ""
+    }
+  ],
+  "notes": "34개 기준일은 해당 월 전체로 해석했다. release_dt는 각 ABS 월보의 실제 Released 날짜를 호주 현지 날짜로 옮긴 값이다. ABS 공개 지침 §10.12와 §10.23 및 표 10.1에 따라 상세 수출 수량 데이터가 이용 가능해지는 날짜를 각 월보 발행일에 연결했다. National Freight Data Hub 수출 ZIP의 월별 최초 게시일은 확인되지 않았으며, 카탈로그는 최신 수록 데이터에도 약 3개월의 시차가 있다고 명시한다. Exa가 크레딧 한도 오류를 반환해 ABS 원문을 직접 조회했다. [ABS 공개 지침](https://www.abs.gov.au/statistics/detailed-methodology-information/concepts-sources-methods/international-merchandise-trade-australia-concepts-sources-and-methods/2018/data-dissemination) · [National Freight Data Hub 카탈로그](https://catalogue.data.infrastructure.gov.au/dataset/abs-data-for-international-merchandise-trade)"
+}

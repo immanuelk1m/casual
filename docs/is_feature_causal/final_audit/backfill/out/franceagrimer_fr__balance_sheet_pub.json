@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2023-12-13",
+      "value": 1.997,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_Decembre%202023_en%20ligne_2.pdf",
+      "tier": "official_file",
+      "note": "2023/24 프랑스 곡립 옥수수 시장 기말재고의 12월 발표 전망치. 2026년 5·6월 DB 표본이 각 월의 당해 작황연도 전망치와 천 톤 정밀도에서 일치해 같은 월별 전망 열을 사용했다. 원문 1,997천 톤을 Mt로 환산했다."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2024-01-17",
+      "value": 2.183,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_17%20Janvier%202024_vf_2.pdf",
+      "tier": "official_file",
+      "note": "2023/24 프랑스 곡립 옥수수 시장 기말재고의 1월 발표 전망치. 2026년 5·6월 표본과 대조한 월별 전망 열의 원문 2,183천 톤을 Mt로 환산했다."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2024-02-14",
+      "value": 2.367,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_14%20FEVRIER%202024_vd_2.pdf",
+      "tier": "official_file",
+      "note": "2023/24 프랑스 곡립 옥수수 시장 기말재고의 2월 발표 전망치. 2026년 5·6월 표본과 대조한 월별 전망 열의 원문 2,367천 톤을 Mt로 환산했다."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-05-15",
+      "value": 2.366,
+      "is_check": true,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/2026-05/NCO-DIA-CER-CSGC-MC-13_mai_2026_SEANCE.pdf",
+      "tier": "official_file",
+      "note": "dt는 DB 표본의 대조 키다. 공식 5월 발표일은 2026-05-13이다. 2025/26 5월 전망치 2,366천 톤은 DB의 2.365567590462675 Mt를 천 톤 단위로 반올림한 값과 일치한다."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-06-22",
+      "value": 2.497,
+      "is_check": true,
+      "evidence_url": "https://www.reussir.fr/articles/marche-des-cereales-du-17-juin-2026-les-prix-du-ble-et-du-mais-sur-euronext-accentuent",
+      "tier": "news_secondary",
+      "note": "dt는 DB 표본의 대조 키다. 기사가 인용한 FranceAgriMer 6월 발표일은 2026-06-17이다. 2025/26 6월 전망치 2.497 Mt는 DB의 2.4969618404626743 Mt를 천 톤 단위로 반올림한 값과 일치한다."
+    }
+  ],
+  "notes": "FranceAgriMer 공식 아카이브에 기록된 요청 기간 내 발표는 2023-12-13, 2024-01-17, 2024-02-14 세 건이다. 과거 행의 dt는 아카이브 공개일을 적용했다. 2026년 비교 두 건은 공개 자료의 천 톤 정밀도에서 일치했으며, DB 날짜가 공식 발표일보다 각각 2일과 5일 늦다. VISIONet 원본 스프레드시트에 접근할 수 없어 DB 날짜의 근거와 반올림 전 원값은 확인하지 못했다. [FranceAgriMer 공식 발표 아카이브](https://www.franceagrimer.fr/index.php/chiffre-et-analyses-economiques/bilans-previsionnels-du-ble-tendre-des-orges-du-mais-grain-et-du)"
+}

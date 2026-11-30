@@ -1,0 +1,109 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2023-09-30",
+      "release_dt": "2023-10-18",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2023/quarterly-production-report-q3-2023/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 173.6 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2023-12-31",
+      "release_dt": "2024-01-17",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2024/quarterly-production-report-q4-2023/",
+      "tier": "official_page",
+      "note": "4분기 그룹 구리 생산량 191.5 kt와 연간 합계를 함께 공개."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2024-03-31",
+      "release_dt": "2024-04-17",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2024/quarterly-production-report-q1-2024/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 129.4 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2024-06-30",
+      "release_dt": "2024-07-17",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2024/quarterly-production-report-q2-2024/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 155.3 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2024-09-30",
+      "release_dt": "2024-10-16",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2024/quarterly-production-report-q3-2024/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 179.0 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2024-12-31",
+      "release_dt": "2025-01-16",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2025/quarterly-production-report-q4-2024/",
+      "tier": "official_page",
+      "note": "4분기 그룹 구리 생산량 200.3 kt와 연간 합계를 함께 공개."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2025-03-31",
+      "release_dt": "2025-04-16",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2025/quarterly-production-report-q1-2025/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 154.7 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2025-06-30",
+      "release_dt": "2025-07-16",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2025/quarterly-production-report-q2-2025/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 160.1 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2025-09-30",
+      "release_dt": "2025-10-23",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2025/q3-2025-production-report/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 161.8 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2025-12-31",
+      "release_dt": "2026-01-29",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2026/q4-2025-production-report/",
+      "tier": "official_page",
+      "note": "4분기 그룹 구리 생산량 177.0 kt와 연간 합계를 함께 공개."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2026-03-31",
+      "release_dt": "2026-04-15",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2026/q1-2026-quarterly-production-report/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 143.0 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2026-06-30",
+      "release_dt": "2026-07-15",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2026/q2-2026-production-report/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 142.0 kt."
+    },
+    {
+      "col_name": "Com_Antofagasta_Copper_Production_Quarterly_KT",
+      "ref_dt": "2026-09-30",
+      "release_dt": "2026-10-15",
+      "evidence_url": "https://www.antofagasta.co.uk/investors/news/2026/q3-2026-production-report/",
+      "tier": "official_page",
+      "note": "그룹 분기 구리 생산량 151.9 kt."
+    }
+  ],
+  "notes": "dt_convention과 measure_basis가 비어 있어 제공된 ref_dt를 달력 분기 말일로 해석하고 그룹의 해당 분기 구리 생산량을 확인했습니다. Exa 크레딧 한도 오류로 일반 웹 검색을 사용했으며, 13개 날짜 모두 Antofagasta 공식 보도자료의 영국 현지 발표일을 적용했습니다."
+}

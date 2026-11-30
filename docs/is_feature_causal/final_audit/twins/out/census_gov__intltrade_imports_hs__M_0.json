@@ -1,0 +1,197 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2024-09-01",
+      "release_dt": "2024-11-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2409.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2024-10-01",
+      "release_dt": "2024-12-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2410.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2024-11-01",
+      "release_dt": "2025-01-07",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2411.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2024-12-01",
+      "release_dt": "2025-02-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2412.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-01-01",
+      "release_dt": "2025-03-06",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2501.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-02-01",
+      "release_dt": "2025-04-03",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2502.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-03-01",
+      "release_dt": "2025-05-06",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2503.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-04-01",
+      "release_dt": "2025-06-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2504.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-05-01",
+      "release_dt": "2025-07-03",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2505.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-06-01",
+      "release_dt": "2025-08-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2506.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-07-01",
+      "release_dt": "2025-09-04",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2507.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-08-01",
+      "release_dt": "2025-11-19",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2508.pdf",
+      "tier": "official_page",
+      "note": "연방정부 셧다운으로 당초 2025-10-07 예정에서 연기됐다."
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-09-01",
+      "release_dt": "2025-12-11",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2509.pdf",
+      "tier": "official_page",
+      "note": "연방정부 셧다운으로 당초 2025-11-04 예정에서 연기됐다. [BEA 일정 변경 공지](https://www.bea.gov/news/blog/2025-12-04/economic-release-schedule-update)"
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-10-01",
+      "release_dt": "2026-01-08",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2510.pdf",
+      "tier": "official_page",
+      "note": "연방정부 셧다운으로 당초 2025-12-04 예정에서 연기됐다. [BEA 일정 변경 공지](https://www.bea.gov/news/blog/2025-12-19/economic-release-schedule-updates)"
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-11-01",
+      "release_dt": "2026-01-29",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2511.pdf",
+      "tier": "official_page",
+      "note": "연방정부 셧다운으로 당초 2026-01-08 예정에서 연기됐다. [BEA 일정 변경 공지](https://www.bea.gov/news/blog/2025-12-19/economic-release-schedule-updates)"
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2025-12-01",
+      "release_dt": "2026-02-19",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2512.pdf",
+      "tier": "official_page",
+      "note": "연방정부 셧다운으로 당초 2026-02-05 예정에서 연기됐으며, 2025년 연간 통계와 함께 공개됐다. [BEA 일정 변경 공지](https://www.bea.gov/news/blog/2026-01-27/economic-release-schedule-update)"
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-03-12",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2601.pdf",
+      "tier": "official_page",
+      "note": "셧다운 이후 일정 조정으로 당초 2026-03-05 예정에서 연기됐다. [BEA 일정 변경 공지](https://www.bea.gov/news/blog/2026-02-23/economic-release-schedule-update)"
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-02-01",
+      "release_dt": "2026-04-02",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2602.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-03-01",
+      "release_dt": "2026-05-05",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2603.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-04-01",
+      "release_dt": "2026-06-09",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2604.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-05-01",
+      "release_dt": "2026-07-07",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2605.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-06-01",
+      "release_dt": "2026-08-04",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2606.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-07-01",
+      "release_dt": "2026-09-03",
+      "evidence_url": "https://www.census.gov/foreign-trade/Press-Release/ft900/ft900_2607.pdf",
+      "tier": "official_page",
+      "note": ""
+    },
+    {
+      "col_name": "Com_USCensus_Refined_Copper_Cathodes_Import_Quantity_Monthly",
+      "ref_dt": "2026-08-01",
+      "release_dt": "2026-10-06",
+      "evidence_url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-august-2026",
+      "tier": "official_page",
+      "note": ""
+    }
+  ],
+  "notes": "24개 기준월의 실제 발표일을 미국 동부 현지 날짜로 확인했다. `dt_convention`이 비어 있어 `freq=M`에 따라 `ref_dt`가 속한 달을 기준월로 해석했다. HS 740311 개별 행의 과거 게시 시각은 확인하지 못했으며, 월별 HS 수입 API를 보도자료 발표 당일에 갱신한다는 Census 공식 안내를 근거로 FT900 원문의 실제 발표일을 적용했다. Exa는 크레딧 한도 오류를 반환해 일반 웹 검색으로 Census와 BEA 원문을 확인했다. [Census 국제무역 API 안내](https://www.census.gov/data/developers/data-sets/international-trade.html)"
+}

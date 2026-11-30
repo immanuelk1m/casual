@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 2041,
+      "news_claim": "기사는 미국 물가 둔화로 경기 둔화 우려가 완화되자 다른 실물 원자재 시장이 올랐고 구리도 뒤따랐다고 설명한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "7월 10~16일 신규 발표 없음. 전주 말과 이번 주 말의 최신 공개값은 모두 7월 6일의 99.3이며, 직전 발표값 101.1 대비 1.7804% 하락한 값이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "7월 12일 실물 원자재 강세를 설명한 기사다. 세계은행 월간 종합지수는 그 주에 발표되지 않았다.",
+      "reading": "none"
+    },
+    {
+      "row": 2850,
+      "news_claim": "기사는 귀금속과 에너지 가격 강세가 구리 가격에 일부 상승 압력을 더했다고 평가한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 8~14일 신규 발표 없음. 전주 말과 이번 주 말의 최신 공개값은 모두 4월 2일의 103.7이며, 직전 발표값 103.8 대비 0.0963% 하락한 값이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 범위를 귀금속·에너지 가격 강세로 좁힐 수 있다. 해당 주 세계은행 종합지수 발표는 없었다.",
+      "reading": "none"
+    },
+    {
+      "row": 2851,
+      "news_claim": "기사는 귀금속과 에너지 시장의 가격 강세가 구리 가격을 일부 지지했을 가능성이 있다고 본다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 8~14일 신규 발표 없음. 전주 말과 이번 주 말의 최신 공개값은 모두 4월 2일의 103.7이며, 직전 발표값 103.8 대비 0.0963% 하락한 값이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "본문의 강세는 귀금속과 에너지 시장을 가리킨다. 해당 주 세계은행 종합지수 발표는 없었다.",
+      "reading": "none"
+    }
+  ]
+}

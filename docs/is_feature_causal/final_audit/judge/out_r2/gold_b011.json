@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "row": 9003,
+      "news_claim": "미국 도매재고가 시장 예상을 밑돌았으며, 기사에 인용된 전략가는 이를 금값 상승을 뒷받침한 요인으로 봤다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "6월 24~30일 신규 발표 없음. 전주와 이번 주의 최신 DB 값은 모두 6월 7일 발표된 +0.5%이며, 다음 발표는 7월 10일 -0.4%다. 기사에 발표 수치와 컨센서스가 없다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 예상 하회에 대응하는 당주 발표가 DB에 없다. 기사에서 인용한 발표가 속보치인지 확인이 필요하다.",
+      "reading": "none"
+    },
+    {
+      "row": 9004,
+      "news_claim": "미국 도매재고가 시장 예상을 밑돌았으며, 기사에 인용된 전략가는 이를 금값 상승을 뒷받침한 요인으로 봤다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "6월 24~30일 신규 발표 없음. 전주와 이번 주의 최신 DB 값은 모두 6월 7일 발표된 +0.5%이며, 다음 발표는 7월 10일 -0.4%다. 기사에 발표 수치와 컨센서스가 없다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 예상 하회에 대응하는 당주 발표가 DB에 없다. 기사에서 인용한 발표가 속보치인지 확인이 필요하다.",
+      "reading": "none"
+    },
+    {
+      "row": 9005,
+      "news_claim": "미국 도매재고가 시장 예상을 밑돌았으며, 기사에 인용된 전략가는 이를 금값 상승을 뒷받침한 요인으로 봤다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "6월 24~30일 신규 발표 없음. 전주와 이번 주의 최신 DB 값은 모두 6월 7일 발표된 +0.5%이며, 다음 발표는 7월 10일 -0.4%다. 기사에 발표 수치와 컨센서스가 없다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 예상 하회에 대응하는 당주 발표가 DB에 없다. 기사에서 인용한 발표가 속보치인지 확인이 필요하다.",
+      "reading": "none"
+    },
+    {
+      "row": 9316,
+      "news_claim": "미국의 6월 도매재고 속보치는 전월보다 0.2% 늘었으며, 기사는 재고 증가를 수요 둔화의 신호로 해석했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "7월 22~28일 매핑 계열의 신규 발표 없음. 전주와 이번 주의 최신 값은 모두 7월 10일 -0.4%다. 다음 발표는 8월 8일 +0.1%이며, 기사에 나온 속보치 +0.2%를 대조할 계열은 제공되지 않았다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "6월 도매재고 속보치 계열이 후보에 없다. 기사 논리는 수요 둔화에 따른 금 강세로, 주간 작용은 하락이다.",
+      "reading": "none"
+    }
+  ]
+}

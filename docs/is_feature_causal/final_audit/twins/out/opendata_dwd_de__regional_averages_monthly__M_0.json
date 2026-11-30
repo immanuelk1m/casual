@@ -1,0 +1,61 @@
+{
+  "releases": [
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-05-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20230530_deutschlandwetter_mai2023.pdf?__blob=publicationFile&v=3",
+      "tier": "none",
+      "note": "2023-05-30 DWD 보도자료는 약 45 mm의 잠정치를 발표했다. CDC 시계열의 42.7 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-06-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20230629_deutschlandwetter_juni2023.pdf?__blob=publicationFile&v=3",
+      "tier": "none",
+      "note": "2023-06-29 DWD 보도자료는 약 51 mm의 잠정치를 발표했다. CDC 시계열의 50.4 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-07-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20230731_deutschlandwetter_juli2023.pdf?__blob=publicationFile&v=4",
+      "tier": "none",
+      "note": "2023-07-31 DWD 보도자료는 약 100 mm의 잠정치를 발표했다. CDC 시계열의 97.0 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-08-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20230830_deutschlandwetter_august2023.pdf?__blob=publicationFile&v=6",
+      "tier": "none",
+      "note": "2023-08-30 DWD 보도자료는 약 125 mm의 잠정치를 발표했다. CDC 시계열의 122.9 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-09-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20230929_deutschlandwetter_september2023.pdf?__blob=publicationFile&v=3",
+      "tier": "none",
+      "note": "2023-09-29 DWD 보도자료는 약 32 mm의 잠정치를 발표했다. CDC 시계열의 33.3 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-10-01",
+      "release_dt": "",
+      "evidence_url": "https://www.dwd.de/DE/presse/pressemitteilungen/DE/2023/20231030_deutschlandwetter_oktober2023.pdf?__blob=publicationFile&v=3",
+      "tier": "none",
+      "note": "2023-10-30 DWD 보도자료는 약 100 mm의 잠정치를 발표했다. CDC 시계열의 100.7 mm가 처음 공개된 날짜는 확인되지 않았다."
+    },
+    {
+      "col_name": "Env_DWD_Germany_Monthly_Precipitation",
+      "ref_dt": "2023-11-01",
+      "release_dt": "",
+      "evidence_url": "https://www.hallanzeiger.de/informationen_sachsen-anhalt_halle-saale_saalekreis/30-11-2023-deutschlandwetter-im-november-2023",
+      "tier": "none",
+      "note": "2023-11-30 당시 기사는 DWD의 잠정치 약 126 mm를 인용했다. CDC 시계열의 124.1 mm가 처음 공개된 날짜는 확인되지 않았다."
+    }
+  ],
+  "notes": "7개월 모두 지정된 CDC 시계열의 최초 공개일을 확인하지 못했다. DWD 연간 기후보고서 표 2에서 7개월의 시계열 수치를 확인했다. 현재 CDC 파일은 파일 전체의 생성일만 표시하며, 연간 보고서에도 각 월의 최초 공개일은 기재되어 있지 않다. Exa는 크레딧 한도 오류(402)를 반환해 다른 웹 검색으로 확인했다. [DWD 연간 기후보고서](https://www.dwd.de/DE/leistungen/klimastatusbericht/publikationen/ksb_2023.pdf?__blob=publicationFile&v=4) · [DWD CDC 월별 강수량 파일](https://opendata.dwd.de/climate_environment/CDC/regional_averages_DE/monthly/precipitation/)"
+}

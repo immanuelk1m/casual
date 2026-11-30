@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 4514,
+      "news_claim": "기사는 세계적으로 구리 재고가 빠듯하고 중국 내 재고도 낮은 가운데 LME 등록 창고의 구리 재고가 155,825톤으로 감소했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "Com_Westmetall_LME_Copper_Stock",
+      "data_dir": "na",
+      "data_evidence": "9월 8~14일 ICSG 신규 발표가 없었다. 전주와 이번 주 일요일 기준 최신값은 모두 8월 22일 발표된 1,310이며, x −3.321%는 7월 22일의 1,355 대비 변화다. 기사 수치 155,825톤을 대조할 LME 원계열은 제공되지 않았다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "오매핑",
+      "note": "요인을 ‘LME 등록 창고 구리 재고 감소’로 구체화하고 LME 총재고 계열에 매핑한 뒤 해당 주 관측값을 대조한다.",
+      "reading": "none"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2023-10-01",
+      "release_dt": "2023-11-16",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20231116/default.htm",
+      "tier": "official_page",
+      "note": "10월 제조업 생산 전월비 최초 발표치 -0.7%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2023-11-01",
+      "release_dt": "2023-12-15",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20231215/default.htm",
+      "tier": "official_page",
+      "note": "11월 제조업 생산 전월비 최초 발표치 +0.3%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2023-12-01",
+      "release_dt": "2024-01-17",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240117/default.htm",
+      "tier": "official_page",
+      "note": "12월 제조업 생산 전월비 최초 발표치 +0.1%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-02-15",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240215/default.htm",
+      "tier": "official_page",
+      "note": "1월 제조업 생산 전월비 최초 발표치 -0.5%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2024-02-01",
+      "release_dt": "2024-03-15",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240315/default.htm",
+      "tier": "official_page",
+      "note": "2월 제조업 생산 전월비 최초 발표치 +0.8%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2024-03-01",
+      "release_dt": "2024-04-16",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240416/default.htm",
+      "tier": "official_page",
+      "note": "3월 제조업 생산 전월비 최초 발표치 +0.5%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2024-04-01",
+      "release_dt": "2024-05-16",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240516/default.htm",
+      "tier": "official_page",
+      "note": "4월 제조업 생산 전월비 최초 발표치 -0.3%."
+    },
+    {
+      "col_name": "Com_Fed_G17_Federal_Reserve_Board_Industrial_Production_And_Capacity_Utilization_G_17_B00004_Manufacturing_SIC_Month_Over_Month_Percent_Change",
+      "ref_dt": "2024-05-01",
+      "release_dt": "2024-06-18",
+      "evidence_url": "https://www.federalreserve.gov/releases/g17/20240618/default.htm",
+      "tier": "official_page",
+      "note": "5월 제조업 생산 전월비 최초 발표치 +0.9%."
+    }
+  ],
+  "notes": "dt_convention이 비어 있어 freq=M에 따라 각 ref_dt가 속한 달을 기준기간으로 해석했습니다. Exa는 크레딧 한도 오류(HTTP 402)를 반환해 연준 G.17 공식 아카이브의 월별 발표문을 직접 확인했습니다. 공개일은 미국 동부 현지 날짜입니다."
+}

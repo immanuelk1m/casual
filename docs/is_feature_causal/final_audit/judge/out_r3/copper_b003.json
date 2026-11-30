@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 4411,
+      "news_claim": "미국의 정련동 관세 제외로 미국발 글로벌 구리 공급 압박 위험이 크게 줄었다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "7월 28일~8월 3일 신규 발표가 없어 전주와 이번 주의 마지막 값은 모두 7월 22일 발표치 82였다. x +87은 6월 24일 −5에서 7월 22일 82로 바뀐 폭이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘미국 정련동 관세 제외로 공급 압박 우려 완화’로 구체화하고, 해당 주 ICSG 발표 연결을 해제한다.",
+      "reading": "none"
+    },
+    {
+      "row": 4512,
+      "news_claim": "기사에서는 LME 전기동 3개월물이 현물보다 톤당 약 90달러 높은 콘탱고를 공급 긴장 완화의 신호로 해석했고, 이로 인해 가격 상승폭이 제한됐다고 설명했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 8~14일 신규 발표가 없어 전주와 이번 주의 마지막 값은 모두 8월 22일 발표치 20이었다. x −62는 7월 22일 82에서 8월 22일 20으로 줄어든 폭이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "요인 근거는 LME 현물·3개월물 가격차다. 해당 주 ICSG 발표 연결을 해제한다. 기사에서 수급 완화는 구리 상승폭을 제한했다.",
+      "reading": "none"
+    },
+    {
+      "row": 4526,
+      "news_claim": "기사는 중국 구리 제련 수수료가 연초 대비 두 배 이상 올랐고 콩고민주공화국 카모아-카쿨라 광산 복구가 진행되면서 원료 공급 긴장이 완화됐다고 설명했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 15~21일 신규 발표가 없어 전주와 이번 주의 마지막 값은 모두 8월 22일 발표치 20이었다. 다음 발표인 9월 22일 값은 −19로 직전 20보다 낮았다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘중국 제련 수수료 상승·콩고 광산 복구에 따른 원료 수급 완화’로 구체화하고, 해당 주 ICSG 발표 연결을 해제한다.",
+      "reading": "none"
+    }
+  ]
+}

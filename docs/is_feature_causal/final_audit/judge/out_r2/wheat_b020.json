@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 1737,
+      "news_claim": "USDA가 미국 옥수수 재배면적 증가를 발표한 뒤 밀과 옥수수 가격이 계속 하방 압력을 받았다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "6월 30일 발표값 94,096,000에이커가 전주와 이번 주에 동일하게 유지됐다. 7월 3~9일에는 새 발표가 없었으며 x +4.643%는 기존 발표의 직전 값 대비 변화다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "6월 30일 발표의 가격 압력이 이어졌다는 후속 기사다. 면적 증가의 발표 주는 7월 2일 종료 주다.",
+      "reading": "none"
+    },
+    {
+      "row": 1738,
+      "news_claim": "USDA는 3월 전망 대비 면적이 줄어들 것이라는 시장 예상과 달리 미국 옥수수 재배면적 추정치를 약 200만 에이커 높여 9,409만 6천 에이커로 발표했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "기사의 94,096,000에이커는 6월 30일 DB 발표값과 일치한다. 7월 3~9일에는 새 발표가 없었다. DB에 시장 컨센서스가 없으며 x +4.643%는 직전 DB 값 대비 변화다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남. 기사 인용치는 7월 2일 종료 주의 6월 30일 발표값이다.",
+      "reading": "final"
+    }
+  ]
+}

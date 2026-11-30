@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "row": 580,
+      "news_claim": "미국 농무부가 2022년 옥수수와 대두 수확량 추정치를 추가로 낮춘 뒤 두 품목의 가격이 지난주 소폭 올랐다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 12일 발표한 생산 전망 조정폭 −200이 전주 말과 이번 주 말에 동일하게 유지됐다. 1월 16~22일에는 신규 발표가 없었다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "생산 전망 하향을 1월 12일이 포함된 발표 주에 연결한다.",
+      "reading": "none"
+    },
+    {
+      "row": 2125,
+      "news_claim": "본문은 10월 20일 시카고 옥수수 선물이 전 거래일보다 1.88% 하락했다고 보도하며 미국 생산 전망 조정은 언급하지 않는다.",
+      "news_dir": "none",
+      "mapping": "wrong",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "10월 12일 발표한 조정폭 −70이 전주 말과 이번 주 말에 동일했다. 10월 16~22일에는 신규 발표가 없었다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "ambiguous",
+      "verdict": "오매핑",
+      "note": "본문의 1.88%는 옥수수 선물 일간 등락률이다. 생산 전망 하향 요인의 근거 기사를 교체한다.",
+      "reading": "none"
+    },
+    {
+      "row": 2126,
+      "news_claim": "본문은 USDA의 10월 작물생산 보고서가 옥수수와 대두에 호재였다고 평가하며 미국 옥수수 생산 전망의 조정 방향은 밝히지 않는다.",
+      "news_dir": "none",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "10월 12일 WASDE 조정폭 −70이 전주 말과 이번 주 말에 동일했다. 10월 16~22일에는 신규 발표가 없었다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "ambiguous",
+      "verdict": "판단불가",
+      "note": "작물생산 보고서가 호재였다는 평가만으로 하향을 확인하기 어렵다. 생산 전망 조정 방향이 명시된 본문을 확보한다.",
+      "reading": "none"
+    },
+    {
+      "row": 4495,
+      "news_claim": "미국 농무부가 1월 10일 2024년 옥수수와 대두 수확량 추정치를 크게 낮추자 두 품목의 선물 가격이 급등했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 10일 발표한 생산 전망 조정폭 −276이 전주 말과 이번 주 말에 동일하게 유지됐다. 1월 13~19일에는 신규 발표가 없었다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사에 명시된 1월 10일이 포함된 발표 주에 생산 전망 하향을 연결한다.",
+      "reading": "none"
+    },
+    {
+      "row": 4497,
+      "news_claim": "본문은 1월 WASDE 발표 직후 시카고 옥수수와 대두 가격이 올랐다고 보도하며 미국 옥수수 생산 전망의 조정 방향은 밝히지 않는다.",
+      "news_dir": "none",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 10일 발표한 조정폭 −276이 전주 말과 이번 주 말에 동일했다. 1월 13~19일에는 신규 발표가 없었다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "ambiguous",
+      "verdict": "판단불가",
+      "note": "본문은 전주 WASDE 발표 직후의 가격 반응만 담고 있다. 생산 전망 하향이 명시된 근거를 확보한다.",
+      "reading": "none"
+    }
+  ]
+}

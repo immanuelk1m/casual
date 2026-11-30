@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 2835,
+      "news_claim": "이라크가 하루 10만 배럴의 생산능력을 갖춘 남부 유전에서 원유 생산을 재개했다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 23~29일 신규 발표가 없어 전주와 이번 주의 최신값은 모두 1월 17일 발표치인 446.8만 배럴/일이었다. 2월 14일 발표치는 441.0만 배럴/일로 감소했다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 10만 배럴/일은 유전 생산능력이다. 재개에 따른 이라크 전체 생산량 증가는 해당 주 OPEC 발표로 확인할 수 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 3598,
+      "news_claim": "이라크는 유가를 지지하기 위해 그 주 발표된 OPEC+ 감산에 하루 21만 1천 배럴을 감축하기로 했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 3~9일 신규 발표가 없어 전주와 이번 주의 최신값은 모두 2월 14일 발표치인 441.0만 배럴/일이었다. 직전 발표치 446.8만 배럴/일 대비 감소율 1.2981%는 감산 발표 이전의 변화다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘이라크의 OPEC+ 감산 참여 발표’로 구체화한다. 21만 1천 배럴/일은 감산 약정 규모이며, 해당 주 실적 발표는 없다.",
+      "reading": "none"
+    }
+  ]
+}

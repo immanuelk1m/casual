@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 2684,
+      "news_claim": "Strategie Grains는 독일과 프랑스의 겨울곡물 파종기에 내린 과다 강우가 EU 연질밀 파종면적을 줄이고 수확량을 떨어뜨려 밀 가격을 지지할 것으로 봤다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주와 이번 주 db_week 값은 모두 124.1mm이며 주중 새 발표가 없었다. 10월 100.7mm에서 11월 124.1mm로 늘어난 것(+23.2373%)은 월간 비교다. 11월 1일은 기준월 시작일이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "독일 전국 월합계는 파종기 과다 강우의 간접 지표다. 11월 월간 증가율을 기사 주간의 근거로 쓰지 말 것. 기사상 밀 가격 방향은 상승이다.",
+      "reading": "none"
+    }
+  ]
+}

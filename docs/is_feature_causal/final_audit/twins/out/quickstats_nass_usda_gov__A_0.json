@@ -1,0 +1,77 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_USDA_NASS_Prospective_Plantings_WHEAT_ACRES_Planted",
+      "ref_dt": "2022-03-01",
+      "release_dt": "2022-03-31",
+      "evidence_url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/pspl0322.pdf",
+      "tier": "official_page",
+      "note": "2022년 미국 전체 밀 파종 의향 면적의 최초 공개."
+    },
+    {
+      "col_name": "Com_USDA_NASS_Prospective_Plantings_WHEAT_ACRES_Planted",
+      "ref_dt": "2023-03-01",
+      "release_dt": "2023-03-31",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/x633f100h/rv044597v/gx41nz573/pspl0323.pdf",
+      "tier": "official_page",
+      "note": "2023년 미국 전체 밀 파종 의향 면적의 최초 공개."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_CATTLE_INCL_CALVES_INVENTORY_TOTAL_NATIONAL",
+      "ref_dt": "2022-01-01",
+      "release_dt": "2022-01-31",
+      "evidence_url": "https://www.nass.usda.gov/Newsroom/archive/2022/01-31-2022.php",
+      "tier": "official_page",
+      "note": "1월 1일 기준 미국 전체 소·송아지 사육 두수."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_CATTLE_INCL_CALVES_INVENTORY_TOTAL_NATIONAL",
+      "ref_dt": "2023-01-01",
+      "release_dt": "2023-01-31",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/h702q636h/ms35vn48m/fj237f291/catl0123.pdf",
+      "tier": "official_page",
+      "note": "1월 1일 기준 미국 전체 소·송아지 사육 두수."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_CATTLE_INCL_CALVES_INVENTORY_TOTAL_NATIONAL",
+      "ref_dt": "2024-01-01",
+      "release_dt": "2024-01-31",
+      "evidence_url": "https://esmis.nal.usda.gov/sites/default/release-files/h702q636h/6108x003v/kk91h696g/catl0124.pdf",
+      "tier": "official_page",
+      "note": "1월 1일 기준 미국 전체 소·송아지 사육 두수."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_CATTLE_INCL_CALVES_INVENTORY_TOTAL_NATIONAL",
+      "ref_dt": "2025-01-01",
+      "release_dt": "2025-01-31",
+      "evidence_url": "https://release.nass.usda.gov/reports/catl0125.pdf",
+      "tier": "official_page",
+      "note": "1월 1일 기준 미국 전체 소·송아지 사육 두수."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_CATTLE_INCL_CALVES_INVENTORY_TOTAL_NATIONAL",
+      "ref_dt": "2026-01-01",
+      "release_dt": "2026-01-30",
+      "evidence_url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/catl0126.pdf",
+      "tier": "official_page",
+      "note": "1월 1일 기준 미국 전체 소·송아지 사육 두수."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_Winter_Wheat_Acres_Planted_Dec_Acreage",
+      "ref_dt": "2024-12-01",
+      "release_dt": "2025-01-10",
+      "evidence_url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/wtrc0125.pdf",
+      "tier": "official_page",
+      "note": "2024년 12월 조사에 따른 2025년산 겨울밀 파종 면적의 최초 추정치."
+    },
+    {
+      "col_name": "Com_USDA_NASS_QuickStats_Winter_Wheat_Acres_Planted_Dec_Acreage",
+      "ref_dt": "2025-12-01",
+      "release_dt": "2026-01-12",
+      "evidence_url": "https://www.nass.usda.gov/Publications/Todays_Reports/reports/wtrc0126.pdf",
+      "tier": "official_page",
+      "note": "2025년 12월 조사에 따른 2026년산 겨울밀 파종 면적의 최초 추정치."
+    }
+  ],
+  "notes": "Exa는 크레딧 한도로 검색 결과를 반환하지 않아 대체 웹 검색으로 USDA NASS 공식 발행 자료를 확인했다. dt_convention이 비어 있어 열 이름의 Dec Acreage와 보고서의 조사 방법에 따라 겨울밀 ref_dt를 12월 조사 기준으로 해석했다. 공개일은 미국 동부 현지 날짜다."
+}

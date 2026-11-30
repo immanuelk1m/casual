@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2024-01-17",
+      "value": 2.6,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-january-2024.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 2024년 World 전망치(%). DB 표본과 일치한 발표 당해 연도 기준으로 1월 공개판 값을 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2024-02-13",
+      "value": 2.7,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-february-2024.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 2024년 World 전망치(%). DB 표본과 일치한 발표 당해 연도 기준으로 2월 공개판 값을 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2024-03-12",
+      "value": 2.8,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-march-2024.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 2024년 World 전망치(%). DB 표본과 일치한 발표 당해 연도 기준으로 3월 공개판 값을 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2025-01-15",
+      "value": 3.1,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-january-2025.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 공개판 World 전망치는 2025년 3.1%, 2026년 3.2%. 당해 연도 값이 DB와 일치."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2025-02-12",
+      "value": 3.1,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-february-2025.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 공개판 World 전망치는 2025년 3.1%, 2026년 3.2%. 당해 연도 값이 DB와 일치."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Economic_Growth_Forecast_Pct",
+      "dt": "2025-03-12",
+      "value": 3.1,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-march-2025.pdf",
+      "tier": "official_file",
+      "note": "표 3-1의 공개판 World 전망치는 2025년 3.1%, 2026년 3.2%. 당해 연도 값이 DB와 일치."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2022-11-14",
+      "value": 2.55,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-november-2022.pdf",
+      "tier": "official_file",
+      "note": "표 4-1의 2022년 Total World Growth(mb/d). DB 표본과 일치한 당해 연도 기준으로 11월 공개판의 표 수치를 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2022-12-13",
+      "value": 2.55,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-december-2022.pdf",
+      "tier": "official_file",
+      "note": "표 4-1의 2022년 Total World Growth(mb/d). DB 표본과 일치한 당해 연도 기준으로 12월 공개판의 표 수치를 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2023-01-17",
+      "value": 2.22,
+      "is_check": false,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-january-2023.pdf",
+      "tier": "official_file",
+      "note": "표 4-2의 2023년 Total World Growth(mb/d). DB 표본과 일치한 당해 연도 기준으로 1월 공개판의 표 수치를 사용."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2025-01-15",
+      "value": 1.45,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-january-2025.pdf",
+      "tier": "official_file",
+      "note": "공개판 표 4-1의 2025년 Growth 1.45 mb/d가 DB와 일치. 2026년 전망은 1.43 mb/d이며 본문은 2025년 수치를 1.4 mb/d로 반올림해 표기."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2025-02-12",
+      "value": 1.45,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-february-2025.pdf",
+      "tier": "official_file",
+      "note": "공개판 표 4-1의 2025년 Growth 1.45 mb/d가 DB와 일치. 2026년 전망은 1.43 mb/d."
+    },
+    {
+      "col_name": "Com_OPEC_Total_World_Oil_Demand_Growth_Forecast_Mbd",
+      "dt": "2025-03-12",
+      "value": 1.45,
+      "is_check": true,
+      "evidence_url": "https://www.opec.org/assets/assetdb/momr-march-2025.pdf",
+      "tier": "official_file",
+      "note": "공개판 표 4-1의 2025년 Growth 1.45 mb/d가 DB와 일치. 2026년 전망은 1.43 mb/d."
+    }
+  ],
+  "notes": "요청 구간의 공식 발표 6건과 DB 대조 행 6건을 확인했습니다. 두 지표 모두 요청 구간 전체에 공식 발표 자료가 있습니다. 2026년 DB 표본의 날짜 4월 14일, 5월 14일, 6월 16일에 대응하는 월호의 공식 공개일은 각각 4월 13일, 5월 13일, 6월 11일이어서 해당 표본은 대조 행에서 제외했습니다. 6월호의 2026년 석유 수요 증가 전망도 공식 표의 0.97 mb/d와 DB 표본의 1.1 mb/d가 다릅니다. [2026년 4월호](https://www.opec.org/assets/assetdb/momr-april-2026.pdf), [5월호](https://www.opec.org/assets/assetdb/momr-may-2026.pdf), [6월호](https://www.opec.org/assets/assetdb/momr-june-2026.pdf)"
+}

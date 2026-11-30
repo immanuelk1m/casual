@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "row": 793,
+      "news_claim": "직전 금요일 발표에서 미국 비육장 사육두수는 전년의 96%로 시장 예상도 소폭 밑돌아 국내 옥수수 소비가 약해질 가능성을 시사했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전국 총두수는 전주와 이번 주 모두 88,841,000두이며, 마지막 공개일은 2023-01-31이다. 해당 주 신규 발표가 없다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "오매핑",
+      "note": "2월 24일 발표된 비육장 사육두수로 요인과 매핑을 수정한다. 해당 계열은 후보 목록에 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 6108,
+      "news_claim": "보고서 발표가 지연된 가운데 시장은 10월 1일 미국 비육장 사육두수가 전년의 98%일 것으로 추정했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전국 총두수는 전주와 이번 주 모두 86,472,200두이며, 마지막 공개일은 2025-01-31이다. 해당 주 신규 발표가 없다.",
+      "data_match": "na",
+      "timing": "pre_release",
+      "act_logic": "no",
+      "verdict": "오매핑",
+      "note": "요인을 ‘미국 비육장 사육두수 전년 대비 2% 감소 예상’으로 수정한다. 비육장 사육두수 계열은 후보 목록에 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 6354,
+      "news_claim": "미국 비육장 사육두수가 계속 전년보다 1~2% 적어 USDA의 옥수수 사료용 소비량 전망에 의문이 제기됐다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전국 총두수는 전주와 이번 주 모두 86,472,200두이며, 마지막 공개일은 2025-01-31이다. 해당 주 신규 발표가 없다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "no",
+      "verdict": "오매핑",
+      "note": "요인의 대상을 비육장 사육두수로 수정한다. 후보 목록에 해당 계열이 없고 기사에 발표일도 명시되지 않았다.",
+      "reading": "none"
+    },
+    {
+      "row": 6355,
+      "news_claim": "미국 비육장 사육두수가 계속 전년보다 1~2% 적어 시장은 USDA의 옥수수 사료용 소비량 전망에 회의적이었다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전국 총두수는 전주와 이번 주 모두 86,472,200두이며, 마지막 공개일은 2025-01-31이다. 해당 주 신규 발표가 없다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "no",
+      "verdict": "오매핑",
+      "note": "요인의 대상을 비육장 사육두수로 수정한다. 후보 목록에 해당 계열이 없고 기사에 발표일도 명시되지 않았다.",
+      "reading": "none"
+    },
+    {
+      "row": 6602,
+      "news_claim": "1월 1일 기준 미국 전국 소 사육두수는 전년 대비 0.4% 감소한 8,620만 두로 1951년 이후 최저였다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주 2026-01-30 발표값은 86,155,300두이고 직전 발표 대비 0.3665% 감소했다. 기사 수치와 반올림 기준으로 일치하며, 2월 2~8일에는 신규 발표가 없다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남. 기사 인용 수치의 공개일은 1월 30일이므로 발표 주는 2월 1일 종료 주다.",
+      "reading": "final"
+    }
+  ]
+}

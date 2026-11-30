@@ -1,0 +1,293 @@
+{
+  "releases": [
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2022-11-30",
+      "release_dt": "2022-12-02",
+      "evidence_url": "https://dev.ico.org/show_news.asp?id=797",
+      "tier": "official_page",
+      "note": "ICO의 11월 보고서 발표 공지."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2022-12-31",
+      "release_dt": "2023-01-05",
+      "evidence_url": "https://dev.ico.org/show_news.asp?id=799",
+      "tier": "official_page",
+      "note": "ICO의 12월 보고서 발표 공지."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-01-31",
+      "release_dt": "2023-02-02",
+      "evidence_url": "https://dev.ico.org/show_news.asp?id=801",
+      "tier": "official_page",
+      "note": "ICO의 1월 보고서 발표 공지."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-02-28",
+      "release_dt": "",
+      "evidence_url": "https://www.linkedin.com/posts/international-coffee-organization_coffee-ico-activity-7037441314858135552-pfCa",
+      "tier": "none",
+      "note": "ICO가 2023-03-03에 보고서 링크를 공유했다. 공지에서 최초 발행일은 확인되지 않는다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-03-31",
+      "release_dt": "",
+      "evidence_url": "https://www.multibriefs.com/briefs/NCAUSA/NCAUSA040623.php",
+      "tier": "none",
+      "note": "미국커피협회 뉴스레터가 2023-04-06에 보고서를 인용했다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-04-30",
+      "release_dt": "",
+      "evidence_url": "https://www.stonex.com/en/insights/i-cip-expands-to-178-57-us-cents-lb-in-april-2023-supported-by-decreasing-exports/",
+      "tier": "none",
+      "note": "2023-05-04에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-05-31",
+      "release_dt": "",
+      "evidence_url": "https://www.comunicaffe.com/robusta-indicator-price-hit-28-year-high-in-may/",
+      "tier": "none",
+      "note": "2023-06-07에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-06-30",
+      "release_dt": "",
+      "evidence_url": "https://dailycoffeenews.com/2023/07/07/weekly-coffee-news-new-green-coffee-platform-an-ai-scale-and-more/",
+      "tier": "none",
+      "note": "2023-07-07 기사가 보고서 공개를 전했으나 정확한 공개일은 명시하지 않았다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-07-31",
+      "release_dt": "",
+      "evidence_url": "https://www.teaandcoffee.net/news/32564/ico-reports-coffee-prices-recover-in-july-after-first-falling/",
+      "tier": "none",
+      "note": "2023-08-04에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-08-31",
+      "release_dt": "",
+      "evidence_url": "https://perfectdailygrind.com/2023/09/coffee-news-recap-8-sep-2023/",
+      "tier": "none",
+      "note": "2023-09-08 기사가 8월 보고서를 인용했다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-09-30",
+      "release_dt": "",
+      "evidence_url": "https://kencaf.com/coffee-market-report-september-2023/",
+      "tier": "none",
+      "note": "2023-10-06에 보고서 내용이 게시됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-10-31",
+      "release_dt": "",
+      "evidence_url": "https://www.teaandcoffee.net/news/33154/global-green-coffee-exports-drop-5-5-for-cy-2022-23/",
+      "tier": "none",
+      "note": "2023-11-06에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-11-30",
+      "release_dt": "",
+      "evidence_url": "https://ico.org/documents/cy2023-24/cmr-1123-e-corr-1.pdf",
+      "tier": "none",
+      "note": "ICO 정오표의 발행일은 2023-12-11이다. 초판 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-12-31",
+      "release_dt": "",
+      "evidence_url": "https://www.teaandcoffee.net/news/33498/robustas-hit-a-25-year-high-averaging-135-47-us-cents-lb-in-december-2023/",
+      "tier": "none",
+      "note": "2024-01-03에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-01-31",
+      "release_dt": "2024-02-07",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-robusta-prices-reach-their-highest-levels-in-almost-30-years/",
+      "tier": "news_secondary",
+      "note": "2024-02-08 기사가 수요일인 2월 7일에 새 보고서가 발행됐다고 명시했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-02-29",
+      "release_dt": "",
+      "evidence_url": "https://thecooperator.news/global-coffee-exports-up-38-percent-in-january-2024/amp/",
+      "tier": "none",
+      "note": "2024-03-06 기사가 2월 보고서를 인용했다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-03-31",
+      "release_dt": "",
+      "evidence_url": "https://qahwaworld.com/news/coffee-market-report-robusta-leads-coffee-prices-to-continuously-rise-for-the-sixth-consecutive-month",
+      "tier": "none",
+      "note": "2024-04-04 기사가 3월 보고서에 링크했다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-04-30",
+      "release_dt": "",
+      "evidence_url": "https://www.comunicaffe.com/robusta-prices-hit-a-45-year-high-in-april-says-the-new-ico-report/",
+      "tier": "none",
+      "note": "2024-05-06에 4월 보고서가 보도됐다. 5월 3일자 ICO 수출 통계 발표 보도만으로는 월간 보고서의 공개일을 확정하기 어렵다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-05-31",
+      "release_dt": "2024-06-05",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-shows-strong-increase-in-global-coffee-exports/",
+      "tier": "news_secondary",
+      "note": "2024-06-06 기사가 5월 보고서 통계를 ICO가 전날 공개했다고 보도했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-06-30",
+      "release_dt": "",
+      "evidence_url": "https://www.comunicaffe.com/ico-composite-indicator-price-reaches-13-year-high-says-monthly-report/",
+      "tier": "none",
+      "note": "2024-07-05에 보고서 내용이 보도됐다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-07-31",
+      "release_dt": "2024-08-05",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-shows-further-increase-in-coffee-prices-with-the-composite-indicator-reaching-a-new-high-of-236-54-cents-in-july/",
+      "tier": "news_secondary",
+      "note": "당시 기사가 7월 보고서의 공개일을 8월 5일로 명시했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-08-31",
+      "release_dt": "2024-09-06",
+      "evidence_url": "https://www.comunicaffe.com/coffee-futures-strongly-down-in-the-last-session-of-the-week-on-new-export-figures/",
+      "tier": "news_secondary",
+      "note": "당시 기사가 9월 6일 금요일에 나온 ICO 월간 보고서의 수출 통계를 인용했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-09-30",
+      "release_dt": "2024-10-07",
+      "evidence_url": "https://www.teaandcoffee.net/news/35182/robustas-outperformed-all-groups-of-coffee-in-september-expanding-12-8/",
+      "tier": "news_secondary",
+      "note": "10월 7일 보고서 보도, 같은 날의 영문 PDF 서버 기록, ICO 수출 수치 발표일을 교차 확인했다. [ICO 서버 기록](https://www.icocoffee.org/documents/cy2024-25/) · [Barchart](https://www.barchart.com/story/news/29458675/global-weather-concerns-push-coffee-prices-sharply-higher)"
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-10-31",
+      "release_dt": "2024-11-07",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-shows-biggest-annual-increase-on-record-for-world-coffee-exports/",
+      "tier": "news_secondary",
+      "note": "2024-11-08 기사가 전날 목요일에 10월 보고서가 공개됐다고 명시했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-11-30",
+      "release_dt": "2024-12-05",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-i-cip-surged-to-new-highs-in-november/",
+      "tier": "news_secondary",
+      "note": "2024-12-06 기사가 11월 보고서가 전날 저녁에 공개됐다고 보도했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-12-31",
+      "release_dt": "2025-01-07",
+      "evidence_url": "https://www.comunicaffe.com/ico-composite-indicator-price-close-to-the-3-dollar-mark-up-by-70-from-january-to-december/",
+      "tier": "news_secondary",
+      "note": "당시 기사가 12월 보고서 공개일을 1월 7일로 명시했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-01-31",
+      "release_dt": "2025-02-06",
+      "evidence_url": "https://www.comunicaffe.com/arabica-futures-rally-to-new-all-time-highs-as-world-exports-slow-down-in-december/",
+      "tier": "news_secondary",
+      "note": "2025-02-07 기사가 1월 보고서가 전날 오후에 공개됐다고 보도했다. ICO는 2월 20일에 별도 정오표를 발행했다. [ICO 정오표](https://ico.org/documents/cy2024-25/cmr-0125-e-corr-1.pdf)"
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-02-28",
+      "release_dt": "",
+      "evidence_url": "https://www.stonex.com/en/insights/i-cip-breaches-highest-monthly-prices-on-record-1557762/",
+      "tier": "none",
+      "note": "2025-03-10 기사에서 해당 보고서와 차익 수치가 확인된다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-03-31",
+      "release_dt": "",
+      "evidence_url": "https://thecooperator.news/uganda-ethiopia-push-africas-coffee-exports-up-20-percent/",
+      "tier": "none",
+      "note": "2025-04-07 기사가 이미 3월 보고서를 인용했다. 현존 영문 PDF의 서버 수정일은 4월 8일이며 초판 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-04-30",
+      "release_dt": "",
+      "evidence_url": "https://thecooperator.news/africas-coffee-exports-rose-36-3-percent-in-march-2025-report/amp/",
+      "tier": "none",
+      "note": "2025-05-10 기사가 4월 보고서의 3월 수출 수치를 인용했다. 최초 공개일은 미확인."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-05-31",
+      "release_dt": "",
+      "evidence_url": "https://www.teaandcoffee.net/news/36960/ico-reports-that-coffee-prices-trended-downward-in-may/",
+      "tier": "none",
+      "note": "2025-06-05에 보고서 내용이 복수 업계지에 보도됐다. 최초 공개일을 명시한 자료는 확인되지 않았다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-06-30",
+      "release_dt": "",
+      "evidence_url": "https://www.stonex.com/en-gb/insights/i-cip-continues-to-retreat-falling-below-300-us-cent-lb-for-the-/",
+      "tier": "none",
+      "note": "2025-07-07자 업계 보도와 같은 날짜의 영문 PDF 서버 기록이 있다. 최초 공개일을 명시한 자료는 확인되지 않았다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-07-31",
+      "release_dt": "2025-08-06",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-declining-prices-and-high-volatilty-in-the-coffee-market-reflect-economic-and-geopolitical-uncertainties/",
+      "tier": "news_secondary",
+      "note": "2025-08-07 기사가 전날 수요일에 7월 보고서가 공개됐다고 보도했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-08-31",
+      "release_dt": "2025-09-03",
+      "evidence_url": "https://www.comunicaffe.com/ico-coffee-market-report-explains-why-i-cip-rose-by-almost-100-cents-in-august/",
+      "tier": "news_secondary",
+      "note": "2025-09-04 기사가 새 ICO 보고서가 전날 공개됐다고 보도했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-09-30",
+      "release_dt": "2025-10-06",
+      "evidence_url": "https://www.comunicaffe.com/ico-report-coffee-prices-continued-to-recover-strongly-in-september-amid-low-global-stocks-and-ongoing-uncertainty/",
+      "tier": "news_secondary",
+      "note": "당시 기사가 9월 보고서의 공개일을 10월 6일로 명시했다. 같은 날 다른 매체도 당일 공개를 보도했다. [The Cooperator](https://thecooperator.news/uganda-boosts-africas-coffee-exports-in-august-2025/)"
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2025-10-31",
+      "release_dt": "2025-11-07",
+      "evidence_url": "https://qahwaworld.com/coffee-studies/global-coffee-market-october-2025",
+      "tier": "news_secondary",
+      "note": "11월 7일자 기사에서 10월 보고서의 뉴욕·런던 차익 163.84센트를 확인했다. 같은 날의 별도 보고서 보도와 ICO 수출 수치 발표일이 이를 뒷받침한다. 11월 10일 발행을 언급한 후속 기사보다 대상 수치가 먼저 공개됐다. [Tea & Coffee Trade Journal](https://www.teaandcoffee.net/news/38160/brazilian-naturals-exports-fall-for-seven-consecutive-months-in-cy-2024-25/) · [Barchart](https://www.barchart.com/story/news/1939043/coffee-prices-settle-lower-on-dollar-strength)"
+    }
+  ],
+  "notes": "36개 기준월 중 16개에 런던 현지 공개일을 기입했고, 최초 공개일을 확인할 근거가 부족한 20개는 빈 문자열로 두었다. dt_convention이 비어 있어 freq=M에 따라 ref_dt가 속한 달을 기준월로 사용했다. 2024년 9월과 2025년 10월은 당시 보도와 같은 날의 공개 기록을 교차 확인해 날짜를 채택했다. Exa가 크레딧 한도 오류(HTTP 402)를 반환해 일반 웹 검색으로 전환했다. 셸 명령은 사용하지 않았다."
+}

@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 27277,
+      "news_claim": "사우디 동서 송유관 재가동과 얀부항의 원유 선적 재개로 사우디 원유 수출이 회복되면서 유가에 하방 압력이 더해졌다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주와 이번 주의 최신값은 모두 9월 22일 공개된 4124.6129다. 9월 28일~10월 4일 신규 발표는 없었다. 다음 공개값은 10월 21일 4450.7097이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "송유관 재가동과 얀부 선적 재개를 요인에 명시하고, 그 주 JODI 발표 근거는 비워둔다. 기사에서 인용한 하루 약 350만 배럴은 송유관 유량이다.",
+      "reading": "none"
+    },
+    {
+      "row": 28359,
+      "news_claim": "TankerTrackers 추정에 따르면 사우디는 10월에 동·서부 해안에서 하루 699만 배럴의 원유를 선적했으며, 공급이 이어지고 있다는 소식이 유가에 하방 압력을 줬다.",
+      "news_dir": "none",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주와 이번 주의 JODI 최신값은 모두 10월 21일 공개된 4450.7097이다. 11월 2~8일 신규 발표는 없었다. 11월 19일 공개값 5379.4도 기사 인용치인 하루 699만 배럴과 일치하지 않는다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 TankerTrackers의 10월 선적 추정치임을 명시한다. 본문은 선적 지속을 유가 하락 요인으로 설명하며 전월 대비 방향은 제시하지 않는다.",
+      "reading": "none"
+    },
+    {
+      "row": 28360,
+      "news_claim": "TankerTrackers 추정에 따르면 사우디는 10월에 동·서부 해안에서 하루 699만 배럴의 원유를 선적했으며, 공급이 이어지고 있다는 소식이 유가에 하방 압력을 줬다.",
+      "news_dir": "none",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주와 이번 주의 JODI 최신값은 모두 10월 21일 공개된 4450.7097이다. 11월 2~8일 신규 발표는 없었다. 11월 19일 공개값 5379.4도 기사 인용치인 하루 699만 배럴과 일치하지 않는다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 TankerTrackers의 10월 선적 추정치임을 명시한다. 본문은 선적 지속을 유가 하락 요인으로 설명하며 전월 대비 방향은 제시하지 않는다.",
+      "reading": "none"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 5549,
+      "news_claim": "기사는 OPEC+의 감산 연장 가능성을 거론하며 사우디의 생산 억제가 전월 OPEC 전체 증산 폭을 하루 4만 배럴로 제한했다고 설명한다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 4~10일 발표가 없고 value_t와 value_prev_week는 모두 null이다. DB 첫 공개값은 다음 주 9월 12일의 8.920백만 배럴/일이다. 기사에 나온 4만 배럴/일은 OPEC 전체의 생산 증가분이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 문구에 ‘연장 가능성’을 명시한다. 사우디의 공급 억제는 WTI 상승 방향과 부합하며 해당 주에는 사우디 생산량 발표가 없었다.",
+      "reading": "none"
+    },
+    {
+      "row": 11465,
+      "news_claim": "기사는 사우디가 원유 증산을 검토 중이라는 보도와 OPEC+ 증산이 공급 과잉으로 이어질 것이라는 전망을 전한다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 23~29일 신규 발표가 없고 두 주의 마지막 공개값은 9월 10일의 8.991백만 배럴/일이다. x +0.0445%는 8월 12일 8.987에서 9월 10일 8.991로의 변화다. 다음 발표인 10월 14일 값은 8.953이었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "사우디 계열을 유지한다면 요인 문구를 ‘사우디 원유 증산 검토 보도’로 구체화한다. 공급 증가 기대는 WTI 하락 방향과 부합한다.",
+      "reading": "none"
+    },
+    {
+      "row": 11466,
+      "news_claim": "기사는 사우디가 원유 생산을 늘리는 방안을 검토 중이라는 보도를 인용하고 OPEC+ 증산에 따른 공급 과잉 전망을 소개한다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 23~29일 신규 발표가 없고 두 주의 마지막 공개값은 9월 10일의 8.991백만 배럴/일이다. x +0.0445%는 8월 12일 8.987에서 9월 10일 8.991로의 변화다. 다음 발표인 10월 14일 값은 8.953이었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "사우디 계열을 유지한다면 요인 문구를 ‘사우디 원유 증산 검토 보도’로 구체화한다. 11465와 같은 증산 검토 보도를 인용했다.",
+      "reading": "none"
+    }
+  ]
+}

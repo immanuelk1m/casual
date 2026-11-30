@@ -1,0 +1,86 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2023-10-01",
+      "value": 1.654,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/BIL-CER-cer_princ_camp-C23-24_30.pdf#page=4",
+      "tier": "official_file",
+      "note": "10월 1일 현재 공개된 2023/24 캠페인 9월 전망판. 10월 수급표의 전월 전망 열에 1,654천 톤으로 기재."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2023-11-01",
+      "value": 1.641,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/BIL-CER-cer_princ_camp-C23-24_30.pdf#page=4",
+      "tier": "official_file",
+      "note": "11월 1일 현재 공개된 2023/24 캠페인 10월 11일 전망판. 옥수수 시장 기말재고 1,641천 톤."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2023-12-01",
+      "value": 1.855,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_Decembre%202023_en%20ligne_2.pdf#page=35",
+      "tier": "official_file",
+      "note": "12월 1일 현재 공개된 2023/24 캠페인 11월 15일 전망판. 12월 발표자료의 전월 전망 열에 1,855천 톤으로 기재."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2024-01-01",
+      "value": 1.997,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_Decembre%202023_en%20ligne_2.pdf#page=35",
+      "tier": "official_file",
+      "note": "1월 1일 현재 공개된 2023/24 캠페인 12월 전망판. 옥수수 시장 기말재고 1,997천 톤."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2024-02-01",
+      "value": 2.183,
+      "is_check": false,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/rdd/documents/NCO-DIA-CER-CSGC-MC_17%20Janvier%202024_vf_2.pdf#page=39",
+      "tier": "official_file",
+      "note": "2월 1일 현재 공개된 2023/24 캠페인 1월 17일 전망판. 옥수수 시장 기말재고 2,183천 톤."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-05-15",
+      "value": 2.366,
+      "is_check": true,
+      "evidence_url": "https://www.franceagrimer.fr/sites/default/files/2026-05/NCO-DIA-CER-CSGC-MC-13_mai_2026_SEANCE.pdf",
+      "tier": "official_file",
+      "note": "2025/26 캠페인 5월 13일 전망판의 2,366천 톤. DB 2.365567590462675 Mt와 공개 정밀도인 0.001 Mt에서 일치."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-06-22",
+      "value": 2.497,
+      "is_check": true,
+      "evidence_url": "https://www.reussir.fr/articles/marche-des-cereales-du-17-juin-2026-les-prix-du-ble-et-du-mais-sur-euronext-accentuent",
+      "tier": "news_secondary",
+      "note": "FranceAgriMer의 2025/26 캠페인 6월 17일 전망치. DB 2.4969618404626743 Mt와 공개 정밀도인 0.001 Mt에서 일치."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-07-17",
+      "value": 2.389,
+      "is_check": true,
+      "evidence_url": "https://www.reussir.fr/articles/marche-des-cereales-du-16-juillet-2026-consolidation-des-prix-du-ble-et-du-mais-qui-sont",
+      "tier": "news_secondary",
+      "note": "FranceAgriMer의 2025/26 캠페인 7월 16일 발표치는 2.389 Mt. DB 2.496904040462674 Mt는 이 발표치와 불일치하며, 6월 전망치 2.497 Mt와는 0.001 Mt 정밀도에서 일치."
+    },
+    {
+      "col_name": "Com_Franceagrimer_Fr_Balance_Sheet_FranceAgriMer_French_Grain_Maize_Market_Ending_Stocks_Forecast",
+      "dt": "2026-10-01",
+      "value": 1.46,
+      "is_check": true,
+      "evidence_url": "https://www.brecorder.com/news/amp/40439816",
+      "tier": "news_secondary",
+      "note": "Reuters가 인용한 2026/27 캠페인 9월 16일 첫 전망치. DB 1.4584085919999998 Mt와 보도 정밀도인 0.01 Mt에서 일치. 10월 14일 발표치는 1.131 Mt."
+    }
+  ],
+  "notes": "요청한 5개 날짜에 대해 FranceAgriMer의 2023/24 캠페인 곡물용 옥수수 시장 기말재고 전망을 확인했다. 2026-10-01 DB 표본이 9월 발표판과 일치한 근거로, 요청 날짜의 월초까지 공개된 최신 전망판을 사용했다. 2026년 7월 표본의 불일치로 DB의 판본 전환 시점은 확정하기 어렵다. 과거 값은 공식 PDF가 표시한 천 톤 단위 수치를 Mt로 환산했으며 DB의 원래 소수점 정밀도는 확인하지 못했다. Exa 크레딧 한도로 웹 검색을 사용했다."
+}

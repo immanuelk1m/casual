@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 98,
+      "news_claim": "기사는 폭염과 가뭄이 미국 봄밀 작물에 피해를 줬고, 이 피해가 최근 2주간 시카고 밀 선물 상승에 기여했다고 설명한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "10월 25~31일 신규 발표가 없었다. 전주와 이번 주의 마지막 값은 모두 8월 15일 집계분인 11.0%다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 폭염·가뭄 피해는 최근 가격 상승의 배경이다. 해당 주 USDA 봄밀 작황 우수·양호 비율 하락으로 기록한 매핑을 해제할 것.",
+      "reading": "none"
+    }
+  ]
+}

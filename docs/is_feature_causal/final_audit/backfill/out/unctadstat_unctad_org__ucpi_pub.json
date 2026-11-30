@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2021-11-11",
+      "value": 157.9,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/gdsdsicpb2021d11_en.pdf",
+      "tier": "official_file",
+      "note": "2021년 9월 대상. 구산식 공식 월보의 당일 공표값. 12월호에서 159.8로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2021-12-11",
+      "value": 177.3,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/gdsdsicpb2021d12_en.pdf",
+      "tier": "official_file",
+      "note": "2021년 10월 대상. 구산식 공식 월보의 당일 공표값."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-01-07",
+      "value": 172.4,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/gdsdsicpb2022d1_en.pdf",
+      "tier": "official_file",
+      "note": "2021년 11월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 172.7로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-02-07",
+      "value": 172.6,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/gdsdsicpbinf2022d1.pdf",
+      "tier": "official_file",
+      "note": "2021년 12월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 172.9로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-03-09",
+      "value": 177.1,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d1_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 1월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 177.0으로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-04-04",
+      "value": 188.7,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d2_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 2월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 188.9로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-05-12",
+      "value": 224.9,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d3_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 3월 대상. 구산식 공식 월보의 당일 공표값. 5월 대상 월보에서 224.6으로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-09-09",
+      "value": 226.9,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d6_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 6월 대상. 구산식 공식 월보의 당일 공표값. 같은 날짜의 5월 대상 월보는 217.7이며 날짜당 한 행에는 최신 대상월인 6월을 적용."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-09-16",
+      "value": 225.1,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d7_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 7월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 225.4로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-10-06",
+      "value": 235.4,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d8_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 8월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 235.6으로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2022-12-08",
+      "value": 215.4,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2022d9_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 9월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 215.9로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2023-01-06",
+      "value": 195.7,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2023d1_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 10월 대상. 구산식 공식 월보의 당일 공표값. 다음 월보에서 195.5로 수정."
+    },
+    {
+      "col_name": "Auto_unctadstat_unctad_org_ucpi__unctad_ucpi_monthly_all_groups_index_2015__release_actual",
+      "dt": "2023-02-23",
+      "value": 183.0,
+      "is_check": false,
+      "evidence_url": "https://unctad.org/system/files/official-document/unctadstatcpbinf2023d3_en.pdf",
+      "tier": "official_file",
+      "note": "2022년 12월 대상. 구산식 공식 월보의 당일 공표값. 같은 날짜의 11월 대상 월보는 189.9이며 날짜당 한 행에는 최신 대상월인 12월을 적용."
+    }
+  ],
+  "notes": "부분 확인. 공식 월보에 날짜와 All Groups 지수 수준이 함께 명시된 13개 날짜를 수록했다. dt는 월보 표기일이며 당시 Data Centre에 처음 올라간 날짜는 별도로 확인하지 못했다. DB가 초도치와 수정치 중 어느 판본을 저장했는지는 미확정이다. 수록 행은 해당 월보에 실린 당일 공표값이다. 같은 날짜의 별도 월보는 2022-09-09에 5월 217.7, 2023-02-23에 11월 189.9였다. [2022년 5월 월보](https://unctad.org/system/files/official-document/unctadstatcpbinf2022d5_en.pdf), [2022년 11월 월보](https://unctad.org/system/files/official-document/unctadstatcpbinf2023d2_en.pdf)\n\n신산식 월간 계열의 첫 공개일은 2025-09-08이다. 구산식 계열은 2025-08-11에 2025년 6월분까지 공표하고 종료됐다. 공식 달력에서 확인한 요청 범위 내 신산식 공개일은 2025-09-08, 2025-10-08, 2025-11-07, 2025-12-08, 2026-01-09, 2026-02-10이다. 각 공개일 당시 지수 수준을 확보하지 못했다. 2021-08-07~2021-11-10 및 2023-02-24 이후의 나머지 발표도 공개일과 당시 수준이 함께 확인된 자료를 확보하지 못했다. [공식 발표 달력](https://unctadstat.unctad.org/release-calendar), [UNCTAD 방법론](https://unctadstat.unctad.org/UnctadStatMetadata/Documentation/UNCTAD_CommodityPriceIndex_MethodologicalNote.pdf.)\n\ncheck 행 0개. 공식 달력에서 2026-05-11의 대상월은 3월, 2026-06-09의 대상월은 4월로 확인했으나 당일 수준값 207.19와 212.07은 독립 검증하지 못했다. IndexBox의 217.63은 2026년 9월분이며 공식 달력의 2026-10-09 항목은 8월분, 2026-11-09 항목은 9월분이다. 날짜와 값의 조합이 확인되지 않아 표본을 check 행으로 넣지 않았다. [공식 발표 달력](https://unctadstat.unctad.org/release-calendar), [IndexBox 월별 지수](https://app.indexbox.io/indicators/prices/commodity-indices/unctad-commodity-price-index-world/)"
+}

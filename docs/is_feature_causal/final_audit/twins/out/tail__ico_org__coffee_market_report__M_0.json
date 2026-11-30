@@ -1,0 +1,45 @@
+{
+  "releases": [
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-02-28",
+      "release_dt": "",
+      "evidence_url": "https://www.stonex.com/en/insights/reduced-exports-for-current-coffee-year-drive-i-cip-up-11-4pct-in-february-2023/",
+      "tier": "none",
+      "note": "StoneX CoffeeNetwork가 2023-03-02자 기사에서 2월분 차이 86.67 US¢/lb를 공개했다. ICO의 최초 공개일을 특정할 근거는 확인하지 못했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-03-31",
+      "release_dt": "2023-04-05",
+      "evidence_url": "https://www.stonex.com/en/insights/colombian-milds-other-milds-differential-tightens-i-cip-averages-170-03-us-cents-lb-in-march-2023/",
+      "tier": "news_secondary",
+      "note": "StoneX CoffeeNetwork가 4월 5일 3월분 차이 79.57 US¢/lb를 보도했다. Barchart는 같은 보고서에 실린 누적 수출 통계의 ICO 발표일을 4월 5일로 명시했다. [Barchart 기사](https://www.barchart.com/story/news/16248541/coffee-prices-rally-on-tight-supplies)"
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-04-30",
+      "release_dt": "2023-05-04",
+      "evidence_url": "https://www.stonex.com/en-us/insights/i-cip-expands-to-178-57-us-cents-lb-in-april-2023-supported-by-decreasing-exports/",
+      "tier": "news_secondary",
+      "note": "StoneX CoffeeNetwork가 5월 4일 4월분 차이 81.88 US¢/lb를 보도했다. Barchart는 같은 보고서에 실린 누적 수출 통계의 ICO 발표일을 5월 4일로 명시했다. [Barchart 기사](https://www.barchart.com/story/news/17379686/coffee-prices-jump-on-tighter-global-supplies-and-dollar-weakness)"
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2023-05-31",
+      "release_dt": "",
+      "evidence_url": "https://www.stonex.com/en/insights/i-cip-contracts-to-175-48-us-cents-lb-despite-robustas-reaching-a-28-year-high/",
+      "tier": "none",
+      "note": "StoneX CoffeeNetwork가 2023-06-06자 기사에서 5월분 차이 70.57 US¢/lb를 공개했다. ICO의 최초 공개일을 특정할 근거는 확인하지 못했다."
+    },
+    {
+      "col_name": "ico_monthly_new_york_london_arbitrage_differential",
+      "ref_dt": "2024-06-30",
+      "release_dt": "2024-07-05",
+      "evidence_url": "https://www.comunicaffe.com/ico-composite-indicator-price-reaches-13-year-high-says-monthly-report/",
+      "tier": "news_secondary",
+      "note": "Comunicaffè가 7월 5일 ICO의 6월 보고서에서 차이 43.60 US¢/lb를 인용했다. Barchart는 같은 보고서에 실린 수출 통계의 ICO 발표일을 7월 5일로 명시했다. [Barchart 기사](https://www.barchart.com/story/news/27396438/coffee-prices-tumble-as-rain-in-brazil-eases-drought-concerns)"
+    }
+  ],
+  "notes": "Exa 검색이 크레딧 한도 오류(HTTP 402)를 반환해 기본 웹 검색으로 ICO 원문과 당시 업계 보도를 대조했다. dt_convention은 기준기간 시작일로 적혀 있으나, 제공된 ref_dt는 월말이므로 입력값을 유지하고 각 날짜가 속한 달의 보고서를 확인했다. 5건 중 3건은 당시 보도로 발표일을 확인했고, 나머지 2건은 기사에서 지표가 확인된 날짜를 note에 남겼다."
+}

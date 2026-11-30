@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "row": 2650,
+      "news_claim": "기사는 2023년 초 중국의 연료 수출이 급증해 휘발유·경유 등 석유제품의 공급 부족 우려가 완화됐다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없어 전주와 이번 주의 최신값은 모두 12월 7일 발표분 614만 톤이다. 다음 발표는 1월 13일 770만 톤이었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "1월 초 수출 증가 보도에는 물량 인용이 없다. 1월 13일 발표값이 기사에서 말한 1월 초 수출을 집계했는지는 확인되지 않는다.",
+      "reading": "none"
+    },
+    {
+      "row": 18031,
+      "news_claim": "기사는 중국의 연료 수출 감소를 예상보다 강한 석유 수요의 신호로 제시했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없어 전주와 이번 주의 최신값은 모두 9월 8일 발표분 533만 톤이다. 직전 8월 7일 발표값은 534만 톤이었다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 문구를 ‘중국 석유제품 수출 감소’로 수정한다. 기사에 수치와 기준월이 없어 9월 8일 발표를 직접 인용했는지는 확인되지 않는다.",
+      "reading": "none"
+    },
+    {
+      "row": 20870,
+      "news_claim": "기사는 중국이 자국 최대 정유사에 경유·휘발유 수출 중단을 지시해 세계 연료 공급이 줄어들 것으로 봤다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없어 전주와 이번 주의 최신값은 모두 1월 14일 발표분 537만 톤이다. 3월 10일 발표값은 382만 톤으로 줄었으나 중단 지시의 반영 여부는 확인되지 않는다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 ‘최대 정유사 경유·휘발유 수출 중단 지시’라고 범위를 명시한다. 해당 주 중국 전체 수출 실적은 발표되지 않았다.",
+      "reading": "none"
+    },
+    {
+      "row": 20871,
+      "news_claim": "기사는 중국이 자국 최대 정유사에 연료 수출 중단을 지시하면서 세계 공급 부족 우려가 커져 유가가 올랐다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없어 전주와 이번 주의 최신값은 모두 1월 14일 발표분 537만 톤이다. 이후 3월 10일에 382만 톤이 발표됐다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인에 ‘최대 정유사 연료 수출 중단 지시’라고 명시한다. 3월 10일 발표값에 지시가 반영됐는지는 확인되지 않는다.",
+      "reading": "none"
+    },
+    {
+      "row": 24712,
+      "news_claim": "기사는 중국이 연료 수출 금지를 해제했으며 수출 허가를 받은 정유사들이 7월에 석유제품 약 300만 톤을 수출할 것으로 전망했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없어 전주와 이번 주의 최신값은 모두 6월 9일 발표분 337만 톤이다. 후속 발표는 7월 14일 436만 톤과 8월 7일 465만 톤이다. 기사 속 300만 톤은 허가 정유사의 7월 전망치다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 문구를 ‘중국 연료 수출 금지 해제 및 수출 재개 전망’으로 수정한다. 기사는 수출 재개에 따른 정유사의 원유 구매 확대가 유가를 지지한다고 설명한다.",
+      "reading": "none"
+    }
+  ]
+}

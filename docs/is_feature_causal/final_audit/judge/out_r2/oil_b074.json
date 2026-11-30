@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "row": 3655,
+      "news_claim": "기사는 미국 2월 PCE 물가가 전월 대비 0.3% 상승해 물가상승률이 둔화했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 3~9일 신규 발표 없음. 직전 발표인 3월 31일의 0.3%는 기사 수치와 일치하며, 2월 24일 발표의 0.5%보다 0.2%p 낮았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남. 기사에 인용된 0.3%는 4월 2일 종료 주의 3월 31일 발표값이다.",
+      "reading": "final"
+    },
+    {
+      "row": 9371,
+      "news_claim": "기사는 미국 PCE 물가의 전년 동월 대비 상승률이 2월 2.5%에서 3월 2.7%로 높아졌다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 29일~5월 5일 신규 발표 없음. 4월 26일 DB 값은 전월 대비 0.4%이며, 기사 수치는 같은 발표의 전년 동월 대비 2.7%다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남은 발표일 기준이다. 요인에 전년 동월 대비를 명시해야 하며, 후보에 해당 PCE 계열이 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 13542,
+      "news_claim": "기사는 12월 20일 발표된 미국 물가 지표가 인플레이션 둔화를 나타냈다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "12월 23~29일 신규 발표 없음. 기사에 명시된 12월 20일의 DB 값은 전월 대비 0.1%로, 11월 27일 발표의 0.3%보다 0.2%p 낮았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "ambiguous",
+      "verdict": "시점불일치",
+      "note": "12월 20일 발표를 근거로 매핑했다. 본문은 물가 둔화가 금리 인하 기대를 높였다는 설명과 낮췄다는 설명을 모두 담고 있다.",
+      "reading": "none"
+    },
+    {
+      "row": 13543,
+      "news_claim": "기사는 직전 금요일 미국 물가상승률 둔화가 금리 인하 기대를 높여 달러를 약화시키고 원유 수요 전망을 개선했다고 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "12월 23~29일 신규 발표 없음. 기사에서 언급한 직전 금요일인 12월 20일의 DB 값은 전월 대비 0.1%로, 11월 27일 발표의 0.3%보다 0.2%p 낮았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "12월 20일 발표를 근거로 매핑했다. 기사가 언급한 금요일 유가 반응도 12월 22일 종료 주에 해당한다.",
+      "reading": "none"
+    }
+  ]
+}

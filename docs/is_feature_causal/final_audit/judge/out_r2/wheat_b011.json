@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 1067,
+      "news_claim": "OPEC+가 주말에 하루 100만 배럴을 넘는 감산을 깜짝 발표했고, 뒤이어 원유 선물이 급등하며 밀 선물의 야간 매수세를 뒷받침했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 9일과 직전 주말 기준 값이 모두 null이며, 4월 3~9일 신규 발표가 없고 제공된 원계열도 비어 있다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "OPEC+ 감산 발표를 OPEC 실측 생산량과 구분해 기록한다. 기사는 밀 상승 압력을 설명했고 주간 밀 수익률은 −2.4196%였다.",
+      "reading": "none"
+    },
+    {
+      "row": 1068,
+      "news_claim": "기사에 인용된 애널리스트는 OPEC이 하루 100만 배럴의 자발적 감산을 발표해 원유 선물이 배럴당 약 4달러 올랐고 원자재 시장에 초기에 호재로 작용했다고 설명했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 9일과 직전 주말 기준 값이 모두 null이며, 4월 3~9일 신규 발표가 없고 제공된 원계열도 비어 있다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "하루 100만 배럴은 발표된 감산 규모로 기록한다. 기사에서 CBOT 밀은 장중 16센트 올랐고 주간 밀 수익률은 −2.4196%였다.",
+      "reading": "none"
+    }
+  ]
+}

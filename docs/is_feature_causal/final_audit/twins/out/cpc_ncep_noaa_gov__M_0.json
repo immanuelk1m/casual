@@ -1,0 +1,173 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2026-04-01",
+      "release_dt": "2026-04-09",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_apr2026/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "4월 발행본에서 2026년 5~7월(MJJ) 엘니뇨 확률 61%를 공개했다."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2026-05-01",
+      "release_dt": "2026-05-14",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_may2026/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "5월 발행본에서 2026년 MJJ 엘니뇨 확률 82%를 공개했다."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2026-06-01",
+      "release_dt": "2026-06-11",
+      "evidence_url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_jun2026/ensodisc.pdf",
+      "tier": "official_page",
+      "note": "6월 발행본의 그림 7에서 2026년 MJJ 엘니뇨 확률 97%를 공개했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-01-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-02-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-03-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-04-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-05-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-06-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-07-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-08-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-09-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-10-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-11-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2023-12-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-01-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-02-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-03-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-04-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-05-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    },
+    {
+      "col_name": "Weather_NOAA_CPC_Oceanic_Nino_Index_ONI_Anomaly",
+      "ref_dt": "2024-06-01",
+      "release_dt": "",
+      "evidence_url": "",
+      "tier": "none",
+      "note": "해당 3개월 ONI 값의 최초 게시일을 확인할 수 있는 기록을 찾지 못했다."
+    }
+  ],
+  "notes": "21행 중 MJJ 예보 3행의 최초 공개일을 NOAA CPC 발행본에서 확인했다. `dt_convention`이 비어 있어 MJJ 예보의 `ref_dt`는 예보 발행월로 해석했다. ONI는 CPC가 3개월 이동평균으로 공개하며, 입력에는 각 관측 구간을 어느 달에 대응시키는지 명시되어 있지 않다. CPC의 당시 첫째 목요일 갱신 안내와 NOAA의 2023년 7월 13일 AMJ 수치 인용을 확인했으나, 각 값의 최초 게시일은 확인되지 않아 18행을 비웠다. [CPC ONI 갱신 안내](https://cpc-qa-bldr.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php), [NOAA 2023년 7월 ENSO 업데이트](https://prod-01-asg-www-climate.woc.noaa.gov/news-features/blogs/enso/july-2023-el-nino-update-learning-steps). Exa가 크레딧 한도 오류를 반환해 일반 웹 검색으로 원문을 확인했다."
+}

@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "row": 114,
+      "news_claim": "중국의 돼지 사육두수가 아프리카돼지열병 피해 이후 회복되면서 미국산 사료용 옥수수와 대두 구매가 늘었다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "최종 공개값은 2021-01-18의 40650.4246이며, 전주 말과 이번 주 말에 같은 값이 유지됐다. 3월 1~7일 신규 발표는 없었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "기사의 사육두수 회복은 사료 수요를 늘리는 상승 요인이다. 해당 주 연말 사육두수 신규 발표가 없어 주간 데이터로 확인할 수 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 138,
+      "news_claim": "중국의 돼지 사육두수가 아프리카돼지열병 피해 이후 회복되면서 중국의 옥수수 구매량이 전년의 세 배를 넘었다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "최종 공개값은 2021-01-18의 40650.4246이며, 전주 말과 이번 주 말에 같은 값이 유지됐다. 5월 3~9일 신규 발표는 없었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "전년의 세 배를 넘은 수치는 옥수수 구매량이다. 사육두수 회복을 확인할 해당 주 연말 사육두수 신규 발표는 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 141,
+      "news_claim": "중국이 아프리카돼지열병으로 줄었던 돼지 사육두수를 계속 회복시키면서 사료용 옥수수와 대두를 대량으로 사들였다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "최종 공개값은 2021-01-18의 40650.4246이며, 전주 말과 이번 주 말에 같은 값이 유지됐다. 5월 10~16일 신규 발표는 없었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "기사에서는 사육두수 회복에 따른 사료 구매가 공급을 빠듯하게 했다고 설명한다. 해당 주 연말 사육두수 신규 발표는 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 1115,
+      "news_claim": "중국의 2023년 1분기 돼지 사육두수가 전년 동기보다 2% 증가한 4억 3,100만 마리라고 보도했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 17~23일 신규 발표는 없었다. 2023-01-17 공개된 연말값 45255.7294가 전주 말과 이번 주 말에 동일하며, x +0.742%는 1월 발표에 대한 변화율이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "기사 수치를 검증하려면 중국의 1분기 돼지 사육두수 계열이 필요하다. 제공 후보에 해당 계열이 없으며, 연말 계열에는 그 주 신규 발표가 없다.",
+      "reading": "none"
+    }
+  ]
+}

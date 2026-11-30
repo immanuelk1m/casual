@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 5490,
+      "news_claim": "기사는 2023년 2~8월 베네수엘라 원유 생산량이 전년 같은 기간보다 10.6% 늘었다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2023-08-27 기준 이번 주와 직전 주의 공개값이 모두 없고, 제공된 DB 최초 공개일은 2024-11-18이다. 기사 수치 10.6%는 2~8월 전년 동기 대비 증가율이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 문구에 2~8월 전년 동기 대비 10.6% 증가를 명시하고, 해당 주 JODI 공개값은 결측으로 처리.",
+      "reading": "none"
+    },
+    {
+      "row": 19642,
+      "news_claim": "기사는 베네수엘라의 현 생산량을 하루 약 80만 배럴로 제시하고, 정치 불안에 따른 공급 차질과 제재 완화에 따른 장기 증산 가능성을 함께 설명했다.",
+      "news_dir": "none",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 5~11일 신규 발표 없음. 전주와 이번 주의 최신 공개값은 모두 2025-12-18의 1,132.0이며, x +2.4434%는 11월 19일의 1,105.0 대비 변화다. 다음 공개값은 1월 21일의 1,142.0이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "ambiguous",
+      "verdict": "시점불일치",
+      "note": "요인 문구를 생산 회복에 수년 소요 전망으로 수정. 기사 생산량 추정치와 당주 JODI 발표를 연결할 근거가 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 19644,
+      "news_claim": "기사는 미국의 석유 금수와 해상 봉쇄로 PDVSA가 원유 생산을 줄였으며 생산 회복에는 수년이 걸릴 것으로 보도했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 5~11일 신규 발표 없음. 전주와 이번 주의 최신 공개값은 모두 2025-12-18의 1,132.0이다. 다음 공개값은 1월 21일의 1,142.0으로, 직전 발표보다 10.0 높다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인 문구를 금수·해상 봉쇄에 따른 PDVSA 감산으로 수정. 해당 주에 감산을 확인할 JODI 신규 발표가 없다.",
+      "reading": "none"
+    }
+  ]
+}

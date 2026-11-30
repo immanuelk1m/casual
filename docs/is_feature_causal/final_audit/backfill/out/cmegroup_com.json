@@ -1,0 +1,158 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Open_Interest",
+      "dt": "2026-05-05",
+      "value": 367932,
+      "is_check": true,
+      "evidence_url": "https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2026/futures/deacmxsf050526.htm",
+      "tier": "official_page",
+      "note": "CFTC의 당일 COMEX 100온스 금 선물 집계. DB 표본 371,032계약과 3,100계약 차이가 나며, 별도 시장 보고에 기록된 예비치에서 확정치로의 하향 수정폭과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Open_Interest",
+      "dt": "2026-08-25",
+      "value": 431079,
+      "is_check": true,
+      "evidence_url": "https://www.gate.com/en-us/news/detail/brent-crude-futures-see-trading-volume-rise-56662-contracts-open-interest-17851941",
+      "tier": "news_secondary",
+      "note": "Gate가 인용한 Jin10의 CME 예비치. DB 표본과 일치. 같은 날 CFTC 집계는 427,957계약이며, 별도 시장 보고에 기록된 하향 수정폭은 3,122계약."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2023-03-10",
+      "value": 413538,
+      "is_check": false,
+      "evidence_url": "https://harveyorganblog.com/2023/03/13/march-13-2023-the-fed-treasury-and-fdic-moves-to-save-depositors-and-thus-forgoing-a-banking-crisis-gold-closed-up-48-84-to-1911-15-silver-closed-up-1-15-to-21-82-platinum-closed-up-43-40-to/",
+      "tier": "news_secondary",
+      "note": "3월 13일 시장 보고에 실린 직전 거래일의 COMEX 금 선물 확정 총거래량. 같은 보고의 확정 거래량 항목은 2026-08-25 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-05-12",
+      "value": 183673,
+      "is_check": false,
+      "evidence_url": "https://harveyorganblog.com/2026/05/13/may-13-gold-up-18-75-to-4698-55-silver-is-up-a-strong-3-62-to-88-53-platinum-closed-up-66-50-to-2176-50-with-palladium-up-41-50-to-1517-00-gold-commentary-tonight-courtesy-of-alasdair-macleod/",
+      "tier": "news_secondary",
+      "note": "5월 13일 시장 보고에 실린 화요일 COMEX 금 선물 확정 총거래량. 같은 항목의 2026-08-25 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-05-13",
+      "value": 162213,
+      "is_check": false,
+      "evidence_url": "https://harveyorganblog.com/2026/05/14/may-14-another-raid-on-our-precious-metals-gold-closed-down-20-95-to-4677-60-silver-closed-down-3-79-to-84-74-platinum-was-down-104-00-to-2072-50-while-palladium-was-down-75-50-to-1441-50/",
+      "tier": "news_secondary",
+      "note": "5월 14일 시장 보고에 실린 수요일 COMEX 금 선물 확정 총거래량. 같은 항목의 2026-08-25 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-05-15",
+      "value": 198205,
+      "is_check": false,
+      "evidence_url": "https://harveyorganblog.com/2026/05/18/may-18-gold-closed-down-490-to-4554-00-silver-was-down-0-09-to-77-08-platinum-was-down-14-50-to-142150-commodity-report-tonight-on-central-bank-gol/",
+      "tier": "news_secondary",
+      "note": "5월 18일 시장 보고에 실린 금요일 COMEX 금 선물 확정 총거래량. 같은 항목의 2026-08-25 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-05-19",
+      "value": 170688,
+      "is_check": false,
+      "evidence_url": "https://harveyorganblog.com/2026/05/20/may-20-gold-closed-up-26-30-to-4533-80-silver-rose-1-27-to-75-95-platinum-was-up-10-50-to-1955-00-while-palladium-was-up-15-00-to-1375-50-gold-commentary-tonight-courtesy-of-alasdair-macl/",
+      "tier": "news_secondary",
+      "note": "5월 20일 시장 보고에 실린 화요일 COMEX 금 선물 확정 총거래량. 같은 항목의 2026-08-25 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-06-02",
+      "value": 110192,
+      "is_check": true,
+      "evidence_url": "https://flash.jin10.com/detail/20260603133108944800",
+      "tier": "news_secondary",
+      "note": "Jin10이 인용한 6월 2일 CME 금 선물 총거래량. DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-06-09",
+      "value": 160487,
+      "is_check": true,
+      "evidence_url": "https://flash.jin10.com/detail/20260610134114630800",
+      "tier": "news_secondary",
+      "note": "Jin10이 인용한 6월 9일 CME 금 선물 총거래량. DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_COMEX_Gold_Total_Volume",
+      "dt": "2026-08-25",
+      "value": 213678,
+      "is_check": true,
+      "evidence_url": "https://harveyorganblog.com/2026/08/26/august-26-tonight-ends-comex-options-expiry-and-thus-the-crooks-raid-right-on-time-gold-closed-down-75-35-to-4598-15-while-silver-was-down-0-60-to-68-13-platinum-was-down-60-00-to-1837-00-whil/",
+      "tier": "news_secondary",
+      "note": "8월 26일 시장 보고에 실린 화요일 COMEX 금 선물 확정 총거래량. Jin10 인용 보도와 DB 표본에 모두 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_Corn_Open_Interest",
+      "dt": "2026-05-19",
+      "value": 1883617,
+      "is_check": true,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-5-20-26-186-11592804",
+      "tier": "news_secondary",
+      "note": "Leist Mercantile이 인용한 CME 옥수수 선물 전 만기 합계. DB 표본과 일치. 같은 날 CFTC 집계는 1,883,612계약으로, DB는 CME 초기 공표값을 저장한 것으로 판단."
+    },
+    {
+      "col_name": "Com_CME_Group_Corn_Open_Interest",
+      "dt": "2026-05-20",
+      "value": 1879226,
+      "is_check": true,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-5-21-26-186-11593172",
+      "tier": "news_secondary",
+      "note": "Leist Mercantile이 인용한 CME 옥수수 선물 전 만기 합계. 5월 21일 보고의 수요일 거래일 수치로 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_Wheat_Open_Interest",
+      "dt": "2025-12-15",
+      "value": 448521,
+      "is_check": false,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-12-16-25-186-11573957",
+      "tier": "news_secondary",
+      "note": "12월 16일 보고가 인용한 월요일 CBOT 시카고 SRW 밀 선물 전 만기 미결제약정. 같은 일일 보고의 2026-05-19와 2026-05-20 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_Wheat_Open_Interest",
+      "dt": "2025-12-16",
+      "value": 465551,
+      "is_check": false,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-12-17-25-186-11573963",
+      "tier": "news_secondary",
+      "note": "12월 17일 보고에 실린 화요일 CBOT 시카고 SRW 밀 선물 전 만기 미결제약정. 같은 날 CFTC 집계 465,597계약과 차이가 있어 DB 표본에 맞는 초기 공표값을 채택."
+    },
+    {
+      "col_name": "Com_CME_Group_Wheat_Open_Interest",
+      "dt": "2025-12-17",
+      "value": 472054,
+      "is_check": false,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-12-18-25-186-11573971",
+      "tier": "news_secondary",
+      "note": "12월 18일 보고가 인용한 수요일 CBOT 시카고 SRW 밀 선물 전 만기 미결제약정. 같은 일일 보고의 2026-05-19와 2026-05-20 값이 DB 표본과 일치."
+    },
+    {
+      "col_name": "Com_CME_Group_Wheat_Open_Interest",
+      "dt": "2026-05-19",
+      "value": 474674,
+      "is_check": true,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-5-20-26-186-11592804",
+      "tier": "news_secondary",
+      "note": "Leist Mercantile이 인용한 CME 시카고 SRW 밀 선물 전 만기 합계. DB 표본과 일치. 같은 날 CFTC 집계는 474,622계약으로, DB는 CME 초기 공표값을 저장한 것으로 판단."
+    },
+    {
+      "col_name": "Com_CME_Group_Wheat_Open_Interest",
+      "dt": "2026-05-20",
+      "value": 477725,
+      "is_check": true,
+      "evidence_url": "https://www.leistmercantile.com/csty-pulse-pause-5-21-26-186-11593172",
+      "tier": "news_secondary",
+      "note": "Leist Mercantile이 인용한 CME 시카고 SRW 밀 선물 전 만기 합계. 5월 21일 보고의 수요일 거래일 수치로 DB 표본과 일치."
+    }
+  ],
+  "notes": "요청한 200개 중 보완값 8개를 확보했습니다. 금 거래량 5개, 시카고 SRW 밀 미결제약정 3개입니다. 대조 행 9개 중 8개가 DB 표본과 일치했고, 금 미결제약정의 2026-05-05 규제기관 집계는 3,100계약 차이로 예비치 수정폭과 일치했습니다. [CFTC 금 2026-08-25 집계](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2026/futures/deacmxsf082526.htm), [CFTC 곡물 2026-05-19 집계](https://www.cftc.gov/sites/default/files/files/dea/cotarchives/2026/futures/ag_sf051926.htm). 금 거래량은 다음 거래일 시장 보고에 실린 확정 거래량을 사용했습니다. CME의 VOI 파일 설명에 따르면 예비 파일의 거래량은 확정값이며 미결제약정은 다음 날 수정될 수 있습니다. [CME VOI 파일 설명](https://cmegroupclientsite.atlassian.net/wiki/spaces/EPICSANDBOX/pages/457092154/Volume+and+Open+Interest).\n\nCME 공식 일별 XLSX 아카이브에서 대상 파일의 존재를 확인했습니다. Exa 크레딧 한도 이후 사용한 웹 도구에서는 XLSX 본문을 읽을 수 없었고, 브라우저 조회는 승인 정책에 의해 차단되었습니다. 나머지 192개 요청에는 동일 공표판의 수치를 확보하지 못했습니다. 아카이브에서 별도 거래일 파일이 없는 요청 날짜는 2020-01-01, 2020-05-25, 2021-07-05, 2023-01-02, 2023-07-04, 2023-12-25, 2024-11-28, 2025-11-27입니다. 네 계열의 통계 개시 전 기간은 확인되지 않았습니다. [CME 공식 일별 파일 목록](https://www.cmegroup.com/ftp/pub/pub/daily_volume/)."
+}

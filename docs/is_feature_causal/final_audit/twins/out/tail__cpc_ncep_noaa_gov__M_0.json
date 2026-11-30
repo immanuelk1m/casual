@@ -1,0 +1,53 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-01-01",
+      "release_dt": "2023-01-12",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_jan2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "1월판 공식 MJJ 엘니뇨 확률 28%."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-02-01",
+      "release_dt": "2023-02-09",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_feb2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "2월판 공식 MJJ 엘니뇨 확률 36%."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-03-01",
+      "release_dt": "2023-03-09",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_mar2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "3월판 공식 MJJ 엘니뇨 확률 36%."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-04-01",
+      "release_dt": "2023-04-13",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_apr2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "4월판 공식 MJJ 엘니뇨 확률 62%. 발표문 본문에 명시."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-05-01",
+      "release_dt": "2023-05-11",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_may2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "5월판 공식 MJJ 엘니뇨 확률 82%."
+    },
+    {
+      "col_name": "Com_NOAA_CPC_Official_NOAA_CPC_ENSO_El_Nino_Probability_For_MJJ",
+      "ref_dt": "2023-06-01",
+      "release_dt": "2023-06-08",
+      "evidence_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_jun2023/ensodisc.shtml",
+      "tier": "official_page",
+      "note": "6월판 공식 MJJ 엘니뇨 확률 86%."
+    }
+  ],
+  "notes": "ref_dt는 월별 전망판의 기준월 시작일이며, MJJ는 각 전망판이 예측하는 2023년 5~7월입니다. Exa 크레딧 한도 오류로 일반 웹 검색을 사용했습니다. 공개일은 NOAA CPC 공식 발표문에 표시된 미국 현지 발행일로 확인했고, MJJ 확률은 IRI 아카이브의 해당 월 CPC 공식 전망표와 교차 확인했습니다."
+}

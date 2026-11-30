@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "row": 9104,
+      "news_claim": "기사는 브라질 무역부가 10월 6일 발표한 9월 커피 수출이 전년 동월 대비 20% 넘게 늘어 23만 6,000톤에 달했다고 전한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 2~8일 Cecafé 신규 발표 없음. 이번 주와 전주 최신값은 모두 10월 9일 발표된 389.37만 포대다. 기사 수치 23만 6,000톤은 60kg 기준 393.33만 포대다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "10월 6일 무역부 발표의 전년비 증가를 재인용했다. 기관과 수치가 Cecafé 계열과 다르다.",
+      "reading": "none"
+    },
+    {
+      "row": 9105,
+      "news_claim": "기사는 브라질 무역부가 10월 6일 발표한 9월 커피 수출이 전년 동월 대비 20% 넘게 늘어 23만 6,000톤을 기록했다고 전한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 2~8일 Cecafé 신규 발표 없음. 이번 주와 전주 최신값은 모두 10월 9일 발표된 389.37만 포대다. 기사 수치 23만 6,000톤은 60kg 기준 393.33만 포대다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "10월 6일 무역부 발표의 전년비 증가를 재인용했다. 기관과 수치가 Cecafé 계열과 다르다.",
+      "reading": "none"
+    },
+    {
+      "row": 9106,
+      "news_claim": "Cepea는 10월 브라질 커피 선적이 활발해 일부 시기에 아라비카 가격을 눌렀다고 평가했다.",
+      "news_dir": "none",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 2~8일 신규 발표 없음. 이번 주와 전주 최신값은 389.37만 포대로 같고, 다음 발표인 11월 11일에 532.69만 포대가 공개됐다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘10월 브라질 커피 선적 활발’로 수정한다. 본문에 증감 비교가 없고 10월분 Cecafé 수치는 다음 주에 공개됐다.",
+      "reading": "none"
+    },
+    {
+      "row": 9107,
+      "news_claim": "기사는 브라질 커피 수출이 강하다는 시장 인식을 전하며 헤알화 약세가 수출을 촉진할 것으로 봤다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 2~8일 신규 발표 없음. 이번 주와 전주 최신값은 389.37만 포대로 같고, 다음 발표인 11월 11일에 532.69만 포대가 공개됐다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘헤알화 약세에 따른 브라질 커피 수출 확대 기대’로 수정한다. 본문에 수출 실적 인용이 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 9174,
+      "news_claim": "기사는 브라질의 10월 커피 수출이 23% 늘어 28만 7,000톤에 달했다고 전한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 16~22일 신규 발표 없음. 이번 주와 전주 최신값은 모두 11월 11일 발표된 532.69만 포대다. 기사 수치 28만 7,000톤은 60kg 기준 478.33만 포대다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "10월분 Cecafé 발표 기준 x 1주 어긋남. 기사 인용치의 출처는 본문에 없으며, 환산량도 Cecafé 발표값과 다르다.",
+      "reading": "none"
+    }
+  ]
+}

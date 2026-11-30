@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "row": 20838,
+      "news_claim": "기사는 전주에 발표된 미국 분기 PCE 물가 상승률이 4분기 2.9%에서 1분기 4.5%로 뛰어 금값 상승을 제약했다고 전했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "5월 4~10일 신규 발표가 없었다. DB의 월간 전년비는 4월 9일 2.9%에서 4월 30일 3.5%로 올랐고, 5월 10일 주말까지 3.5%가 유지됐다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "no",
+      "verdict": "시점불일치",
+      "note": "기사의 4.5%는 전주에 발표된 분기 PCE 수치다. 후보 목록에 해당 분기 계열이 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 23560,
+      "news_claim": "기사는 미국 PCE 물가 상승률 3.7%가 시장 예상을 웃돌아 달러가 강세를 보이고 금값이 하락세로 돌아섰다고 전했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "8월 31일~9월 6일 신규 발표가 없었다. 기사 수치 3.7%는 8월 26일 DB 값과 일치하고, 직전 7월 30일 발표도 3.7%였다. 기사에는 예상치 숫자가 없다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남. 3.7%는 8월 26일 발표값이므로 8월 30일 종료 주에 해당한다.",
+      "reading": "final"
+    },
+    {
+      "row": 23561,
+      "news_claim": "기사는 미국 7월 헤드라인 PCE 물가가 전년 동월 대비 3.7% 올라 시장 예상치 3.6%를 웃돌았고, 9월 금리 인상 가능성이 유지되면서 금값이 하락했다고 전했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "8월 31일~9월 6일 신규 발표가 없었다. 8월 26일 DB 발표값 3.7%는 기사 수치와 일치하며, 기사에 제시된 예상치 3.6%를 0.1%p 웃돌았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "x 1주 어긋남. 예상치 상회가 확인된 8월 26일 발표는 8월 30일 종료 주에 해당한다.",
+      "reading": "final"
+    },
+    {
+      "row": 23562,
+      "news_claim": "기사는 지난주 공개된 미국 7월 헤드라인 및 근원 PCE 물가 상승률이 모두 높아져 연준의 매파적 기조에 힘을 실었다고 전했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "8월 31일~9월 6일 신규 발표가 없었다. DB의 헤드라인 전년비는 7월 30일과 8월 26일 모두 3.7%였고, 기사에는 7월 PCE 실측치와 비교 기준이 명시되지 않았다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 7월 PCE 언급은 전주 발표를 가리킨다. 본문의 2%는 연준 목표치다.",
+      "reading": "none"
+    }
+  ]
+}

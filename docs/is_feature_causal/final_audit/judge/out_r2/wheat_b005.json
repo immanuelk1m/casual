@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "row": 1210,
+      "news_claim": "StoneX는 브라질의 2023/24년 밀 생산 전망을 직전 추정치보다 30만 톤 높인 1,130만 톤으로 제시했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 17~23일 Conab 발표가 없었다. 4월 10일 발표값 1,055.44만 톤이 전주 말과 이번 주 말에 그대로 유지됐다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "4월 19일 기사 수치는 StoneX 자체 전망이다. 같은 주 Conab 발표가 없고 후보에 StoneX 계열이 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 2228,
+      "news_claim": "Conab은 브라질 밀 생산 전망을 20만 톤 낮춘 1,020만 톤으로 제시했다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "9월 4~10일 DB에 등록된 Conab 발표가 없다. 전주 말과 이번 주 말 모두 8월 10일 값인 1,040.95만 톤이다. x -0.1937%는 7월 10일 대비 8월 10일의 변화다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 1,020만 톤은 제공된 DB 구간에 없다. 9월 Conab 발표 원문과 DB 누락 여부를 확인해야 한다.",
+      "reading": "none"
+    },
+    {
+      "row": 2504,
+      "news_claim": "StoneX는 브라질 밀 생산 전망을 직전 추정치보다 5.9% 낮춘 1,050만 톤으로 제시했다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "10월 16~22일 Conab 발표가 없었다. 전주 말과 이번 주 말 모두 10월 10일 값인 1,045.91만 톤이다. 10월 10일 발표는 직전 발표보다 0.4765% 상향됐다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "StoneX의 1,050만 톤은 Conab의 10월 10일 수치와 반올림하면 같지만, 기관이 다르고 전망 조정 방향도 반대다.",
+      "reading": "none"
+    },
+    {
+      "row": 3217,
+      "news_claim": "기사는 브라질의 옥수수·대두 풍작과 세계 곡물 공급 과잉을 다루며, 브라질 밀 생산 전망의 변화는 언급하지 않는다.",
+      "news_dir": "none",
+      "mapping": "wrong",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2월 26일~3월 3일 Conab 발표가 없었다. 전주 말과 이번 주 말 모두 2월 8일 값인 1,019.98만 톤이다. x +25.9732%는 1월 10일 대비 2월 8일의 변화다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "ambiguous",
+      "verdict": "오매핑",
+      "note": "브라질 밀 생산 증가의 근거로 쓸 수 없다. 후보에 브라질 옥수수·대두 생산 계열이 없다.",
+      "reading": "none"
+    }
+  ]
+}

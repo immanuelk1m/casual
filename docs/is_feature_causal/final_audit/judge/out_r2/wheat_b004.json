@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 2925,
+      "news_claim": "기사는 호주와 아르헨티나의 밀 공급이 줄었지만 1분기에 수출 물량을 내놓을 예정이라고 전하며, 호주 밀 수출량의 증감은 언급하지 않는다.",
+      "news_dir": "none",
+      "mapping": "wrong",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없었다. 전주와 이번 주의 최신 공개값은 모두 2023-12-07 발표치 1,411,147.42톤이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "ambiguous",
+      "verdict": "오매핑",
+      "note": "‘호주 밀 수출 증가’를 삭제하고, 기사 내용을 살리려면 ‘호주·아르헨티나 밀 공급 감소 및 1분기 수출 예정’으로 수정한다.",
+      "reading": "none"
+    },
+    {
+      "row": 4553,
+      "news_claim": "기사는 서호주 강수 부족으로 밀 생산 전망이 하향돼 호주 밀 수출도 줄어들 수 있다고 전한다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없었다. 전주와 이번 주의 최신 공개값은 모두 2024-09-05 발표치 1,475,384.88톤이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘서호주 작황 악화에 따른 호주 밀 수출 감소 가능성’으로 구체화한다. 기사 수치 930만 톤은 서호주 생산 전망치다.",
+      "reading": "none"
+    },
+    {
+      "row": 7790,
+      "news_claim": "기사는 USDA 주재관이 호주의 2026/27 마케팅연도 밀 생산량을 전년보다 19% 낮게 전망했고 밀 수출도 감소할 것으로 예상했다고 전한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "해당 주 신규 발표가 없었다. 전주와 이번 주의 최신 공개값은 모두 2026-04-02 발표치 2,100,907.31톤이다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘호주 2026/27 마케팅연도 밀 수출 감소 전망’으로 수정한다. 기사 수치 19%는 생산 감소 전망치다.",
+      "reading": "none"
+    }
+  ]
+}

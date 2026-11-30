@@ -1,0 +1,36 @@
+아래 대상 열마다, 기준기간(ref_dt)별 실제 **최초 공개일**을 찾는다. exa 웹 검색 도구로 공식 출처(발표 기관의 release schedule 아카이브, 보도자료, 보고서 PDF의 발행일)를 우선 확인하고, 없으면 당시 기사(Reuters, Bloomberg, 해당국 통신사, 업계지)로 확인한다. 셸 명령은 쓰지 않는다.
+
+- 출처: ico_org. 열마다 `name`, `measure_basis`, `source_hint`(공식 URL), `schedule_hint`(DB에 등록된 명목 일정, 검증 전)가 있다.
+- `refs`의 기준기간마다 결과를 하나씩 낸다. 기준기간 정의는 `dt_convention`을 따른다(M = 그 달, Q = 그 분기, A = 그 해/시장연도).
+- 같은 보고서에서 함께 발표되는 열은 날짜가 같다. 공식 연간 일정표 한 장으로 여러 기준기간을 확인할 수 있으면 그 URL을 반복해 써도 된다.
+- 셧다운 등으로 늦어지거나 두 기간을 한 번에 공개했으면 실제 공개일을 그대로 쓰고 note에 적는다.
+- 확인하지 못한 기준기간은 release_dt를 빈 문자열로 두고 note에 이유를 쓴다. 명목 일정(`schedule_hint`)이나 규칙으로 추측하지 않는다. 다만 기관이 공식 사전 일정표(advance release calendar)를 게시했고 그 날짜에 발표됐다는 근거가 있으면 official_calendar로 쓴다.
+- tier: official_page(발표 기관), official_calendar(기관 일정표), news_secondary(기사), data_vendor(investing.com 등 캘린더), none.
+- 오늘은 2026-11-30이다. 기준기간이 2026년이어도 이미 발표됐을 수 있으니 반드시 확인한다.
+- 날짜는 발표 기관 현지 날짜(YYYY-MM-DD)다.
+
+```json
+{
+ "targets": [
+  {
+   "col_name": "Com_ICO_World_All_Forms_Coffee_Exports_Million_60kg_Bags",
+   "name": "World Coffee exports",
+   "freq": "M",
+   "dt_convention": "기준기간 시작일",
+   "measure_basis": null,
+   "source_hint": null,
+   "schedule_hint": "",
+   "refs": [
+    "2021-10-01",
+    "2021-11-01",
+    "2021-12-01",
+    "2022-01-01",
+    "2022-02-01",
+    "2022-04-01",
+    "2022-05-01",
+    "2025-02-01"
+   ]
+  }
+ ]
+}
+```

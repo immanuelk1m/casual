@@ -1,0 +1,37 @@
+{
+  "releases": [
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2022-12-31",
+      "release_dt": "2023-01-31",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2022",
+      "tier": "official_page",
+      "note": "WGC가 2022년 4분기와 연간 통계를 같은 보고서에서 공개했다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2023-03-31",
+      "release_dt": "2023-05-05",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q1-2023",
+      "tier": "official_page",
+      "note": "WGC의 2023년 1분기 보고서와 런던 보도자료의 발행일이 일치한다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2024-09-30",
+      "release_dt": "2024-10-30",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2024",
+      "tier": "official_page",
+      "note": "WGC의 2024년 3분기 보고서와 보도자료의 발행일이 일치한다."
+    },
+    {
+      "col_name": "Com_WGC_Gold_Demand_Trends_Total_Gold_Demand_Tonnes",
+      "ref_dt": "2024-12-31",
+      "release_dt": "2025-02-05",
+      "evidence_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-full-year-2024",
+      "tier": "official_page",
+      "note": "WGC가 2024년 4분기와 연간 통계를 같은 보고서에서 공개했다."
+    }
+  ],
+  "notes": "입력의 dt_convention은 ‘기준기간 시작일’이지만 refs 네 건은 모두 달력 분기 말일이다. ref_dt 원문을 유지하고 각 날짜에 끝나는 분기로 해석했다. Exa 검색은 크레딧 한도 오류(402)를 반환해 대체 웹 검색으로 WGC 공식 보고서와 보도자료의 발행일을 확인했다."
+}

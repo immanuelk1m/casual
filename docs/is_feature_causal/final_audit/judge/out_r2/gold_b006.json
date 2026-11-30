@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 10347,
+      "news_claim": "유로존 9월 S&P 제조업 PMI는 1.0포인트 하락한 44.8로 시장 예상치 45.7을 밑돌았다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2024-09-23~09-29 주에 DB 발표값이 없고 전주 값과 원계열도 비어 있어 기사 수치 44.8을 대조할 수 없다. DB 최초 수록일은 감사 표기상 2025-04-01이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사는 PMI 부진에 따른 추가 금리 인하 기대를 금 상승 요인으로 설명한다. 해당 주 DB 수록 공백으로 발표 수치와 예비치·확정치 구분을 확인할 수 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 11193,
+      "news_claim": "유로존 11월 S&P 제조업 PMI는 0.8포인트 하락한 45.2로 보합을 예상한 시장 전망치 46.0을 밑돌았다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2024-11-18~11-24 주에 DB 발표값이 없고 전주 값과 원계열도 비어 있어 기사 수치 45.2를 대조할 수 없다. DB 최초 수록일은 감사 표기상 2025-04-01이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사는 유로존 지표 부진으로 ECB의 50bp 인하 가능성이 높아져 금 수요가 늘었다고 설명한다. 해당 주 DB 수록 공백으로 발표 수치와 예비치·확정치 구분을 확인할 수 없다.",
+      "reading": "none"
+    },
+    {
+      "row": 11194,
+      "news_claim": "유로존 11월 S&P 제조업 PMI는 0.8포인트 하락한 45.2로 보합을 예상한 시장 전망치 46.0을 밑돌았다.",
+      "news_dir": "down",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2024-11-18~11-24 주에 DB 발표값이 없고 전주 값과 원계열도 비어 있어 기사 수치 45.2를 대조할 수 없다. DB 최초 수록일은 감사 표기상 2025-04-01이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사는 유로존 지표 부진으로 ECB의 50bp 인하 가능성이 높아져 금 수요가 늘었다고 설명한다. 해당 주 DB 수록 공백으로 발표 수치와 예비치·확정치 구분을 확인할 수 없다.",
+      "reading": "none"
+    }
+  ]
+}

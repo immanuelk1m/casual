@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "row": 11847,
+      "news_claim": "로이터가 인용한 UBS 애널리스트는 에너지 가격 상승이 관세·인플레이션 우려와 함께 시장 불확실성을 높여 금의 안전자산 수요를 뒷받침한다고 봤다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "1월 13~19일 신규 발표가 없었다. 전주 말과 이번 주 말 모두 1월 3일 공개값 96.5였고, 2월 4일 공개값은 103.5였다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 에너지 가격 상승 언급과 월간 지수의 다음 상승 발표 사이에 시차가 있다. 지수 상승은 2월 4일 공개됐다.",
+      "reading": "none"
+    },
+    {
+      "row": 13661,
+      "news_claim": "기사는 에너지 가격 상승과 지속적인 근원 인플레이션이 소비자 구매력을 떨어뜨려 가치저장 수단인 금의 수요를 높였다고 설명한다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 14~20일 신규 발표가 없었다. 전주 말과 이번 주 말 모두 4월 2일 공개값 95.1이었다. 직전 발표는 99.2였고, 다음 5월 2일 발표는 87.9였다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사가 가격 상승의 기준 기간을 제시하지 않았다. 해당 주 공개값이 없고 다음 월간 발표도 하락했다.",
+      "reading": "none"
+    },
+    {
+      "row": 18898,
+      "news_claim": "기사 본문은 원유가 배럴당 약 58.50달러로 하락했다고 전하며, 금의 신고가는 연준을 둘러싼 불확실성과 이란 시위에 따른 안전자산 수요로 설명한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel",
+      "data_dir": "na",
+      "data_evidence": "1월 12~18일 에너지 지수 신규 발표가 없었다. 전주 말과 이번 주 말 모두 1월 6일 공개값 82.9였다. 후보 브렌트 현물의 주간 비교값은 제공되지 않았다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "ambiguous",
+      "verdict": "오매핑",
+      "note": "본문의 방향에 맞춰 원유 가격 하락으로 고친다. 브렌트는 후보 중 가까운 대용 계열이며, 기사 속 약 58.50달러의 원유 벤치마크는 명시되지 않았다.",
+      "reading": "none"
+    },
+    {
+      "row": 21777,
+      "news_claim": "기사는 호르무즈 위기에 따른 원유·에너지 가격 급등이 달러 수요와 통화긴축 기대를 높여 단기적으로 금 가격을 압박했다고 설명한다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "6월 8~14일 신규 발표가 없었다. 전주 말과 이번 주 말 모두 6월 2일 공개값 133.9였다. 직전 발표는 146.4였고, 다음 7월 2일 발표는 110.0이었다.",
+      "data_match": "na",
+      "timing": "event_ahead_of_data",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 급등 언급을 해당 주 월간 지수 상승으로 기록할 근거가 없다. 다음 발표도 110.0으로 하락했다.",
+      "reading": "none"
+    },
+    {
+      "row": 25051,
+      "news_claim": "슈로더스는 올해 높아진 에너지 가격이 금 수요와 가격을 압박했으며, 중동 긴장이 완화되면 에너지 가격이 급락할 수 있다고 봤다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "11월 16~22일 신규 발표가 없었다. 전주 말과 이번 주 말 모두 10월 2일 공개값 148.9였다. 118.4→148.9(+25.7601%)는 직전 두 발표의 비교다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 상승 방향은 올해 누적 가격 압력을 가리킨다. 해당 주 신규 발표가 없으며, 기사 속 하락은 중동 긴장 완화를 전제로 한 전망이다.",
+      "reading": "none"
+    }
+  ]
+}

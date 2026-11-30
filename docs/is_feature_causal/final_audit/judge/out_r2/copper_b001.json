@@ -1,0 +1,34 @@
+{
+  "results": [
+    {
+      "row": 125,
+      "news_claim": "기사는 2020년 5월 중국 자동차 판매가 전년 동월 대비 11.7% 늘어난 것으로 추정됐다고 전한다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "이번 주 신규 발표가 없었다. 2월 13일 공개된 192.7만 대가 전주와 이번 주에 동일하게 유지됐고, 다음 주인 6월 11일에 219.4만 대가 공개됐다.",
+      "data_match": "na",
+      "timing": "pre_release",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사 수치는 전년 동월 대비 판매 증가율 추정치다. CAAM 판매량은 다음 주에 공개됐다.",
+      "reading": "none"
+    },
+    {
+      "row": 1956,
+      "news_claim": "기사는 중국 자동차 판매 지표가 개선돼 구리 가격 반등을 뒷받침했다고 전하며, 집계기관과 판매 수치는 밝히지 않는다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "이번 주 신규 발표가 없었다. 4월 11일 공개된 245.1만 대가 전주와 이번 주에 동일하게 유지됐다. x의 11.7138%는 4월 발표 당시의 변화율이며, 제공된 다음 발표는 7월 11일 262.2만 대다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 판매 개선 보도에 대응하는 이번 주 CAAM 발표가 없다. 기사에 집계기관과 수치가 없어 어느 발표를 인용했는지 특정할 수 없다.",
+      "reading": "none"
+    }
+  ]
+}

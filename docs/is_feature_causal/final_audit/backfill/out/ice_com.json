@@ -1,0 +1,113 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-10",
+      "value": 842771,
+      "is_check": false,
+      "evidence_url": "https://www.barchart.com/story/news/13210138/arabica-coffee-plunges-on-improved-global-supply-outlook",
+      "tier": "news_secondary",
+      "note": "1월 11일 Barchart 기사에서 화요일인 1월 10일의 ICE 아라비카 인증 재고로 명시했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-11",
+      "value": 850401,
+      "is_check": false,
+      "evidence_url": "https://www.marketscreener.com/news/latest/SOFTS-Arabica-coffee-prices-fall-nearly-5-amid-bearish-outlook-42713695/",
+      "tier": "news_secondary",
+      "note": "Reuters가 1월 11일 ICE 인증 재고 총계를 인용했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-12",
+      "value": 845578,
+      "is_check": false,
+      "evidence_url": "https://www.stonex.com/en-us/insights/ice-coffee-warehouse-stocks-down-4-823-bags-at-845-578-january-12/",
+      "tier": "news_secondary",
+      "note": "StoneX CoffeeNetwork가 1월 12일 ICE 일일 창고 보고서의 인증 재고 총계를 재인용했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-13",
+      "value": 850724,
+      "is_check": false,
+      "evidence_url": "https://www.barchart.com/story/news/13280096/coffee-rallies-for-a-second-day-on-dollar-weakness",
+      "tier": "news_secondary",
+      "note": "Barchart가 1월 13일 ICE 아라비카 인증 재고를 인용했다. 베트남 산업무역부의 1월 20일 시장 보고서에도 같은 관측일과 값이 실렸다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-17",
+      "value": 850354,
+      "is_check": false,
+      "evidence_url": "https://www.marketscreener.com/news/latest/SOFTS-Arabica-coffee-prices-fall-on-upbeat-supply-outlook-sugar-up-42752472/",
+      "tier": "news_secondary",
+      "note": "Reuters가 1월 17일 ICE 인증 재고 총계를 인용했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-19",
+      "value": 859564,
+      "is_check": false,
+      "evidence_url": "https://www.marketscreener.com/news/latest/SOFTS-Arabica-coffee-sets-two-week-high-while-cocoa-also-gains-42792329/",
+      "tier": "news_secondary",
+      "note": "1월 23일 Reuters 기사가 1월 20일의 직전 거래일 수치로 인용했다. Barchart의 1월 20일 기사도 목요일인 1월 19일에 같은 값을 기록했다고 명시했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-20",
+      "value": 851625,
+      "is_check": false,
+      "evidence_url": "https://www.marketscreener.com/news/latest/SOFTS-Arabica-coffee-sets-two-week-high-while-cocoa-also-gains-42792329/",
+      "tier": "news_secondary",
+      "note": "1월 23일 Reuters 기사가 1월 20일 기준 ICE 인증 재고로 명시했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-23",
+      "value": 858847,
+      "is_check": false,
+      "evidence_url": "https://istoe.com.br/cafe-arabica-atinge-maxima-de-2-semanas-na-ice-acucar-bruto-recua",
+      "tier": "news_secondary",
+      "note": "IstoÉ에 실린 Reuters 기사가 1월 23일 월요일의 ICE 인증 재고 총계를 인용했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-25",
+      "value": 863594,
+      "is_check": false,
+      "evidence_url": "https://ae.marketscreener.com/news/latest/SOFTS-Arabica-coffee-hits-three-week-high-cocoa-climbs-42813599/",
+      "tier": "news_secondary",
+      "note": "Reuters가 관측 기준일을 1월 25일로 명시했다. 베트남 산업무역부 시장 보고서에도 같은 값이 실렸다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2023-01-26",
+      "value": 870722,
+      "is_check": false,
+      "evidence_url": "https://www.marketscreener.com/news/latest/SOFTS-Raw-sugar-rises-to-one-month-peak-arabica-coffee-gains-nearly-3-42823537/",
+      "tier": "news_secondary",
+      "note": "Reuters가 1월 26일 목요일의 ICE 인증 재고로 명시했다. 1월 27일자 Volcafe 보고서에서도 같은 수치를 확인했다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2026-11-17",
+      "value": 194523,
+      "is_check": true,
+      "evidence_url": "https://www.theice.com/publicdocs/futures_us_reports/coffee/coffee_cert_stock_20261117.xls",
+      "tier": "official_file",
+      "note": "ICE 원본의 As of 날짜와 TOTAL BAGS CERTIFIED 구역의 Total in Bags가 DB 샘플과 일치한다."
+    },
+    {
+      "col_name": "Com_ICE_Coffee_C_Certified_Stocks_Bags",
+      "dt": "2026-11-18",
+      "value": 201273,
+      "is_check": true,
+      "evidence_url": "https://www.theice.com/publicdocs/futures_us_reports/coffee/coffee_cert_stock_20261118.xls",
+      "tier": "official_file",
+      "note": "ICE 원본의 As of 날짜와 TOTAL BAGS CERTIFIED 구역의 Total in Bags가 DB 샘플과 일치한다."
+    }
+  ],
+  "notes": "요청일 14개 중 10개를 확인했고 DB 대조 행 2개가 ICE 원본과 일치했다. 대조 결과 DB가 보고서 As of 거래일의 인증 재고 총계를 백 단위로 저장함을 확인했다. 요청 구간의 ICE 일별 XLS 경로는 404를 반환해 당시 보도에 인용된 당일 총계를 사용했다. 해당 구간의 별도 수정판 여부는 확인하지 못했다. 2023-01-18, 2023-01-24, 2023-01-27은 거래일별 정확한 값을 확인하지 못했다. 2023-01-16은 Martin Luther King Jr. Day로 Coffee C 휴장이었다. [ICE Futures U.S. 휴장 공지](https://www.ice.com/publicdocs/futures_us/exchange_notices/ICE_Futures_US_2023MLKDay_Holiday_20221213.pdf)"
+}

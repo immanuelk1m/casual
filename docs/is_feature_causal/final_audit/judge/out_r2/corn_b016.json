@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 1996,
+      "news_claim": "기사는 미국과 세계의 밀 재고가 낮아 옥수수 가격을 지지한다고 설명한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "전주 말과 이번 주 말 모두 6월 30일 발표값인 569,568,000부셸이었다. 9월 18~24일에는 새 발표가 없었다. x의 -39.4861%는 6월 30일 발표값의 직전 발표 대비 변화율이다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사는 앞서 나온 9월 USDA 수급 보고서 맥락에서 밀 재고를 언급한다. NASS 실측 재고의 다음 발표는 9월 29일이므로 이 행을 해당 주 신규 발표 근거로 쓰기 어렵다.",
+      "reading": "none"
+    }
+  ]
+}

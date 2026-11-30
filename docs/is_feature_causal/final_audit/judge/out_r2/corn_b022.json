@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 5255,
+      "news_claim": "기사는 WASDE 발표를 앞두고 신곡 기말재고가 높을 것이라는 전망이 옥수수 가격 하락에 영향을 줬다고 보도했다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "5/5~5/11에 새 발표가 없어 전주와 이번 주의 최신 공개값은 모두 4/10 발표치인 14.65억 부셸이다. 다음 발표는 5/12였고 저장값은 18억 부셸이다.",
+      "data_match": "na",
+      "timing": "pre_release",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인은 ‘미국 신곡 옥수수 기말재고가 높을 것이라는 전망’으로 수정. 기사에 재고 수치나 비교 기준은 없으며 WASDE 발표는 다음 주인 5/12였다.",
+      "reading": "none"
+    }
+  ]
+}

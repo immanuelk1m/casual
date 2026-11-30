@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "row": 2873,
+      "news_claim": "기사는 유로존 3월 근원 소비자물가 상승률이 2022년 3월 이후 처음으로 2%대에 내려오면서 금리 인하 기대가 커졌다고 설명한다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "4월 8~14일에는 신규 발표가 없었다. 헤드라인 HICP는 3월 1일 2.6%에서 4월 3일 2.4%로 하락했고, 전주와 이번 주의 마지막 공개값은 모두 2.4%다.",
+      "data_match": "na",
+      "timing": "stale",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "4월 8일 게재 기사는 전주 4월 4일 장세를 설명한다. 기사 속 근원 물가를 검증하려면 근원 HICP 공개일 계열이 필요하다.",
+      "reading": "none"
+    }
+  ]
+}

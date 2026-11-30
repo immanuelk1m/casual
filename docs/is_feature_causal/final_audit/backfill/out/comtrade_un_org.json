@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1001_Wheat_And_Meslin_Partner_World_Net_Weight",
+      "dt": "2025-07-01",
+      "value": 732813366,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202507&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 정확히 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    },
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1001_Wheat_And_Meslin_Partner_World_Net_Weight",
+      "dt": "2025-08-01",
+      "value": 1891264422,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202508&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 정확히 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    },
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1001_Wheat_And_Meslin_Partner_World_Net_Weight",
+      "dt": "2025-09-01",
+      "value": 2094720741.632,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202509&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 소수점까지 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    },
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1005_Maize_Corn_Partner_World_Net_Weight",
+      "dt": "2025-07-01",
+      "value": 617655469,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202507&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 정확히 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    },
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1005_Maize_Corn_Partner_World_Net_Weight",
+      "dt": "2025-08-01",
+      "value": 242897023.85,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202508&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 소수점까지 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    },
+    {
+      "col_name": "Com_UN_Comtrade_Monthly_Ukraine_Exports_Of_HS_1005_Maize_Corn_Partner_World_Net_Weight",
+      "dt": "2025-09-01",
+      "value": 41971611.303,
+      "is_check": true,
+      "evidence_url": "https://comtradeapi.un.org/public/v1/preview/C/M/HS?period=202509&reporterCode=804&cmdCode=1001,1005&flowCode=X&partnerCode=0&partner2Code=0&customsCode=C00&motCode=0&maxRecords=500",
+      "tier": "official_page",
+      "note": "UN Comtrade 공식 netWgt(kg). DB 샘플과 소수점까지 일치하며 공개 이력의 최초·최종 게시일이 같다."
+    }
+  ],
+  "notes": "검증 행은 열별 3개이며 신규 백필 행은 0개다. 2025년 10~12월은 UN Comtrade 공식 월별 조회 결과가 비어 있었다. 확인한 보도와 벤더 자료에서는 DB와 같은 발표판의 순중량을 검증할 수 없었다. 2026-01-26 기준 1월은 집계 기간이 진행 중이고 2~11월은 미래 기준월이다. [UN Comtrade 공개 이력](https://comtradeapi.un.org/public/v1/getDA/C/M/HS?reporterCode=804&period=202507,202508,202509,202510,202511,202512,202601)"
+}

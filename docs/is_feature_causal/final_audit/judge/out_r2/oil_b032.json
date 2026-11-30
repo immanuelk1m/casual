@@ -1,0 +1,49 @@
+{
+  "results": [
+    {
+      "row": 5416,
+      "news_claim": "이란 석유장관은 향후 10일 안에 원유 생산이 하루 319만 배럴에서 330만 배럴로 늘어날 것이라고 전망했다.",
+      "news_dir": "up",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2023-08-14~08-20 주의 DB 발표값과 직전 값이 모두 없으며, 계열의 최초 저장 발표일은 2024-11-12다.",
+      "data_match": "na",
+      "timing": "pre_release",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘이란 원유 증산 전망’으로 고치고, 해당 주의 OPEC 실적 검증은 보류한다.",
+      "reading": "none"
+    },
+    {
+      "row": 12453,
+      "news_claim": "10월 14일 공개된 OPEC 월간보고서의 2차 출처 집계에 따르면 이란의 9월 원유 생산은 1분기 하루 318만 배럴에서 330만 배럴로 늘었다.",
+      "news_dir": "up",
+      "mapping": "ok",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2024-10-14~10-20 주의 DB 발표값과 직전 값이 모두 없다. DB 최초 저장값은 2024-11-12의 3.281백만 배럴/일이다.",
+      "data_match": "na",
+      "timing": "na",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "기사의 10월 14일 OPEC 발표가 DB에서 누락됐다. 해당 발표의 이란 9월 생산량을 보강한다.",
+      "reading": "none"
+    },
+    {
+      "row": 13855,
+      "news_claim": "로이터 조사에 따르면 이란의 12월 원유 생산은 전월보다 하루 7만 배럴 줄었다.",
+      "news_dir": "down",
+      "mapping": "partial",
+      "better_col": "",
+      "data_dir": "na",
+      "data_evidence": "2025-01-06~01-12 주에 OPEC 신규 발표가 없고, 주말 기준 값은 전주와 같은 3.302백만 배럴/일(2024-12-11 발표)이다. 다음 주 2025-01-15 발표에서는 3.293백만 배럴/일로 하루 9천 배럴 감소했다.",
+      "data_match": "na",
+      "timing": "pre_release",
+      "act_logic": "yes",
+      "verdict": "시점불일치",
+      "note": "요인을 ‘로이터 조사상 이란 12월 원유 생산 감소’로 고친다. OPEC 발표는 다음 주이며 감소폭도 다르다.",
+      "reading": "none"
+    }
+  ]
+}
