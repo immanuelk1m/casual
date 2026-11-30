@@ -98,6 +98,8 @@ EXTRA = [  # added 2026-11-28 (docs/issue_corn.md): answer-sheet variables with 
     "conab_weekly_brazil_first_crop_corn_harvest_progress_pct",
     "conab_weekly_brazil_safrinha_corn_harvest_progress_pct",
     "usda_nass_monthly_us_corn_consumed_for_fuel_alcohol_bu__release_actual",
+    # consensus for rate variables: notebook scatter x = actual - forecast (2026-11-30)
+    "Com_Econ_CN_gdp_yoy__release_forecast", "Com_Econ_US_retail_sales_mom__release_forecast",
 ]
 
 if __name__ == "__main__":

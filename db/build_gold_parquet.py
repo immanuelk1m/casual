@@ -112,6 +112,7 @@ EXTRA = [  # added 2026-11-28 (docs/issue_gold.md)
     "Macro_FRED_US_10Y_2Y_Treasury_Spread",
     "Macro_FRED_US_M2_Money_Stock__release_actual",
     "Macro_ONS_UK_CPI_Annual_Rate_Pct__release_actual",
+    "Com_Econ_CN_gdp_yoy__release_forecast",  # consensus: notebook scatter x = actual - forecast (2026-11-30)
 ]
 
 if __name__ == "__main__":

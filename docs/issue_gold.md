@@ -43,7 +43,7 @@
 | ☐ | CPI 2025-11분 발표일 | CPI 발표일 계열에 2025-11분(2025-12-18 발표)이 없어 그 주의 CPI 12행이 A5로 잡힘 | `Com_Econ_US_cpi_mom__release_actual` | 구리 문서에 남은 CPI 2025-11 결정과 같이 처리 |
 | ☐ | 빠진 변수 | 답지 변수 79개(464행)가 gold.parquet에 없음. 이번 이동으로 2년물, 실질금리(TIPS), PPI, 실업수당 행이 늘었으므로 다시 셀 것 | 내구재, CPI mom, 은 가격, ECB 예금금리, 영국 기준금리 등 | parquet 생성 시 포함 |
 | ☐ | 값 유형·부호 | WGC 주간 ETF: "유입"은 Inflows 계열, "유출"은 Net Flows 계열에 붙음 | `Com_WGC_Weekly_Gold_ETF_Global_Inflows_Net_Flows_USD`, `Com_WGC_Weekly_Gold_ETF_Net_Flows_USD` | 수준 / 변화 / 율 메타데이터, 두 계열 정의 확인 |
-| ☐ | 단위 | 월간 수준값 무역 계열 | 인도 금 수입(9행), 스위스 금 수출(4행) | 전년 대비 계열 추가 |
+| ◐ | 단위 | 월간 수준값 무역 계열 | 인도 금 수입(9행), 스위스 금 수출(4행) | 전년 대비 계열 추가. 2026-11-30: 노트북 scatter x는 52주 전 대비로 근사했다(`X_KIND`, `issue_copper.md` "참고: 노트북 쪽 이슈"). db 계열 추가는 남음 |
 
 ## 3. 처리 내역
 
