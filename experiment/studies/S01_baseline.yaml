@@ -1,0 +1,22 @@
+study: S01_baseline
+defaults:
+  commodity: copper
+  input_profile: legacy_copper
+  snapshot: a9621b5fee0583d24a4096f3b6cfc5c4261ea5d1
+  evaluation: baseline
+  window: 78
+  alpha: 0.05
+  jobs: 6
+  method: pcmci_plus
+  ci_test: analytic
+  tau_max: 1
+  block_b_self_lags: false
+arms:
+  - {name: E01}
+  - {name: E02, tau_max: 2}
+  - {name: E03, method: lpcmci}
+  - {name: E04, method: lpcmci, tau_max: 2}
+  - {name: E05, block_b_self_lags: true}
+  - {name: E06, tau_max: 2, block_b_self_lags: true}
+  - {name: E07, method: lpcmci, block_b_self_lags: true}
+  - {name: E08, method: lpcmci, tau_max: 2, block_b_self_lags: true}
