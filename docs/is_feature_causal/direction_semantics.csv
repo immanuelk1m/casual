@@ -182,7 +182,7 @@ tab,variable,요인,n,expect,basis,note
 옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 전망 하향 예상,3,-1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 증가,60,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level,미국 옥수수 수출 부진,6,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level,미국 옥수수 수출 호조,37,1,x,
+옥수수,Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level,미국 옥수수 수출 호조,36,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 생산 전망 상향,58,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 생산 전망 하향,35,-1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 총생산 전망 상향 예상,1,1,x,
@@ -395,7 +395,7 @@ tab,variable,요인,n,expect,basis,note
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 기대 약화,15,-1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 전망,60,1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 종료 기대,1,-1,x,완화적 기대 → 금리 하락
-금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인하 기대,67,-1,x,금리 기대 문구
+금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인하 기대,66,-1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인하 기대 약화,8,1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 조기 인하 기대 약화,1,1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 추가 인하 기대,2,-1,x,금리 기대 문구
@@ -407,18 +407,17 @@ tab,variable,요인,n,expect,basis,note
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미국 국채 수익률 상승,1,1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미국 국채 수익률 하락,4,-1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,워시 미 연준 의장 물가 안정 복원 의지 강조,1,1,x,긴축적 기대 → 금리 상승
-금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 상승,105,1,x,
-금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 하락,3,-1,x,
+금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 상승,104,1,x,
+금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 하락,2,-1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,채권시장 실질수익률 상승,4,1,x,
 금,Com_WGC_Weekly_Gold_ETF_Global_Inflows_Net_Flows_USD,금 ETF 투자자금 유입,153,1,x,
 금,Com_WGC_Weekly_Gold_ETF_Net_Flows_USD,금 ETF 투자자금 순유입 둔화,2,-1,prev,유입 규모 축소
 금,Com_WGC_Weekly_Gold_ETF_Net_Flows_USD,금 ETF 투자자금 유출,112,-1,x,
-금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 노동시장 강세,1,-1,x,노동시장 강세 = 청구 감소
 금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 노동시장 냉각,2,1,x,노동시장 냉각 = 청구 증가
-금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 신규 실업수당 청구 감소,45,-1,x,
+금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 신규 실업수당 청구 감소,41,-1,x,
 금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 신규 실업수당 청구 증가,49,1,x,
-금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 상승,561,1,x,
-금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 하락,360,-1,x,
+금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 상승,555,1,x,
+금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 하락,355,-1,x,
 금,Macro_PBOC_China_Gold_Reserves_Million_Troy_Ounces__release_actual,중앙은행 금 매입,93,1,x,
 금,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,1380,1,x,
 금,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,1301,-1,x,
@@ -426,8 +425,8 @@ tab,variable,요인,n,expect,basis,note
 금,fed_h10_nominal_broad_dollar_index_daily,투자자 안전자산용 미 달러화 선호,4,1,x,달러 수요
 WTI,Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,미국 원유 재고 감소,89,-1,x,
 WTI,Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,미국 원유 재고 증가,73,1,x,
-WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 감소,53,-1,x,
-WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 증가,5,1,x,
+WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 감소,43,-1,x,
+WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 증가,3,1,x,
 WTI,Com_EIA_Oil_Weekly_Cushing_OK_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Weekly_Difference_Million_Barrels,미국 쿠싱 원유 재고 감소,84,-1,x,
 WTI,Com_EIA_Oil_Weekly_Cushing_OK_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Weekly_Difference_Million_Barrels,미국 쿠싱 원유 재고 증가,57,1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Thousand_Barrels,미국 원유 재고 감소,10,-1,x,
@@ -795,9 +794,8 @@ WTI,Com_EPU_Gpr_Daily_Gprd,후티의 홍해 선박 공격,165,1,x,확전·공격
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 홍해 연안 장악,12,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 홍해 원유 운반선 위협,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 홍해 항로 위협,6,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 위축,21,-1,level50,위축 = 50 미만
+WTI,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 위축,23,-1,level50,위축 = 50 미만
 WTI,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 확장,11,1,level50,확장 = 50 초과
-WTI,Com_Econ_CN_pmi_mfg__release_forecast,중국 제조업 활동 위축,2,-1,level50,위축 = 50 미만
 WTI,Com_Econ_US_cb_consumer__release_actual,미국 소비자신뢰지수 하락,19,-1,x,
 WTI,Com_Econ_US_cpi_yoy__release_actual,미국 물가상승률 둔화,28,-1,prev,직전 발표 대비 둔화
 WTI,Com_Econ_US_ism_pmi__release_actual,미국 제조업 활동 위축,31,-1,level50,위축 = 50 미만
@@ -816,8 +814,8 @@ WTI,Com_OPEC_Total_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC �
 WTI,Com_OPEC_Total_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 감산,5,-1,x,
 WTI,Com_OPEC_Total_DoC_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 감산,10,-1,x,
 WTI,Com_OPEC_Total_DoC_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 증산 계획,33,1,x,
-WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 상향,13,1,x,
-WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 하향,41,-1,x,
+WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 상향,12,1,x,
+WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 하향,35,-1,x,
 WTI,argaam_aramco_osp_arab_light_asia_usd_bbl__release_actual,사우디 아시아향 원유 판매가격 인상,20,1,x,
 WTI,barchart_com.SPX,미국 주식시장 주가 강세,52,1,x,
 WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,331,1,x,
@@ -906,32 +904,34 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Export,미국 밀 수출 증가,23,1,x,
 밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Net_Sales,미국 밀 수출 판매 부진,117,-1,prev,판매 수준(양수) 대신 직전 발표 대비
 밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Net_Sales,미국 밀 수출 판매 호조,63,1,prev,판매 수준(양수) 대신 직전 발표 대비
-밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 개선,27,1,x,
-밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 악화,19,-1,x,
-밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 개선,49,1,x,
-밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 악화,68,-1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 개선,24,1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 악화,18,-1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_PROGRESS_MEASURED_IN_PCT_PLANTED,미국 봄밀 파종 진행,17,1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_PROGRESS_MEASURED_IN_PCT_PLANTED,미국 작물 파종 진행,1,1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 개선,43,1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 악화,58,-1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Harvest_Progress_Percent,미국 겨울밀 수확 진행,48,1,x,
-밀,Com_USDA_WASDE_Argentina_Wheat_Production_Latest_Projected_MMT,아르헨티나 밀 생산 감소,7,-1,x,
-밀,Com_USDA_WASDE_Argentina_Wheat_Production_Latest_Projected_MMT,아르헨티나 밀 생산 증가,13,1,x,
-밀,Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT,러시아 밀 수출 감소,13,-1,x,
-밀,Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT,러시아 밀 수출 증가,20,1,x,
-밀,Com_USDA_WASDE_Russia_Wheat_Production_Latest_Projected_MMT,러시아 밀 생산 감소,6,-1,x,
-밀,Com_USDA_WASDE_Russia_Wheat_Production_Latest_Projected_MMT,러시아 밀 생산 증가,26,1,x,
+밀,Com_USDA_NASS_Quickstats_WHEAT_STOCKS_Measured_IN_BU__release_actual,미국 밀 기말재고 증가,18,1,x,
+밀,Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT,러시아 밀 수출 감소,11,-1,x,
+밀,Com_USDA_WASDE_Russia_Wheat_Exports_Latest_Projected_MMT,러시아 밀 수출 증가,13,1,x,
+밀,Com_USDA_WASDE_Russia_Wheat_Production_Latest_Projected_MMT,러시아 밀 생산 감소,4,-1,x,
+밀,Com_USDA_WASDE_Russia_Wheat_Production_Latest_Projected_MMT,러시아 밀 생산 증가,16,1,x,
 밀,Com_USDA_WASDE_U_S_Wheat_Ending_Stocks_Latest_Projected_Level,미국 밀 기말재고 감소,18,-1,x,
-밀,Com_USDA_WASDE_U_S_Wheat_Ending_Stocks_Latest_Projected_Level,미국 밀 기말재고 증가,59,1,x,
-밀,Com_USDA_WASDE_U_S_Wheat_Production_Latest_Projected_Level,미국 밀 생산 감소,33,-1,x,
-밀,Com_USDA_WASDE_U_S_Wheat_Production_Latest_Projected_Level,미국 밀 생산 증가,27,1,x,
+밀,Com_USDA_WASDE_U_S_Wheat_Ending_Stocks_Latest_Projected_Level,미국 밀 기말재고 증가,54,1,x,
+밀,Com_USDA_WASDE_U_S_Wheat_Production_Latest_Projected_Level,미국 밀 생산 감소,32,-1,x,
+밀,Com_USDA_WASDE_U_S_Wheat_Production_Latest_Projected_Level,미국 밀 생산 증가,26,1,x,
 밀,Com_USDA_WASDE_World_Wheat_Ending_Stocks_Latest_Projected_Level,세계 밀 재고 감소,27,-1,x,
 밀,Com_USDA_WASDE_World_Wheat_Ending_Stocks_Latest_Projected_Level,세계 밀 재고 증가,31,1,x,
 밀,Com_USDA_WASDE_World_Wheat_Production_Latest_Projected_Level,세계 밀 생산 감소,12,-1,x,
 밀,Com_USDA_WASDE_World_Wheat_Production_Latest_Projected_Level,세계 밀 생산 증가,22,1,x,
-밀,Com_USDM_AgInDrought_Winter_Wheat_Production_D1_D4_Pct,미국 겨울밀 재배지 가뭄,84,1,x,
+밀,Com_USDM_AgInDrought_Winter_Wheat_Production_D1_D4_Pct,미국 겨울밀 재배지 가뭄,74,1,x,
 밀,Food_IGC_GMR_World_Wheat_Production_Current_Forecast_MMT,세계 밀 생산 감소,4,-1,x,
-밀,Food_IGC_GMR_World_Wheat_Production_Current_Forecast_MMT,세계 밀 생산 증가,17,1,x,
+밀,Food_IGC_GMR_World_Wheat_Production_Current_Forecast_MMT,세계 밀 생산 증가,14,1,x,
 밀,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,304,1,x,
 밀,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,184,-1,x,
 밀,mcx_russia_wheat_export_duty_rub_t,러시아 밀 수출세 인상,11,1,x,
 밀,mcx_russia_wheat_export_duty_rub_t,러시아 밀 수출세 인하,8,-1,x,
+밀,mcx_russia_wheat_export_indicative_price_fob_novorossiysk_usd_t,러시아 밀 가격 하락,18,-1,x,
 커피,Com_Cecafe_Brazil_Total_Coffee_Exports_Million_60kg_Bags__release_actual,브라질 커피 수출 증가,62,1,x,
 커피,Com_Conab_Brazil_Coffee_Total_Production_Estimate_Million_60kg_Bags,브라질 커피 생산 증가 전망,18,1,x,
 커피,Com_Conab_Brazil_Coffee_Total_Production_Estimate_Million_60kg_Bags,코나브 브라질 커피 생산 전망 하향,32,-1,x,
@@ -950,7 +950,7 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 커피,Com_EPU_Gpr_Daily_Gprd,홍해 해운 차질,1,1,x,확전·공격·차질 → 위험 상승
 커피,Com_Fed_H10_EX_BRL_USD,미 달러화 브라질 헤알화 대비 강세,13,1,x,
 커피,Com_Fed_H10_EX_BRL_USD,브라질 헤알화 강세,205,-1,x,현지통화 강세 = USD당 현지통화 하락
-커피,Com_Fed_H10_EX_BRL_USD,브라질 헤알화 약세,213,1,x,현지통화 강세 = USD당 현지통화 하락
+커피,Com_Fed_H10_EX_BRL_USD,브라질 헤알화 약세,207,1,x,현지통화 강세 = USD당 현지통화 하락
 커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 구커피 재고 인증 재제출 금지,11,-1,x,인증 재고 감소 요인
 커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 아라비카 재고 감소,513,-1,x,
 커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 아라비카 재고 증가,216,1,x,
