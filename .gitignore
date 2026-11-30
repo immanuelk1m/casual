@@ -3,3 +3,4 @@
 .omx/
 __pycache__/
 .ipynb_checkpoints/
+/experiment/runs/
