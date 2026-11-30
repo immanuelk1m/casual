@@ -17,8 +17,8 @@ COLUMNS = [  # = sheet tab '옥수수 요인 빈도' (col_name frequency >= Q3 i
     "Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week",
     "Com_USDA_WASDE_World_Corn_Ending_Stocks_Latest_Projected_Level",
     "Com_EPU_Gpr_Daily_Gprd",
-    "Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level",
     "Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level",
+    "Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level",
     "Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Fuel_Ethanol_Thousand_Barrels",
     "Com_Conab_Brazil_Corn_Production_Estimate_Million_Tonnes",
 ]
