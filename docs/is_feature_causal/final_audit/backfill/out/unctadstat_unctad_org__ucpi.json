@@ -1,4 +1,0 @@
-{
-  "rows": [],
-  "notes": "요청된 2019~2026년 1월 1일 8건 모두 해당 dt에 대응하는 발표값을 확인하지 못했습니다. UNCTAD는 2025-09-08에 새 산식의 월별 UCPI를 처음 공표하면서 1995년 1월까지 소급했습니다. 따라서 2019~2025년 1월 1일 당시에는 새 산식의 발표값이 존재하지 않았습니다. 2026년 1월 달력에는 1월 9일에 2025년 11월분까지 공표한 것으로 기록돼 있습니다. [UNCTAD 공표 달력](https://unctadstat.unctad.org/release-calendar) · [월별 UCPI 메타데이터](https://unctadstat.unctad.org/datacentre/reportInfo/US.UCPI_M)\n\nDB 표본의 2026-05-11과 2026-06-09는 공식 달력의 공표일과 일치하며, 각각 3월분과 4월분까지 포함합니다. 해당 발표본의 지수 원값은 확인하지 못했습니다. IndexBox에서 DB의 217.63과 같은 값을 확인했으나, 관측월은 2026년 9월이며 공식 달력상 9월분 공표일은 11월 9일입니다. DB 표본의 10월 9일에는 달력상 8월분까지 공표됐습니다. 날짜와 값을 함께 검증할 수 없어 check 행 2건 요건을 충족하지 못했고, DB가 최초 발표치와 수정치 중 어느 판을 저장했는지도 확정하지 못했습니다. [IndexBox 월별 All groups](https://app.indexbox.io/indicators/prices/commodity-indices/unctad-commodity-price-index-world/) · [UNCTAD 공표 달력](https://unctadstat.unctad.org/release-calendar)"
-}

@@ -1,7 +1,0 @@
-{"type":"object","additionalProperties":false,"required":["results"],"properties":{"results":{"type":"array","items":{"type":"object","additionalProperties":false,
-"required":["row","news_claim","news_dir","mapping","better_col","data_dir","data_evidence","data_match","timing","act_logic","verdict","note"],
-"properties":{"row":{"type":"integer"},"news_claim":{"type":"string"},"news_dir":{"type":"string","enum":["up","down","flat","none"]},
-"mapping":{"type":"string","enum":["ok","partial","wrong"]},"better_col":{"type":"string"},"data_dir":{"type":"string","enum":["up","down","flat","na"]},
-"data_evidence":{"type":"string"},"data_match":{"type":"string","enum":["yes","no","na"]},
-"timing":{"type":"string","enum":["same_week","stale","pre_release","event_ahead_of_data","na"]},"act_logic":{"type":"string","enum":["yes","no","ambiguous"]},
-"verdict":{"type":"string","enum":["OK","오매핑","데이터불일치","시점불일치","요인문구오류","판단불가"]},"note":{"type":"string"}}}}}}
