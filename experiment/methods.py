@@ -706,7 +706,10 @@ def fit_window(values, names, b_indices, config):
             "link_assumptions": assumptions,
         }
         if method == "lpcmci" and config.get("max_p_global") is not None:
-            run_kwargs["max_p_global"] = config["max_p_global"]
+            cap = config["max_p_global"]
+            run_kwargs["max_p_global"] = cap
+            run_kwargs["max_p_non_ancestral"] = cap
+            run_kwargs["max_pds_set"] = cap
         result = getattr(model, run_name)(**run_kwargs)
         graph = result["graph"]
         if graph.shape != (len(names), len(names), lag + 1):

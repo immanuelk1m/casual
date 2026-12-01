@@ -17,7 +17,7 @@ arms:
   - {name: E02, tau_max: 2}
   - {name: E03, method: lpcmci}
   - {name: E04, method: lpcmci, tau_max: 2}
-  - {name: E05, block_b_self_lags: true}
-  - {name: E06, tau_max: 2, block_b_self_lags: true}
-  - {name: E07, method: lpcmci, block_b_self_lags: true}
-  - {name: E08, method: lpcmci, tau_max: 2, block_b_self_lags: true}
+  - {name: E05, block_b_self_lags: true, commodities: [copper, gold, oil]}
+  - {name: E06, tau_max: 2, block_b_self_lags: true, commodities: [copper, gold, oil]}
+  - {name: E07, method: lpcmci, block_b_self_lags: true, commodities: [copper, gold, oil]}
+  - {name: E08, method: lpcmci, tau_max: 2, block_b_self_lags: true, commodities: [copper, gold, oil]}

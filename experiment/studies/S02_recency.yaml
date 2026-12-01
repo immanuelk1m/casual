@@ -13,7 +13,6 @@ defaults:
   block_b_self_lags: false
   hac_lag: 4
 arms:
-  - {name: e01_alpha05}
   - {name: e01_alpha10, alpha: 0.10}
   - {name: hac_uniform, ci_test: hac}
   - {name: hac_h52, ci_test: hac, half_life: 52}
