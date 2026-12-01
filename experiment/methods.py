@@ -699,12 +699,15 @@ def fit_window(values, names, b_indices, config):
                         continue
                     for k in range(1, lag + 1):
                         candidates[i, -k] = "-?>" if method == "pcmci_plus" else "o?>"
-        result = getattr(model, run_name)(
-            tau_min=0,
-            tau_max=lag,
-            pc_alpha=config["alpha"],
-            link_assumptions=assumptions,
-        )
+        run_kwargs = {
+            "tau_min": 0,
+            "tau_max": lag,
+            "pc_alpha": config["alpha"],
+            "link_assumptions": assumptions,
+        }
+        if method == "lpcmci" and config.get("max_p_global") is not None:
+            run_kwargs["max_p_global"] = config["max_p_global"]
+        result = getattr(model, run_name)(**run_kwargs)
         graph = result["graph"]
         if graph.shape != (len(names), len(names), lag + 1):
             raise ValueError(f"Unexpected graph shape: {graph.shape}")

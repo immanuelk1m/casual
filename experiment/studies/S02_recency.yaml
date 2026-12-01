@@ -1,8 +1,8 @@
 study: S02_recency
 defaults:
-  commodity: copper
-  input_profile: legacy_copper
-  snapshot: a9621b5fee0583d24a4096f3b6cfc5c4261ea5d1
+  commodities: [copper, corn, gold, oil, wheat]
+  input_profile: workbook
+  snapshot: null
   evaluation: recency
   window: 78
   alpha: 0.05

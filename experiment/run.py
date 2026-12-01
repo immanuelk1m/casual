@@ -78,6 +78,7 @@ DEFAULTS = {
     "jobs": 6,
     "hac_lag": 4,
     "half_life": None,
+    "max_p_global": None,
     "snapshot": None,
     "simulations": False,
 }
@@ -132,6 +133,9 @@ def validate_config(config):
     half_life = config["half_life"]
     if half_life is not None and (not np.isfinite(half_life) or half_life <= 0):
         raise ValueError("half_life must be positive or null")
+    max_p_global = config["max_p_global"]
+    if max_p_global is not None and (type(max_p_global) is not int or max_p_global < 1):
+        raise ValueError("max_p_global must be a positive integer or null")
 
 
 def parse_commodities(value):
