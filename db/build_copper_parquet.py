@@ -8,7 +8,7 @@ M/Q rows anchor at the reference-period end (A: month end, Jan-1 rows year end),
 dt_basis=publication) at dt. W rows (non-publication) then move `weekly_lag_nominal` weeks later, to the
 release week (dt is the reporting-period end). Daily series take the week's last value (aligned with the
 Friday-close copper return; GPR stays a weekly mean for corn/gold, copper takes its last value too); `__release_actual` takes the week's last release; other rows in a week are averaged, then LOCF.
-Every `__release_actual` column gets a `<col>__is_release` 0/1 column: 1 if a release fell in week t.
+Every column (except `__release_forecast`) gets a `<col>__is_release` 0/1 column: 1 if an observation fell in week t.
 Run: uv run db/build_copper_parquet.py [out.parquet]
 """
 import sys
@@ -28,19 +28,22 @@ COLUMNS = [  # = sheet tab '구리 요인 빈도': col_name frequency >= Q3(8.5)
     "Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury",
     "Com_SHFE_Cu_Inv",
     "Com_EPU_Gpr_Daily_Gprd",
-    "lme_daily_copper_live_warrants_tonnes",
     "Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel",
     "Com_Econ_CN_pmi_mfg__release_actual",
-    "Com_PMI_Manufacturing_HSBC_China__release_actual",
     "Com_CME_Cu_inv",
     "Com_Fed_H10_EX_CNY_USD",
-    "Com_Econ_CN_industrial_prod_yoy__release_actual",
     "Com_Copper_Import_China__release_actual",
+    "Com_PMI_Manufacturing_HSBC_China__release_actual",
+    "lme_daily_copper_live_warrants_tonnes",
     "Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual",
-    "Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All",
     "Macro_FRED_US_10Y_Treasury_Yield",
     "Com_Copper_Prod_Peru_gov__release_actual",
     "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct__release_actual",
+    "Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual",
+    "Com_Econ_CN_industrial_prod_yoy__release_actual",
+    "Com_Econ_US_cpi_mom__release_actual",
+    "Com_Econ_US_ism_manufacturing_pmi_official__release_actual",
+    "Com_Petronet_Daily_Crude_Brent_Spot_USD_BBL",
 ]
 EXTRA = [  # consensus for rate variables: notebook scatter x = actual - forecast (2026-11-30)
     "Com_Econ_CN_industrial_prod_yoy__release_forecast",
@@ -90,7 +93,7 @@ def build(name: str, cols: list[str], fronts: tuple[str, ...] = (), mean_daily=M
         last = daily_close or c.endswith("__release_actual")  # 2+ releases in a week (FAS catch-up): latest report
         s = df.groupby("week").value.agg("last" if last else "mean")
         out[c] = s.reindex(s.index.union(out.index)).ffill().reindex(out.index)
-        if c.endswith("__release_actual"):
+        if not c.endswith("__release_forecast"):  # 1 = a DB observation landed in week t (round 23: every exogenous column)
             out[f"{c}__is_release"] = out.index.isin(s.index).astype(int)
     out.reset_index().to_parquet(out_path, index=False)
     print(f"{out_path}: {out.shape[0]} weeks x {out.shape[1]} cols, {out.index.min().date()}~{out.index.max().date()}")

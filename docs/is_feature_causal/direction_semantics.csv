@@ -1,11 +1,6 @@
 tab,variable,요인,n,expect,basis,note
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,구리 시장 참여자 투기 과열,2,1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,구리 시장 투기세력 매수세,2,1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,구리 시장 투자자금 유입,1,1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,구리 투기 심리 강화,1,1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,금속시장 투자자금 유입,1,1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,투자펀드 산업금속 포지션 청산,2,-1,x,
-구리,Com_CFTC_Disaggregated_Combined_Copper_Managed_Money_Net_Long_Positions_All,헤지펀드 투자자금 유입,1,1,x,
+구리,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 비농업 고용 증가폭 예상 상회,4,1,surprise,
+구리,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 비농업 고용 증가폭 예상 하회,3,-1,surprise,
 구리,Com_CME_Cu_inv,COMEX 구리 재고 증가,17,1,x,
 구리,Com_CME_Cu_inv,미국 구리 재고 증가,5,1,x,
 구리,Com_Copper_Import_China__release_actual,중국 구리 수입 감소,17,-1,x,
@@ -42,13 +37,20 @@ tab,variable,요인,n,expect,basis,note
 구리,Com_Econ_CN_industrial_prod_yoy__release_actual,중국 1월과 2월 산업생산 증가율 예상 하회,1,-1,surprise,
 구리,Com_Econ_CN_industrial_prod_yoy__release_actual,중국 산업생산 예상 상회,4,1,surprise,
 구리,Com_Econ_CN_industrial_prod_yoy__release_actual,중국 산업생산 증가율 예상 하회,2,-1,surprise,
-구리,Com_Econ_CN_industrial_prod_yoy__release_actual,중국 산업생산 지표 부진,8,-1,x,
-구리,Com_Econ_CN_industrial_prod_yoy__release_actual,중국 산업생산·소매판매·고정자산투자 지표 부진,4,-1,x,
 구리,Com_Econ_CN_pmi_mfg__release_actual,중국 공식 제조업 PMI 소폭 상승으로 위축 완화,1,1,x,PMI 상승
 구리,Com_Econ_CN_pmi_mfg__release_actual,중국 공식 제조업 PMI 예상 하회,2,-1,surprise,
 구리,Com_Econ_CN_pmi_mfg__release_actual,중국 공식 제조업 PMI 하락으로 확장세 둔화,2,-1,x,PMI 하락
 구리,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 위축,6,-1,level50,위축 = 50 미만
 구리,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 확장,14,1,level50,확장 = 50 초과
+구리,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 상승률 예상 상회,2,1,surprise,
+구리,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 상승세 둔화,2,-1,prev,직전 발표 대비 둔화
+구리,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 예상 밖 하락,1,-1,actual,발표값 부호
+구리,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 전월비 상승세 가속,1,1,prev,직전 발표 대비 확대
+구리,Com_Econ_US_cpi_mom__release_actual,휘발유값 상승에 따른 미국 소비자물가 상승세 가속,1,1,prev,직전 발표 대비 확대
+구리,Com_Econ_US_ism_manufacturing_pmi_official__release_actual,미국 ISM 제조업 PMI 6개월 연속 위축,1,-1,level50,위축 = 50 미만
+구리,Com_Econ_US_ism_manufacturing_pmi_official__release_actual,미국 ISM 제조업 PMI 예상 하회,4,-1,surprise,
+구리,Com_Econ_US_ism_manufacturing_pmi_official__release_actual,미국 ISM 제조업 PMI 위축 지속,1,-1,x,
+구리,Com_Econ_US_ism_manufacturing_pmi_official__release_actual,미국 ISM 제조업 활동 확장,1,1,level50,확장 = 50 초과
 구리,Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual,미 연준 기준금리 25bp 인상,3,1,x,FOMC 인상 결정
 구리,Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual,미 연준 기준금리 50bp 인하,4,-1,x,FOMC 인하 결정
 구리,Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual,미 연준 기준금리 50bp 인하 후 경기침체 우려,1,-1,x,FOMC 인하 결정
@@ -58,7 +60,6 @@ tab,variable,요인,n,expect,basis,note
 구리,Com_Fed_H10_EX_CNY_USD,중국 위안화 강세,12,-1,x,현지통화 강세 = USD당 현지통화 하락
 구리,Com_Fed_H10_EX_CNY_USD,중국 위안화 약세,9,1,x,현지통화 강세 = USD당 현지통화 하락
 구리,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 고금리 장기화 전망 속 미 국채 2년물 상승,1,1,x,긴축적 기대 → 금리 상승
-구리,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 고금리 기조 지속 전망,10,1,x,긴축적 기대 → 금리 상승
 구리,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 기대 강화,27,1,x,금리 기대 문구
 구리,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 기대 약화,10,-1,x,금리 기대 문구
 구리,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 인상 종료 기대,2,-1,x,완화적 기대 → 금리 하락
@@ -87,19 +88,14 @@ tab,variable,요인,n,expect,basis,note
 구리,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 차이신 제조업 PMI 50.0으로 하락,3,-1,x,
 구리,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 차이신 제조업 PMI 50.9로 하락,1,-1,x,
 구리,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 차이신 제조업 PMI 6개월 연속 위축,1,-1,level50,위축 = 50 미만
-구리,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 차이신 제조업 PMI 호조,8,1,x,
+구리,Com_Petronet_Daily_Crude_Brent_Spot_USD_BBL,국제 원유 시장 가격 하락,7,-1,x,
 구리,Com_SHFE_Cu_Inv,SHFE 구리 재고 감소,25,-1,x,
 구리,Com_SHFE_Cu_Inv,SHFE 구리 재고 증가,27,1,x,
 구리,Com_SHFE_Cu_Inv,중국 구리 재고 감소,5,-1,x,
-구리,Com_Westmetall_LME_Copper_Stock,LME 구리 공급 과잉 우려,1,1,x,공급 과잉
-구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 감소,92,-1,x,
-구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 감소로 공급 부족 우려,1,-1,x,재고 부족
+구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 감소,104,-1,x,
 구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 주간 증가,1,1,x,
-구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 증가,142,1,x,
-구리,Com_Westmetall_LME_Copper_Stock,LME 구리 현물 공급 부족,1,-1,x,재고 부족
-구리,Com_Westmetall_LME_Copper_Stock,LME 아시아 창고 구리 재고 증가,1,1,x,
+구리,Com_Westmetall_LME_Copper_Stock,LME 구리 재고 증가,147,1,x,
 구리,Com_Westmetall_LME_Copper_Stock,구리 시장 재고 증가,3,1,x,
-구리,Com_Westmetall_LME_Copper_Stock,글로벌 구리 재고 부족,1,-1,x,재고 부족
 구리,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 상승,10,1,x,
 구리,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,315,1,x,
 구리,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세 완화,1,-1,x,강세 완화
@@ -107,17 +103,7 @@ tab,variable,요인,n,expect,basis,note
 구리,fed_h10_nominal_broad_dollar_index_daily,미 달러화 상승분 반납,1,-1,x,강세 완화
 구리,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,292,-1,x,
 구리,lme_daily_copper_live_warrants_tonnes,LME 구리 가용 재고 감소,10,-1,x,
-구리,lme_daily_copper_live_warrants_tonnes,LME 구리 가용 재고 부족,1,-1,x,재고 부족
 구리,lme_daily_copper_live_warrants_tonnes,LME 구리 가용 재고 증가,4,1,x,
-구리,lme_daily_copper_live_warrants_tonnes,LME 구리 재고 감소,15,-1,x,
-구리,lme_daily_copper_live_warrants_tonnes,LME 구리 재고 증가,5,1,x,
-구리,lme_daily_copper_live_warrants_tonnes,LME 구리 현물 공급 부족,4,-1,x,재고 부족
-구리,lme_daily_copper_live_warrants_tonnes,LME 미국 지정창고 구리 재고 증가,1,1,x,
-구리,lme_daily_copper_live_warrants_tonnes,글로벌 구리 재고 부족,2,-1,x,재고 부족
-옥수수,Com_Barchart_Cash_National_Soybean_Index,미국 대두 선물 가격 강세,67,1,x,
-옥수수,Com_Barchart_Cash_National_Soybean_Index,미국 대두 선물 가격 약세,45,-1,x,
-옥수수,Com_Barchart_Cash_National_Soybean_Index,미국 대두 전국 현물지수 상승,1,1,x,
-옥수수,Com_Barchart_Cash_National_Soybean_Index,미국 대두·대두박·대두유 선물 동반 하락,1,-1,x,
 옥수수,Com_Conab_Brazil_Corn_Production_Estimate_Million_Tonnes,브라질 신작 옥수수 생산 전망 전년 대비 감소,1,-1,yoy,
 옥수수,Com_Conab_Brazil_Corn_Production_Estimate_Million_Tonnes,브라질 옥수수 생산 전망 하향,9,-1,x,
 옥수수,Com_Conab_Brazil_Corn_Production_Estimate_Million_Tonnes,브라질 옥수수 생산 증가,16,1,x,
@@ -128,7 +114,6 @@ tab,variable,요인,n,expect,basis,note
 옥수수,Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day,미국 에탄올 생산 역대 최고치,1,1,x,
 옥수수,Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day,미국 에탄올 생산 전주 대비 증가,1,1,x,
 옥수수,Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day,미국 에탄올 생산 증가,57,1,x,
-옥수수,Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day,미국 에탄올용 옥수수 수요 증가,1,1,x,
 옥수수,Com_EIA_Oil_Weekly_U_S_Oxygenate_Plant_Production_Of_Fuel_Ethanol_Thousand_Barrels_Per_Day,미국 주간 연료 에탄올 생산량 증가,1,1,x,
 옥수수,Com_EPU_Gpr_Daily_Gprd,8월 흑해 항만 주변 충돌 격화,1,1,x,확전·공격·차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,러시아 우크라이나 항만 공격 일시 중단,1,-1,x,공격 보류·자제·해제 → 위험 하락
@@ -139,10 +124,7 @@ tab,variable,요인,n,expect,basis,note
 옥수수,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 흑해 안전 항행 합의,2,-1,x,평화·완화 → 위험 하락
 옥수수,Com_EPU_Gpr_Daily_Gprd,러시아와 우크라이나 국지적 휴전과 흑해 평화 기대,1,-1,x,평화·완화 → 위험 하락
 옥수수,Com_EPU_Gpr_Daily_Gprd,러시아와 우크라이나 평화회담 가능성 보도,1,-1,x,평화·완화 → 위험 하락
-옥수수,Com_EPU_Gpr_Daily_Gprd,러시아의 우크라이나 상호 기반시설 공격 중단 제안 거부,1,-1,x,공격 보류·자제·해제 → 위험 하락
-옥수수,Com_EPU_Gpr_Daily_Gprd,미국 대통령의 대이란 합의안 검토,2,-1,x,평화·완화 → 위험 하락
 옥수수,Com_EPU_Gpr_Daily_Gprd,미국 이란 군사적 긴장 완화 기대,1,-1,x,위험 완화
-옥수수,Com_EPU_Gpr_Daily_Gprd,미국 이란 협상 진전 발표와 프리덤 작전 중단,1,1,x,평화·협상 차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,미국·이란 군사 충돌,5,1,x,확전·공격·차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,미국·이란 호르무즈 해협 안전 통항 합의 임박,1,-1,x,공격 보류·자제·해제 → 위험 하락
 옥수수,Com_EPU_Gpr_Daily_Gprd,미국·이란 휴전 협의 진전 부재,1,1,x,평화·협상 차질 → 위험 상승
@@ -161,89 +143,56 @@ tab,variable,요인,n,expect,basis,note
 옥수수,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 봉쇄,1,1,x,확전·공격·차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 통항 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,후티 홍해 상선 공격,1,1,x,확전·공격·차질 → 위험 상승
-옥수수,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 차질,4,1,x,평화·협상 차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 협정 연장,1,-1,x,평화·완화 → 위험 하락
 옥수수,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 협정 연장 불확실,3,1,x,평화·협상 차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,흑해 공격 지속,1,1,x,확전·공격·차질 → 위험 상승
 옥수수,Com_EPU_Gpr_Daily_Gprd,흑해 러시아·우크라이나 군사 충돌 확대 우려 완화,1,-1,x,위험 완화
-옥수수,Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week,미국 옥수수 수출 호조,47,1,x,
-옥수수,Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week,미국 옥수수 수출검사 부진,15,-1,x,
-옥수수,Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_CORN_Current_Week,미국 옥수수 수출검사 호조,31,1,x,
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,멕시코 미국산 옥수수 구매,1,1,x,구매 = 판매 증가
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,미국 구곡 옥수수 수출 판매 증가,1,1,prev,판매 수준(양수) 대신 직전 발표 대비
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,미국 신곡 옥수수 수출 판매 호조,1,1,prev,판매 수준(양수) 대신 직전 발표 대비
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,미국 옥수수 멕시코·미공개 목적지 수출 판매 호조,1,1,prev,판매 수준(양수) 대신 직전 발표 대비
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,미국 옥수수 수출 부진,12,-1,prev,판매 수준(양수) 대신 직전 발표 대비
-옥수수,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_CORN_Unmilled_401_Weekly_Net_Sales__release_actual,미국 옥수수 수출 호조,121,1,prev,판매 수준(양수) 대신 직전 발표 대비
-옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 구곡 기말재고 전망 하향 예상,1,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 과다,2,1,x,
+옥수수,Com_USDA_NASS_QuickStats_CORN_CONDITION_MEASURED_IN_PCT_GOOD_EXCELLENT,미국 옥수수 작황 등급 상승,5,1,x,
+옥수수,Com_USDA_NASS_QuickStats_CORN_CONDITION_MEASURED_IN_PCT_GOOD_EXCELLENT,미국 옥수수 작황 등급 유지,3,0,x,변화 없음
+옥수수,Com_USDA_NASS_QuickStats_CORN_CONDITION_MEASURED_IN_PCT_GOOD_EXCELLENT,미국 옥수수 작황 등급 하락,6,-1,x,
+옥수수,Com_USDA_NASS_Quickstats_CORN_Progress_Measured_IN_PCT_Planted,미국 옥수수 파종 진전,17,1,x,파종 진도 증가
 옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 전망 상향,2,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 전망 하향,86,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 전망 하향 예상,3,-1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Ending_Stocks_Latest_Projected_Level,미국 옥수수 기말재고 증가,60,1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level,미국 옥수수 수출 부진,6,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Exports_Latest_Projected_Level,미국 옥수수 수출 호조,36,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 생산 전망 상향,58,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 생산 전망 하향,35,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 총생산 전망 상향 예상,1,1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Production_Latest_Projected_Level,미국 옥수수 풍작 전망,3,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미 농무부 미국 옥수수 단수 전망 하향,1,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 기록적 단수 전망,1,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 단수 상승,24,1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 단수 양호,1,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 단수 전망 상향,1,1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 단수 전망 하향,6,-1,x,
 옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 단수 하락 전망,8,-1,x,
-옥수수,Com_USDA_WASDE_U_S_Corn_Yield_Latest_Projected_Level,미국 옥수수 역대 최고 단수,1,1,x,
 옥수수,Com_USDA_WASDE_World_Corn_Ending_Stocks_Latest_Projected_Level,미국·세계 옥수수 기말재고 증가 전망,1,1,x,
 옥수수,Com_USDA_WASDE_World_Corn_Ending_Stocks_Latest_Projected_Level,세계 옥수수 기말재고 감소,44,-1,x,
 옥수수,Com_USDA_WASDE_World_Corn_Ending_Stocks_Latest_Projected_Level,세계 옥수수 기말재고 전망 상향,38,1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,WTI 원유 현물 가격 상승,5,1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,국제 원유 가격 상승,27,1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,국제 원유 가격 하락,59,-1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 WTI 원유 선물 가격 상승,6,1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 WTI 원유 선물 가격 하락,10,-1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 WTI 원유 현물 가격 급등,1,1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 WTI 원유 현물 가격 하락,1,-1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 WTI 원유 현물 주간 가격 하락,1,-1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 원유 시장 가격 상승,1,1,x,
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국 원유 시장 가격 하락,2,-1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,미국·이스라엘과 이란 간 군사 충돌,1,1,x,유가 상승 요인
 옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,에너지 현물시장 원유·휘발유·난방유 가격 상승,1,1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 가격 하락,28,-1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 근월물 가격 고점 근접,1,1,x,유가 상승 요인
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 근월물 가격 상승,17,1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 근월물 가격 상승분 반납,1,-1,x,강세 완화
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 근월물 조정 매수,1,1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원유 선물시장 매도세,5,-1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,원자재 시장 가격 상승,1,1,x,
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,이스라엘·이란 군사 충돌,2,1,x,유가 상승 요인
-옥수수,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,이스라엘·이란 긴장 완화,1,-1,x,
 옥수수,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,205,1,x,
 옥수수,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,113,-1,x,
 옥수수,fed_h10_nominal_broad_dollar_index_daily,미 연준 금리 인상 이후 달러 강세,1,1,x,
-옥수수,fed_h10_nominal_broad_dollar_index_daily,미 연준 기준금리 인상 전망,1,1,x,
+옥수수,oil_front,미국 WTI 원유 선물 가격 상승,6,1,x,
+옥수수,oil_front,미국 WTI 원유 선물 가격 하락,10,-1,x,
+옥수수,oil_front,원유 선물시장 가격 하락,28,-1,x,
+옥수수,oil_front,원유 선물시장 근월물 가격 상승,17,1,x,
+옥수수,oil_front,원유 선물시장 근월물 가격 상승분 반납,1,-1,x,강세 완화
 옥수수,wheat_front,미국 겨울밀 선물 가격 강세,10,1,x,
 옥수수,wheat_front,미국 밀 선물 가격 강세,67,1,x,
 옥수수,wheat_front,미국 연질적색 겨울밀 선물 가격 강세,11,1,x,
 옥수수,wheat_front,밀 선물시장 가격 강세,15,1,x,
-옥수수,wheat_front,밀 선물시장 곡물 선물 대비 가격 강세,1,1,x,
 금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 고용 증가세 가속,1,1,prev,직전 발표 대비 확대
 금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 고용 증가세 둔화,9,-1,prev,직전 발표 대비 둔화
-금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 노동시장 냉각,1,-1,prev,직전 발표 대비 둔화
 금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 비농업 고용 증가,5,1,x,
 금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 비농업 고용 증가폭 예상 상회,68,1,surprise,
 금,Com_BLS_CES_Total_Nonfarm_Employment_Monthly_Change_Persons__release_actual,미국 비농업 고용 증가폭 예상 하회,66,-1,surprise,
 금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 생산자물가 상승률 둔화,27,-1,prev,직전 발표 대비 둔화
-금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 생산자물가 상승률 예상 상회,32,1,surprise,
-금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 생산자물가 상승률 예상 하회,24,-1,surprise,
 금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 생산자물가 상승세 가속,1,1,prev,직전 발표 대비 확대
 금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 생산자물가지수 상승,9,1,actual,발표값 부호
-금,Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual,미국 인플레이션 둔화,2,-1,prev,직전 발표 대비 둔화
-금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,ICE 브렌트유 선물 매도세,1,-1,x,
-금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,NYMEX 원유 선물 가격 하락,2,-1,x,
-금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,미국 WTI 원유 가격 상승,3,1,x,
-금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,에너지시장 가격 상승,1,1,x,
 금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,원유시장 가격 상승,114,1,x,
 금,Com_EIA_Daily_Europe_Brent_Spot_Price_FOB_USD_Per_Barrel,원유시장 가격 하락,116,-1,x,
 금,Com_EPU_Gpr_Daily_Gprd,가자지구 병원 폭격,1,1,x,확전·공격·차질 → 위험 상승
@@ -282,8 +231,6 @@ tab,variable,요인,n,expect,basis,note
 금,Com_EPU_Gpr_Daily_Gprd,미국의 베네수엘라 제재 대상 유조선 봉쇄 명령,8,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,미국의 우크라이나 지원 축소 우려,1,1,x,평화·협상 차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,미국의 이란 유조선 나포,1,1,x,확전·공격·차질 → 위험 상승
-금,Com_EPU_Gpr_Daily_Gprd,미국의 이란 핵무기 보유 반대,1,1,x,확전·공격·차질 → 위험 상승
-금,Com_EPU_Gpr_Daily_Gprd,미국의 이스라엘·이란 전쟁 개입 검토,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,미국의 중간선거 전 대이란 공격 자제 발언,1,-1,x,공격 보류·자제·해제 → 위험 하락
 금,Com_EPU_Gpr_Daily_Gprd,미국의 호르무즈 해협 해상 봉쇄,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,미국의 후티 공습,3,1,x,확전·공격·차질 → 위험 상승
@@ -347,7 +294,6 @@ tab,variable,요인,n,expect,basis,note
 금,Com_EPU_Gpr_Daily_Gprd,인도·파키스탄 휴전,6,-1,x,평화·완화 → 위험 하락
 금,Com_EPU_Gpr_Daily_Gprd,중국·대만 양안 긴장 고조,2,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,중동 분쟁의 이란 확전 우려,1,1,x,확전·공격·차질 → 위험 상승
-금,Com_EPU_Gpr_Daily_Gprd,중동 원유 공급 차질,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,투자자 중동 무력 분쟁 우려,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,트럼프 대통령 가자지구 미군 파병 가능성 언급,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,트럼프 대통령 대이란 호르무즈 해협 재개방 최후통첩,7,1,x,평화·협상 차질 → 위험 상승
@@ -358,13 +304,8 @@ tab,variable,요인,n,expect,basis,note
 금,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 군사 충돌,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 상선 공격 재개,1,1,x,평화·협상 차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 선박 통항 차단,5,1,x,확전·공격·차질 → 위험 상승
-금,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 원유 수송 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,후티의 사우디아라비아 해상 봉쇄 위협,4,1,x,확전·공격·차질 → 위험 상승
 금,Com_EPU_Gpr_Daily_Gprd,후티의 홍해 사우디 연계 선박 위협,7,1,x,확전·공격·차질 → 위험 상승
-금,Com_Econ_US_cpi_mom__release_actual,미국 근원 소비자물가 상승률 둔화,1,-1,prev,직전 발표 대비 둔화
-금,Com_Econ_US_cpi_mom__release_actual,미국 근원 소비자물가 상승률 예상 상회,2,1,surprise,
-금,Com_Econ_US_cpi_mom__release_actual,미국 근원 소비자물가 상승률 예상 하회,2,-1,surprise,
-금,Com_Econ_US_cpi_mom__release_actual,미국 근원 소비자물가 상승률 확대,1,1,prev,직전 발표 대비 확대
 금,Com_Econ_US_cpi_mom__release_actual,미국 물가 상승률 예상 하회,1,-1,surprise,
 금,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 상승률 둔화,18,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가 상승률 예상 부합,19,0,surprise,예상 부합
@@ -375,13 +316,10 @@ tab,variable,요인,n,expect,basis,note
 금,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가지수 예상 밖 하락,3,-1,actual,발표값 부호
 금,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가지수 전월 대비 보합,3,0,actual,변화 없음
 금,Com_Econ_US_cpi_mom__release_actual,미국 소비자물가지수 전월 대비 하락,3,-1,actual,발표값 부호
-금,Com_Econ_US_cpi_mom__release_actual,미국 인플레이션 둔화,5,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_cpi_mom__release_actual,미국 전체·근원 소비자물가 상승률 예상 상회,1,1,surprise,
 금,Com_Econ_US_cpi_mom__release_actual,미국 전체·근원 소비자물가 상승률 예상 하회,3,-1,surprise,
-금,Com_Econ_US_cpi_yoy__release_actual,미국 근원 소비자물가 상승률 둔화,2,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_cpi_yoy__release_actual,미국 소비자물가 상승률 둔화,30,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_cpi_yoy__release_actual,미국 소비자물가 상승률 확대,4,1,prev,직전 발표 대비 확대
-금,Com_Econ_US_cpi_yoy__release_actual,미국 소비자물가지수 상승,4,1,actual,발표값 부호
 금,Com_Econ_US_cpi_yoy__release_actual,미국 인플레이션 둔화,9,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_cpi_yoy__release_actual,미국 전체·근원 소비자물가 상승률 둔화,1,-1,prev,직전 발표 대비 둔화
 금,Com_Econ_US_ism_manufacturing_pmi_official__release_actual,미국 ISM 제조업지수 예상 상회,9,1,surprise,
@@ -401,30 +339,25 @@ tab,variable,요인,n,expect,basis,note
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 기준금리 추가 인하 기대,2,-1,x,금리 기대 문구
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 매파적 통화정책 기조,6,1,x,긴축적 기대 → 금리 상승
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 비둘기파적 통화정책 발언,1,-1,x,완화적 기대 → 금리 하락
-금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 저금리 기조,1,-1,x,완화적 기대 → 금리 하락
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 최종 기준금리 상향 전망,1,1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미 연준 통화긴축 완화 전망,1,-1,x,완화적 기대 → 금리 하락
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미국 국채 수익률 상승,1,1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,미국 국채 수익률 하락,4,-1,x,
-금,Com_Home_Treasury_Gov_Daily_Treasury_Par_Yield_Curve_Rates_2_Year_Treasury,워시 미 연준 의장 물가 안정 복원 의지 강조,1,1,x,긴축적 기대 → 금리 상승
 금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 상승,104,1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,미국 실질금리 하락,2,-1,x,
 금,Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS,채권시장 실질수익률 상승,4,1,x,
 금,Com_WGC_Weekly_Gold_ETF_Global_Inflows_Net_Flows_USD,금 ETF 투자자금 유입,153,1,x,
 금,Com_WGC_Weekly_Gold_ETF_Net_Flows_USD,금 ETF 투자자금 순유입 둔화,2,-1,prev,유입 규모 축소
 금,Com_WGC_Weekly_Gold_ETF_Net_Flows_USD,금 ETF 투자자금 유출,112,-1,x,
-금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 노동시장 냉각,2,1,x,노동시장 냉각 = 청구 증가
 금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 신규 실업수당 청구 감소,41,-1,x,
 금,Macro_DOL_US_Initial_Claims_SA_Persons,미국 신규 실업수당 청구 증가,49,1,x,
 금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 상승,555,1,x,
 금,Macro_FRED_US_10Y_Treasury_Yield,미국 국채 수익률 하락,355,-1,x,
-금,Macro_PBOC_China_Gold_Reserves_Million_Troy_Ounces__release_actual,중앙은행 금 매입,93,1,x,
+금,barchart_com.SPX,미국 주식시장 주가 하락,39,-1,x,
 금,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,1380,1,x,
 금,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,1301,-1,x,
-금,fed_h10_nominal_broad_dollar_index_daily,외환시장 미 달러화 매수 수요,1,1,x,
-금,fed_h10_nominal_broad_dollar_index_daily,투자자 안전자산용 미 달러화 선호,4,1,x,달러 수요
 WTI,Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,미국 원유 재고 감소,89,-1,x,
-WTI,Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,미국 원유 재고 증가,73,1,x,
+WTI,Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,미국 원유 재고 증가,70,1,x,
 WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 감소,43,-1,x,
 WTI,Com_BakerHughes_Baker_Hughes_North_America_Rotary_Rig_Count_U_S_Oil,미국 원유 시추기 수 증가,3,1,x,
 WTI,Com_EIA_Oil_Weekly_Cushing_OK_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Weekly_Difference_Million_Barrels,미국 쿠싱 원유 재고 감소,84,-1,x,
@@ -433,8 +366,6 @@ WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Thousand_Bar
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Thousand_Barrels,미국 원유 재고 증가,2,1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Weekly_Difference_Million_Barrels,미국 원유 재고 감소,414,-1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Excluding_SPR_Of_Crude_Oil_Weekly_Difference_Million_Barrels,미국 원유 재고 증가,340,1,x,
-WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Crude_Oil_In_SPR_Weekly_Difference_Million_Barrels,미국 전략비축유 재고 감소,7,-1,x,
-WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Crude_Oil_In_SPR_Weekly_Difference_Million_Barrels,미국 전략비축유 재비축 계획,8,1,x,재비축 = SPR 증가
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Distillate_Fuel_Oil_Weekly_Difference_Million_Barrels,미국 증류유 재고 감소,32,-1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Distillate_Fuel_Oil_Weekly_Difference_Million_Barrels,미국 증류유 재고 증가,24,1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Ending_Stocks_Of_Total_Gasoline_Weekly_Difference_Million_Barrels,미국 휘발유 재고 감소,52,-1,x,
@@ -445,10 +376,8 @@ WTI,Com_EIA_Oil_Weekly_U_S_Exports_Of_Crude_Oil_Thousand_Barrels_Per_Day,미국 
 WTI,Com_EIA_Oil_Weekly_U_S_Field_Production_Of_Crude_Oil_Thousand_Barrels_Per_Day,미국 원유 생산 증가,97,1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Percent_Utilization_Of_Refinery_Operable_Capacity_Percent,미국 정유시설 가동률 상승,15,1,x,
 WTI,Com_EIA_Oil_Weekly_U_S_Percent_Utilization_Of_Refinery_Operable_Capacity_Percent,미국 정유시설 가동률 하락,10,-1,x,
-WTI,Com_EPU_Gpr_Daily_Gprd,CPC 원유 공급 차질,6,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,UAE 아부다비 석유 저장시설 드론 피격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,UAE 유조선 피격,3,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,UAE 푸자이라 석유시설 화재 발생,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,UAE·후티 휴전 합의,2,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,UAE의 대이란 경제 관계 단절,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,WTI 원유 선물 전쟁 위험 프리미엄 상승,7,1,x,확전·공격·차질 → 위험 상승
@@ -460,28 +389,22 @@ WTI,Com_EPU_Gpr_Daily_Gprd,가자지구·레바논 전선 확전 우려,1,1,x,�
 WTI,Com_EPU_Gpr_Daily_Gprd,걸프 지역 군사 충돌,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,걸프 지역 미국·이란 군사 긴장 고조,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,걸프 해역 해상운송 보험료 상승,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,네타냐후의 대미 이란 재공습 요청 보도,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아 바그너그룹 무장반란 종료,1,-1,x,공격 보류·자제·해제 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,러시아 원유 공급 차질 우려 완화,1,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아 원유 수출시설 피격,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아 핵무기 사용 우려,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,러시아 핵무기 운용 교리 변경,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 에너지시설 공격 중단 합의,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 에너지시설 상호 공격,9,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 전쟁 격화,169,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 전쟁 교착,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 평화 협상 진전,47,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 휴전 기대 약화,30,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 흑해·아조프해 교전 확대,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아·중동 석유시설 드론 공격 취약성 부각,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,러시아·중동·나이지리아·베네수엘라 원유 공급 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아의 대우크라이나 보복 위협,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아의 우크라이나 기반시설 공격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아의 우크라이나 분리 지역 승인·병력 파견,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,러시아의 우크라이나 에너지시설 공격,4,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,리비아 동부 의원들의 평화회담 불참,1,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미 국무부 중동 대사관 외교관 복귀 준비,3,-1,x,공격 보류·자제·해제 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,미 국무장관의 중동 군사 개입 자제 요청,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,미 슈머 상원 원내대표의 중동 분쟁 확대 우려,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미 재무부의 이란산 원유 운송 제재,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·EU의 러시아 석유 부문 신규 제재,1,1,x,확전·공격·차질 → 위험 상승
@@ -497,7 +420,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 종전·핵협상 시한 종료,1,1,x,
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 평화 협상 진전,259,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 평화 협상 진전 불확실성,2,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 평화 협상 차질,62,1,x,평화·협상 차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 평화협정 체결 시한 임박,1,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 핵협상 난항,34,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 핵협상 진전,16,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 호르무즈 해협 교전 재개,8,1,x,평화·협상 차질 → 위험 상승
@@ -507,7 +429,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 호르무즈 해협 통제권 갈등,1
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 휴전 연장,28,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이란 휴전 유지 불확실성,18,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이스라엘·이란 핵 갈등 고조,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,미국·이스라엘과 이란의 교전 규모·기간 불확실성,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이스라엘과 이란의 군사 충돌 레바논 확산,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이스라엘과 이란의 군사 충돌 완화 기대,1,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,미국·이스라엘과 이란의 전쟁 장기화 우려,3,1,x,확전·공격·차질 → 위험 상승
@@ -552,16 +473,12 @@ WTI,Com_EPU_Gpr_Daily_Gprd,베네수엘라 원유 수출 봉쇄,17,1,x,확전·�
 WTI,Com_EPU_Gpr_Daily_Gprd,베네수엘라·가이아나 관계 긴장 지속,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,베이루트 헤즈볼라 고위 지휘관 피살,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,북한의 러시아 파병 가능성,4,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,브렌트유 선물 두바이유 스왑 대비 프리미엄 확대,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,브렌트유 시장 위험 프리미엄 상승,4,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디 동서 송유관 피격,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디 송유관 피격 우려 완화,1,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디 아람코 본사 대피,1,1,x,철수·대피 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,사우디 왕세자의 중동 분쟁 대화 우선 촉구,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디 홍해 원유 수송 위협,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디·UAE의 예멘 분쟁 관련 갈등,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,사우디·쿠웨이트의 미군 기지 사용 제한 해제,1,-1,x,공격 보류·자제·해제 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,사우디·쿠웨이트의 미군 기지·영공 사용 제한 해제,3,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디·튀르키예·파키스탄의 대이란 호르무즈 통항 협상 재개 추진,1,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디·후티 분쟁 격화,11,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디·후티 평화 회담 진행,1,-1,x,평화·완화 → 위험 하락
@@ -569,9 +486,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,사우디의 예멘 남부 분리주의 세력 공습
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디의 후티 공격,4,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,사우디의 후티 무기 요격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,서방 동맹국의 러시아 에너지 수출 추가 제재 우려,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,세계 에너지 공급 차질,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,세계 원유 공급 부족 우려,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,세계 원유 공급 차질 우려,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,세계 원유시장 미국·이란 전쟁 프리미엄 상승,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,세계 원유시장 중동 위험 프리미엄 상승,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,세계 원유시장 지정학적 위험 프리미엄 상승,14,1,x,확전·공격·차질 → 위험 상승
@@ -585,7 +499,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,오만 인근 유조선 피격,2,1,x,확전·공격·
 WTI,Com_EPU_Gpr_Daily_Gprd,요르단 주둔 미군기지 피격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나 비상사태 선포,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나 정부기관 사이버 공격 피해,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나·중동 원유 공급 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 군기지 공격,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 본토 공격,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 석유시설 공격,89,1,x,확전·공격·차질 → 위험 상승
@@ -594,22 +507,16 @@ WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 정유시설 공격,150,
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 항만 공격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 항만 공격 중단,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,우크라이나의 흑해·아조우해 선박·수출시설 드론 공격 확대,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,원유 거래자 미국·이란 확전 위험 재평가,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,원유 선물 베네수엘라 위험 프리미엄 반영,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 미국·이란 군사 충돌 위험 프리미엄 축소,4,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 이스라엘·이란 전쟁 위험 프리미엄 축소,1,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 이스라엘·하마스 전쟁 위험 프리미엄 상승,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 중동 전쟁 위험 프리미엄 축소,4,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 투자자 미국·이스라엘과 이란의 확전 우려,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 홍해 우회 항로 적응,3,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,원유시장 홍해 테러 위험 프리미엄 축소,1,-1,x,위험 완화
-WTI,Com_EPU_Gpr_Daily_Gprd,이란 군사 보복 능력 유지,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 당국 시위 진압 완화,1,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 반정부 시위 확대,2,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,이란 석유시설 피해 제한,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 에너지시설 피격 우려,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,이란 원유 공급 차질 우려,5,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,이란 원유 공급 차질 우려 완화,1,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 전쟁 종식 기대 약화,2,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 전쟁 지역 해상 운임 상승,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이란 전쟁 확전 우려,10,1,x,확전·공격·차질 → 위험 상승
@@ -686,7 +593,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘·헤즈볼라 확전 우려,16,1,x,확�
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘·헤즈볼라 휴전 합의,42,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 가자지구 공격 연기,2,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 가자지구 지상전 개시 우려,2,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 골란고원 피격 대응 제한 방침,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 라파 공격 우려,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 시리아 주재 이란 영사관 공격,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 예멘 후티 공습,1,1,x,확전·공격·차질 → 위험 상승
@@ -703,36 +609,23 @@ WTI,Com_EPU_Gpr_Daily_Gprd,이스라엘의 호르무즈 해협 개방 지원,1,-
 WTI,Com_EPU_Gpr_Daily_Gprd,인도·파키스탄 군사 충돌,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,인도양 유조선 피격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,정유업계 호르무즈 해협 분쟁 조기 종결 기대,1,-1,x,공격 보류·자제·해제 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,중국의 대이란 후티 무장활동 억제 요청,3,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,중국의 미국·이란 휴전 협상 참여,1,-1,x,평화·완화 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,중국의 호르무즈 해협 개방 촉구,1,-1,x,평화·완화 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,중동 에너지 공급 차질,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,중동 에너지시설 피격 우려 완화,1,-1,x,위험 완화
-WTI,Com_EPU_Gpr_Daily_Gprd,중동 에너지시설 피해,12,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,중동 원유 공급 차질 우려,27,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,중동 원유 공급 차질 우려 완화,13,-1,x,위험 완화
-WTI,Com_EPU_Gpr_Daily_Gprd,중동 원유 운송비 상승,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,중동 해상 운송로 위협 고조,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,중동 해역 선박 피격,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,중동 해역 유조선 피격,4,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,중동·러시아 정유시설 가동 차질 장기화,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,카자흐스탄 원유시설 피격,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,카타르 LNG 시설 피격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,카타르·파키스탄의 미국·이란 갈등 중재,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,카타르의 미국·이란 분쟁 중재,3,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,쿠웨이트 미사일·드론 피격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 미국 호르무즈 해협 통제 주장,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 우크라이나 전쟁 종전 시한 설정,3,1,x,평화·협상 차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 이란 핵무장 금지·호르무즈 개방 요구,1,-1,x,평화·완화 → 위험 하락
-WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 이란 핵합의 시한 설정,4,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 이란 호르무즈 재개방 제안 불만 표명,1,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 이란 호르무즈 해협 재개방 합의 연장 거부,1,1,x,평화·협상 차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,트럼프의 중동 에너지시설 공격 자제 촉구,2,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,파키스탄·이란 중동 분쟁 평화 협의 진전,1,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,파키스탄의 미국·이란 분쟁 중재,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,페르시아만 미군 함정 배치·이란 미사일 훈련 발표,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,페르시아만 선박 피격,6,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,페르시아만 원유 공급 차질 우려,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,폴란드의 러시아 드론 격추,7,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,프랑스·이탈리아와 이란의 선박 통항 협상,2,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,하마스 지도자 피살,2,1,x,확전·공격·차질 → 위험 상승
@@ -756,17 +649,13 @@ WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 선박 통항 회피,3,1,x,평화
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 선박 통항료 부과 계획,5,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 선박 피격,49,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 선박 항법 신호 교란,1,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 원유 공급 차질 우려,87,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 원유 공급 차질 우려 완화,4,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 원유 위험 프리미엄 축소,4,-1,x,위험 완화
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 원유 인프라 위협,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 기뢰 접촉 폭발,4,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 안전 통과,1,-1,x,공격 보류·자제·해제 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 통항 위협,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 통항 차질,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 폭발,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 피격,22,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 유조선 화재 발생,3,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 재개방 기대,119,-1,x,평화·완화 → 위험 하락
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 재개방 기대 약화,15,1,x,평화·협상 차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 전쟁 위험 상승,1,1,x,확전·공격·차질 → 위험 상승
@@ -774,8 +663,6 @@ WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 해상 운송 위협 증가,2,1,x
 WTI,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 화물선 피격,2,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,홍해 선박 운항 차질,17,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,홍해 선박 통항 봉쇄,3,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,홍해 원유 공급 차질 우려,5,1,x,확전·공격·차질 → 위험 상승
-WTI,Com_EPU_Gpr_Daily_Gprd,홍해·호르무즈 원유 수송 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 바브엘만데브 해협 공격,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 바브엘만데브 해협 사우디 원유 수송 봉쇄 선언,1,1,x,확전·공격·차질 → 위험 상승
 WTI,Com_EPU_Gpr_Daily_Gprd,후티의 바브엘만데브 해협 통제 강화,1,1,x,확전·공격·차질 → 위험 상승
@@ -799,8 +686,6 @@ WTI,Com_Econ_CN_pmi_mfg__release_actual,중국 제조업 활동 확장,11,1,leve
 WTI,Com_Econ_US_cb_consumer__release_actual,미국 소비자신뢰지수 하락,19,-1,x,
 WTI,Com_Econ_US_cpi_yoy__release_actual,미국 물가상승률 둔화,28,-1,prev,직전 발표 대비 둔화
 WTI,Com_Econ_US_ism_pmi__release_actual,미국 제조업 활동 위축,31,-1,level50,위축 = 50 미만
-WTI,Com_Econ_US_nonfarm_payrolls__release_actual,미국 고용시장 강세,1,1,x,
-WTI,Com_Econ_US_nonfarm_payrolls__release_actual,미국 고용시장 둔화,1,-1,prev,직전 발표 대비 둔화
 WTI,Com_Econ_US_nonfarm_payrolls__release_actual,미국 비농업 고용 증가폭 예상 상회,12,1,surprise,
 WTI,Com_Econ_US_nonfarm_payrolls__release_actual,미국 비농업 고용 증가폭 예상 하회,12,-1,surprise,
 WTI,Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual,미 연준 기준금리 동결,12,0,x,변화 없음
@@ -808,27 +693,23 @@ WTI,Com_GACC_Crude_Petroleum_Oils_Major_Import_Commodities_In_Quantity_And_Value
 WTI,Com_GACC_Crude_Petroleum_Oils_Major_Import_Commodities_In_Quantity_And_Value_Current_Month_Quantity__release_actual,중국 원유 수입 증가,33,1,x,
 WTI,Com_NBS_China_Output_Of_Processing_Volume_Of_Crude_Oil_Current_Period__release_actual,중국 원유 정제량 감소,6,-1,x,
 WTI,Com_NBS_China_Output_Of_Processing_Volume_Of_Crude_Oil_Current_Period__release_actual,중국 원유 정제량 증가,9,1,x,
-WTI,Com_OPEC_Saudi_Arabia_Crude_Production_Secondary_Sources_Mbd__release_actual,사우디 원유 감산 연장,5,-1,x,
-WTI,Com_OPEC_Saudi_Arabia_Crude_Production_Secondary_Sources_Mbd__release_actual,사우디 원유 추가 증산 가능성,15,1,x,
 WTI,Com_OPEC_Total_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC 원유 생산 증가,20,1,x,
-WTI,Com_OPEC_Total_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 감산,5,-1,x,
 WTI,Com_OPEC_Total_DoC_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 감산,10,-1,x,
-WTI,Com_OPEC_Total_DoC_Crude_Production_Secondary_Sources_Mbd__release_actual,OPEC+ 원유 증산 계획,33,1,x,
+WTI,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 제조업 활동 위축,4,-1,level50,위축 = 50 미만
+WTI,Com_PMI_Manufacturing_HSBC_China__release_actual,중국 제조업 활동 확장,4,1,level50,확장 = 50 초과
 WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 상향,12,1,x,
 WTI,Macro_IEA_OMR_World_Oil_Demand_Growth_Forecast_Mbd,IEA 원유 수요 전망 하향,35,-1,x,
-WTI,argaam_aramco_osp_arab_light_asia_usd_bbl__release_actual,사우디 아시아향 원유 판매가격 인상,20,1,x,
+WTI,Oil_EIA_Monthly_US_Crude_Oil_Field_Production_Thousand_Barrels_Per_Day__release_actual,미국 원유 생산 감소,2,-1,x,
+WTI,Oil_EIA_Monthly_US_Crude_Oil_Field_Production_Thousand_Barrels_Per_Day__release_actual,미국 원유 생산 증가,6,1,x,
+WTI,argaam_aramco_osp_arab_light_asia_usd_bbl__release_actual,사우디 아시아향 원유 판매가격 인상,19,1,x,
 WTI,barchart_com.SPX,미국 주식시장 주가 강세,52,1,x,
 WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,331,1,x,
 WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 밀,Com_Barchart_Cash_National_Corn_Index,옥수수 시장 가격 상승,74,1,x,
 밀,Com_EC_Cereals_TAXUD_Exports_Common_Wheat_Weekly_Flow_Tonnes,EU 연질밀 수출 감소,19,-1,x,
 밀,Com_EC_Cereals_TAXUD_Exports_Common_Wheat_Weekly_Flow_Tonnes,EU 연질밀 수출 증가,2,1,x,
-밀,Com_EPU_Gpr_Daily_Gprd,러시아 농산물 수출 제한 완화,1,-1,x,공격 보류·자제·해제 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,러시아 병력 동원령 발표,2,1,x,확전·공격·차질 → 위험 상승
-밀,Com_EPU_Gpr_Daily_Gprd,러시아 핵 위협 완화,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,러시아 핵무기 사용 기준 완화,2,1,x,평화·협상 차질 → 위험 상승
-밀,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 곡물 공급 차질 예상보다 경미,1,-1,x,공격 보류·자제·해제 → 위험 하락
-밀,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 밀 공급 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 에너지시설 공격 일시 중단 합의,4,-1,x,공격 보류·자제·해제 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 전쟁 격화,79,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,러시아·우크라이나 평화협상 기대,21,-1,x,평화·완화 → 위험 하락
@@ -858,19 +739,16 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 밀,Com_EPU_Gpr_Daily_Gprd,밀 시장 전쟁 위험 프리미엄 재반영,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,서방의 우크라이나 군사 지원,2,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,아조프해 해운 차질,1,1,x,확전·공격·차질 → 위험 상승
-밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 곡물 대체 수출로 확보 기대,1,-1,x,평화·완화 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 곡물시설 공격 완화 기대,1,-1,x,위험 완화
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 안보 보장 협의,1,-1,x,평화·완화 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 오데사 공습 발생,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 카호우카 댐 붕괴,1,1,x,확전·공격·차질 → 위험 상승
-밀,Com_EPU_Gpr_Daily_Gprd,우크라이나 항만 정상 운영,2,-1,x,공격 보류·자제·해제 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나의 대러 미사일 공격,8,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 공군기지 공격,3,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 선박 공격,16,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아 항만 공격,7,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,우크라이나의 러시아행 선박 위협,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,이란 내 공습 발생,1,1,x,확전·공격·차질 → 위험 상승
-밀,Com_EPU_Gpr_Daily_Gprd,이란 전쟁 종전 전망 혼조,1,-1,x,평화·완화 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,이스라엘·이란 군사 충돌,2,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,이스라엘·헤즈볼라 교전 격화,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,이스라엘군 가자 북부 주민 대피 명령,2,1,x,확전·공격·차질 → 위험 상승
@@ -883,7 +761,6 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 밀,Com_EPU_Gpr_Daily_Gprd,홍해 선박 피격,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,홍해 해운 차질,2,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 재개 기대,12,-1,x,평화·완화 → 위험 하락
-밀,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 차질,6,1,x,평화·협상 차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 협정 연장,31,-1,x,평화·완화 → 위험 하락
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 협정 연장 불확실성,21,1,x,평화·협상 차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 곡물 수출 협정 종료,15,1,x,평화·협상 차질 → 위험 상승
@@ -893,22 +770,17 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 수출 인프라 피해,1,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 항만·선박 공격,20,1,x,확전·공격·차질 → 위험 상승
 밀,Com_EPU_Gpr_Daily_Gprd,흑해 해역 기뢰 부설 우려,2,1,x,확전·공격·차질 → 위험 상승
-밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,국제 브렌트유 가격 하락,1,-1,x,
-밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,미국 원유 선물 가격 반등,2,1,x,
 밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,미국 원유 시장 가격 하락,1,-1,x,
-밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,상품시장 가격 강세,1,1,x,
 밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,원유 시장 가격 상승,55,1,x,
 밀,Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL,원유 시장 가격 하락,82,-1,x,
 밀,Com_USDA_AMS_Grains_Inspected_And_Or_Weighed_For_Export_WHEAT_Current_Week,미국 밀 수출 검사량 증가,23,1,x,
 밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Export,미국 밀 수출 감소,63,-1,x,
 밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Export,미국 밀 수출 증가,23,1,x,
-밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Net_Sales,미국 밀 수출 판매 부진,117,-1,prev,판매 수준(양수) 대신 직전 발표 대비
-밀,Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Net_Sales,미국 밀 수출 판매 호조,63,1,prev,판매 수준(양수) 대신 직전 발표 대비
 밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 개선,24,1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_Condition_Good_Excellent_Percent,미국 봄밀 작황 악화,18,-1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_PROGRESS_MEASURED_IN_PCT_PLANTED,미국 봄밀 파종 진행,17,1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_SPRING_EXCL_DURUM_PROGRESS_MEASURED_IN_PCT_PLANTED,미국 작물 파종 진행,1,1,x,
-밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 개선,43,1,x,
+밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 개선,40,1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent,미국 겨울밀 작황 악화,58,-1,x,
 밀,Com_USDA_NASS_QuickStats_WHEAT_WINTER_Harvest_Progress_Percent,미국 겨울밀 수확 진행,48,1,x,
 밀,Com_USDA_NASS_Quickstats_WHEAT_STOCKS_Measured_IN_BU__release_actual,미국 밀 기말재고 증가,18,1,x,
@@ -940,7 +812,6 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 커피,Com_EPU_Gpr_Daily_Gprd,러시아의 우크라이나 침공,16,1,x,확전·공격·차질 → 위험 상승
 커피,Com_EPU_Gpr_Daily_Gprd,미국·이란 외교 긴장 완화,5,-1,x,위험 완화
 커피,Com_EPU_Gpr_Daily_Gprd,미국·콜롬비아 대통령 상호 강경 발언,1,1,x,확전·공격·차질 → 위험 상승
-커피,Com_EPU_Gpr_Daily_Gprd,아시아발 유럽행 커피 운송 차질 우려,1,1,x,확전·공격·차질 → 위험 상승
 커피,Com_EPU_Gpr_Daily_Gprd,이란 전쟁 발발,4,1,x,확전·공격·차질 → 위험 상승
 커피,Com_EPU_Gpr_Daily_Gprd,이스라엘·하마스 무력 충돌,2,1,x,확전·공격·차질 → 위험 상승
 커피,Com_EPU_Gpr_Daily_Gprd,호르무즈 해협 봉쇄,23,1,x,확전·공격·차질 → 위험 상승
@@ -951,10 +822,8 @@ WTI,fed_h10_nominal_broad_dollar_index_daily,미 달러화 약세,273,-1,x,
 커피,Com_Fed_H10_EX_BRL_USD,미 달러화 브라질 헤알화 대비 강세,13,1,x,
 커피,Com_Fed_H10_EX_BRL_USD,브라질 헤알화 강세,205,-1,x,현지통화 강세 = USD당 현지통화 하락
 커피,Com_Fed_H10_EX_BRL_USD,브라질 헤알화 약세,207,1,x,현지통화 강세 = USD당 현지통화 하락
-커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 구커피 재고 인증 재제출 금지,11,-1,x,인증 재고 감소 요인
 커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 아라비카 재고 감소,513,-1,x,
 커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,ICE 아라비카 재고 증가,216,1,x,
-커피,Com_ICE_Coffee_C_Certified_Stocks_Bags,세계 커피 재고 부족,3,-1,x,인증 재고 감소 요인
 커피,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,국제 원유시장 가격 상승,10,1,x,
 커피,Oil_EIA_Cushing_WTI_Spot_Price_Daily_USD_Per_Barrel,국제 원유시장 가격 하락,14,-1,x,
 커피,fed_h10_nominal_broad_dollar_index_daily,미 달러화 강세,95,1,x,

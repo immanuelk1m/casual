@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-- `db/` contains Python builders for the copper, corn, gold, oil (WTI), wheat, and coffee weekly Parquet datasets. Each builder keeps exactly the variables in the answer sheet's `<탭> 요인 빈도` tab (col_name frequency ≥ Q3). It also holds the generated datasets and the `answer.xlsx` reference workbook.
+- `db/` contains Python builders for the copper, corn, gold, oil (WTI), wheat, and coffee weekly Parquet datasets. Each builder keeps exactly the variables in the answer sheet's `<탭> 요인 빈도` tab (col_name frequency ≥ Q3). Every exogenous column gets a `<col>__is_release` flag (a DB observation fell in that week). It also holds the generated datasets and the `answer.xlsx` reference workbook.
 - `experiment/` contains the rolling-window CLI in `run.py`, shared preprocessing and evaluation in `pipeline.py`, and the Tigramite methods in `methods.py`. Study YAMLs define defaults and named arms in `studies/`. `S01_baseline` maps E01–E08 and `S02_recency` maps the five E09 configurations.
 - `docs/` contains commodity issue notes, release-date evidence, feature-audit notebooks, and the scripts supporting those audits. The six-tab answer audit lives in `docs/is_feature_causal/final_audit/`.
 
@@ -18,7 +18,7 @@
 
 Use four spaces for Python indentation, `snake_case` for functions and variables, and uppercase names for constants. Follow the existing `build_<commodity>_parquet.py` and experiment study YAML patterns. Keep source-series identifiers exact and preserve the Sunday week key and the pairing of `__release_actual` with its `__is_release` flag.
 
-Validate data changes by rebuilding the affected commodity and checking schema, date coverage, release flags, and return alignment. After any answer-sheet edit, run `uv run docs/is_feature_causal/check_direction.py <commodity>`: every notebook edge row must agree with its `direction_semantics.csv` expectation (100%). Regenerate that table with `direction_semantics.py` when new (variable, 요인) pairs appear. For experiment changes, run `python -m compileall -q experiment` and the affected study arm. Check the resolved settings, input hashes, and successful, untestable, and failed window counts. The repository uses these checks in place of a configured automated test suite.
+Validate data changes by rebuilding the affected commodity and checking schema, date coverage, release flags, and return alignment. After any answer-sheet edit, run `uv run docs/is_feature_causal/check_direction.py <commodity>`: every notebook edge row must agree with its `direction_semantics.csv` expectation (100%). The checker reads release weeks from those flags and rejects a release older than one publication cycle as missing data. Backfill a genuine gap only in an existing `value` series, and log each value with its source in `docs/is_feature_causal/db_backfill_r23.csv`. Regenerate that table with `direction_semantics.py` when new (variable, 요인) pairs appear. For experiment changes, run `python -m compileall -q experiment` and the affected study arm. Check the resolved settings, input hashes, and successful, untestable, and failed window counts. The repository uses these checks in place of a configured automated test suite.
 
 ## Commits and Pull Requests
 

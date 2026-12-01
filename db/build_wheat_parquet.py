@@ -9,7 +9,6 @@ from build_copper_parquet import build
 COLUMNS = [  # = sheet tab '밀 요인 빈도' (col_name frequency >= Q3 in the 밀 answer tab, by frequency, 2026-11-30, 20차)
     "fed_h10_nominal_broad_dollar_index_daily",
     "Com_EPU_Gpr_Daily_Gprd",
-    "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Net_Sales",
     "Com_Petronet_Daily_Crude_WTI_Spot_USD_BBL",
     "Com_USDA_NASS_QuickStats_WHEAT_WINTER_Condition_Good_Excellent_Percent",
     "Com_USDA_FAS_Export_Sales_Weekly_Historical_Data_ALL_WHEAT_107_Weekly_Export",

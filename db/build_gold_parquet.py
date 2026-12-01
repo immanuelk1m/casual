@@ -18,12 +18,12 @@ COLUMNS = [  # = sheet tab '금 요인 빈도' (col_name frequency >= Q3 in the 
     "Com_FRED_Federal_Funds_Target_Range_Upper_Limit__release_actual",
     "Com_WGC_Weekly_Gold_ETF_Net_Flows_USD",
     "Com_Home_Treasury_Gov_Daily_Treasury_Real_Yield_Curve_Rates_10_Year_TIPS",
-    "Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual",
-    "Macro_PBOC_China_Gold_Reserves_Million_Troy_Ounces__release_actual",
     "Macro_DOL_US_Initial_Claims_SA_Persons",
     "Com_Econ_US_retail_sales_mom__release_actual",
-    "Com_Econ_US_cpi_yoy__release_actual",
     "Com_Econ_US_ism_manufacturing_pmi_official__release_actual",
+    "Com_Econ_US_cpi_yoy__release_actual",
+    "barchart_com.SPX",
+    "Com_BLS_PPI_Final_Demand_MoM_Pct__release_actual",
 ]
 EXTRA = [  # consensus for rate variables: notebook scatter x = actual - forecast (2026-11-30)
     "Com_Econ_US_cpi_mom__release_forecast",

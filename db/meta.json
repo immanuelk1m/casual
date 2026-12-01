@@ -1,0 +1,70 @@
+{
+  "version": "1.2",
+  "updated_at": "2026-12-01T09:02:49+09:00",
+  "answer_workbook": {
+    "file": "db/answer.xlsx",
+    "sha256": "2e7085df0dba8e7f03d4eb92f391596275cff8e67a2926f0471874c267238087"
+  },
+  "parquets": {
+    "copper": {
+      "file": "db/copper.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 46,
+      "exog_count": 21,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "36542d6d2ff3089e8f99900d5ff69203c8e9f0c36127b7dd7923d97b7fa06d0a"
+    },
+    "corn": {
+      "file": "db/corn.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 29,
+      "exog_count": 14,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "bef4d446f68abb9ca39ea23048b44dd4516cbcb17660d580775a53fc56089d78"
+    },
+    "gold": {
+      "file": "db/gold.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 39,
+      "exog_count": 17,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "9d28bc1933557b635f4e9b4dbe8fa9f1657520224ba0c87361f9e8547efab8b1"
+    },
+    "oil": {
+      "file": "db/oil.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 60,
+      "exog_count": 27,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "6b69243dc99d95f3749dc31e2cafa3693caf371d05f03faa8c2629c13a9fc360"
+    },
+    "wheat": {
+      "file": "db/wheat.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 47,
+      "exog_count": 22,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "4651a411c28a0c29af2a07039bbeb5b241a1ebf9a5d4867a9e9c906f11d5295f"
+    },
+    "coffee": {
+      "file": "db/coffee.parquet",
+      "db_version": "1.2",
+      "rows": 621,
+      "cols": 17,
+      "exog_count": 7,
+      "date_start": "2015-01-04",
+      "date_end": "2026-11-22",
+      "sha256": "0608b4b52d1c3d013f1ae2991e4e723bddb25ab765b177153540f20f39ecedd0"
+    }
+  }
+}

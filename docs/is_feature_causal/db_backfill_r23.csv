@@ -1,0 +1,6 @@
+col_name,dt,value,source
+Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,2024-09-20,-4.339,https://www.argaam.com/en/article/articledetail/id/1756677
+Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,2024-10-11,-1.58,https://www.argaam.com/en/article/articledetail/id/1761541
+Com_API_WSB_US_Crude_Oil_Stocks_Weekly_Change_MMbbl,2024-10-25,-0.573,https://www.argaam.com/en/article/articledetail/id/1764626
+argaam_aramco_osp_arab_light_asia_usd_bbl__release_actual,2024-04-05,2.0,https://www.spglobal.com/commodityinsights/en/market-insights/latest-news/oil/040824-aramcos-may-asia-bound-crude-osp-hikes-in-line-with-expectations-traders
+argaam_aramco_osp_arab_light_asia_usd_bbl__release_actual,2024-05-05,2.9,https://www.qcintel.com/article/saudi-aramco-hikes-asia-crude-premiums-amid-sour-crude-crunch-24263.html

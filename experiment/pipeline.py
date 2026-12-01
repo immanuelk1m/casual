@@ -3,6 +3,7 @@
 import hashlib
 import io
 import json
+import re
 import sqlite3
 import subprocess
 import warnings
@@ -47,6 +48,11 @@ ANSWER_VARIABLES = [
     "Com_Cochilco_Chile_Copper_Mine_Production_CodelcoElTeniente_Monthly_kMT_Cu",
     "Com_NBS_China_Industrial_Enterprises_Total_Profits_YTD_YoY_Pct",
 ]
+# same as the is_feature_causal notebooks: names of series that already are changes or rates
+CHANGE_PATTERN = re.compile(
+    r"yoy|mom|qoq|annual_rate|change(?!s)|difference|net_sales|net_flows|net_purchases|inflows|outflows|payrolls",
+    re.I,
+)
 B_VARIABLES = {
     "Com_Econ_CN_pmi_mfg",
     "Com_Copper_Import_China",
@@ -161,8 +167,12 @@ def quarterly_production_growth(releases):
     return pd.Series(growth.reindex(quarter).values, index=releases.index)
 
 
-def preprocess(raw, variables, target, close, transformations, release_flags):
-    """Apply the selected series transformations on the original Sunday grid."""
+def preprocess(raw, variables, target, close, transformations, release_flags, published_return=False):
+    """Apply the selected series transformations on the original Sunday grid.
+
+    published_return uses the Parquet's roll-adjusted `<commodity>_front_pct` (= answer 등락률) as the target
+    instead of recomputing it from the front-month close, which jumps at contract rolls.
+    """
     updates = raw[variables].notna() & raw[variables].ne(raw[variables].shift())
     frame = pd.DataFrame(index=raw.index)
     for name in variables:
@@ -185,12 +195,16 @@ def preprocess(raw, variables, target, close, transformations, release_flags):
                 changes = quarterly_production_growth(releases)
             elif method == "release difference":
                 changes = releases.diff()
+            elif method == "release value":  # already a change/rate: the release itself, no second difference
+                changes = releases
             else:
                 changes = 100 * releases.pct_change(fill_method=None)
             frame[name] = 0.0
             frame.loc[series.isna(), name] = np.nan
             frame.loc[changes.index, name] = changes
-    frame[target] = 100 * raw[close].pct_change(fill_method=None)
+    frame[target] = (
+        raw[target] if published_return else 100 * raw[close].pct_change(fill_method=None)
+    )
     common = raw[variables].dropna().index.min()
     if pd.isna(common):
         raise ValueError("No common input history across the selected series")
@@ -273,8 +287,14 @@ def load_inputs(root, config):
         # release flags and differences between releases for release series.
         b_vars = {v for v in variables if v.endswith("__release_actual")}
         frequencies = {v: "release" if v in b_vars else "weekly" for v in variables}
+        # Series that already are changes or rates (weekly differences, net flows, YoY/MoM) are used as
+        # published; differencing them again would feed the model their acceleration.
         transformations = {
-            v: "release difference" if v in b_vars else "weekly difference"
+            v: (
+                ("release value" if CHANGE_PATTERN.search(v) else "release difference")
+                if v in b_vars
+                else ("published_state" if CHANGE_PATTERN.search(v) else "weekly difference")
+            )
             for v in variables
         }
     else:
@@ -314,7 +334,11 @@ def load_inputs(root, config):
     target_audit = pd.DataFrame(
         {
             "raw_return_pct": raw[target],
-            "model_return_pct": 100 * raw[close].pct_change(fill_method=None),
+            "model_return_pct": (
+                raw[target]
+                if profile == "workbook"
+                else 100 * raw[close].pct_change(fill_method=None)
+            ),
             "answer_pct": 100 * answer.groupby("date")["등락률(%)"].first(),
         }
     ).loc[dates]
@@ -324,7 +348,13 @@ def load_inputs(root, config):
     ).where(target_audit.answer_pct.notna())
     flags_for_model = release_flags if profile == "workbook" else {}
     frame, file_updates = preprocess(
-        raw, variables, target, close, transformations, flags_for_model
+        raw,
+        variables,
+        target,
+        close,
+        transformations,
+        flags_for_model,
+        published_return=profile == "workbook",
     )
     return StudyInput(
         raw,
