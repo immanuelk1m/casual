@@ -72,6 +72,7 @@ DEFAULTS = {
     "method": "pcmci_plus",
     "ci_test": "analytic",
     "window": 78,
+    "window_variable_filter": False,
     "tau_max": 1,
     "alpha": 0.05,
     "block_b_self_lags": False,
@@ -82,7 +83,7 @@ DEFAULTS = {
     "snapshot": None,
     "simulations": False,
 }
-OPTIONAL_KEYS = {"parquet", "answer", "tigramite_path"}
+OPTIONAL_KEYS = {"parquet", "answer", "tigramite_path", "eval_start", "eval_end", "scoring"}
 LIBRARIES = (
     "numpy",
     "pandas",
@@ -119,13 +120,25 @@ def validate_config(config):
         raise ValueError(f"Unknown method: {config['method']}")
     if config["evaluation"] not in {"baseline", "recency"}:
         raise ValueError(f"Unknown evaluation: {config['evaluation']}")
+    if config.get("scoring") not in {None, "episodes"}:
+        raise ValueError("scoring must be episodes or omitted")
+    start, end = (config.get(key) for key in ("eval_start", "eval_end"))
+    if start is not None or end is not None:
+        if start is None or end is None:
+            raise ValueError("eval_start and eval_end must be set together")
+        start, end = pd.Timestamp(start), pd.Timestamp(end)
+        if pd.isna(start) or pd.isna(end) or start > end or any(
+            day.day_of_week != 6 or day != day.normalize() or day.tz is not None
+            for day in (start, end)
+        ):
+            raise ValueError("Evaluation bounds must be ordered Sunday dates")
     if config["ci_test"] not in {"analytic", "hac"}:
         raise ValueError(f"Unknown ci_test: {config['ci_test']}")
     if config["ci_test"] == "hac" and config["method"] != "pcmci_plus":
         raise ValueError("E09 HAC requires pcmci_plus")
     if not 0 < config["alpha"] < 1:
         raise ValueError("alpha must be between zero and one")
-    for key in ("block_b_self_lags", "simulations"):
+    for key in ("block_b_self_lags", "simulations", "window_variable_filter"):
         if type(config[key]) is not bool:
             raise ValueError(f"{key} must be a boolean")
     if type(config["hac_lag"]) is not int or config["hac_lag"] < 0:
@@ -264,7 +277,7 @@ def upsert_summary(summary):
 
 def evaluate(data, config, dates, tables):
     truth = data.truth.loc[data.truth.date.isin(dates)]
-    if config["evaluation"] == "baseline":
+    if config["evaluation"] == "baseline" and config.get("scoring") != "episodes":
         output = pipeline.evaluate_baseline(
             truth,
             dates,
@@ -288,7 +301,14 @@ def evaluate(data, config, dates, tables):
 
 def run_arm(study, config, data, provenance, args, git_sha, versions, code_hashes):
     name = config["name"]
-    dates = data.dates[: args.limit_windows]
+    dates = data.dates
+    if "eval_start" in config:
+        start, end = (pd.Timestamp(config[key]) for key in ("eval_start", "eval_end"))
+        requested = pd.date_range(start, end, freq="W-SUN")
+        dates = dates[(dates >= start) & (dates <= end)]
+        if not dates.equals(requested):
+            raise ValueError(f"{config['commodity']}/{name} does not cover the requested Sundays")
+    dates = dates[: args.limit_windows]
     config = {
         **config,
         "tigramite_path": provenance["path"],
@@ -327,12 +347,14 @@ def run_arm(study, config, data, provenance, args, git_sha, versions, code_hashe
         "method",
         "ci_test",
         "window",
+        "window_variable_filter",
         "tau_max",
         "alpha",
         "block_b_self_lags",
         "half_life",
         "hac_lag",
         "evaluation",
+        "max_p_global",
     )
     fit_signature = {
         **{key: config[key] for key in fit_settings},
@@ -384,7 +406,7 @@ def run_arm(study, config, data, provenance, args, git_sha, versions, code_hashe
         )
         arrays, tables = pipeline.graph_tables(data, config, fits)
         evaluation, key_metrics = evaluate(data, config, dates, tables)
-        if config["evaluation"] == "baseline":
+        if config["evaluation"] == "baseline" and config.get("scoring") != "episodes":
             tables["preprocessing"] = pipeline.preprocessing_audit(data)
             impacts = tables["impact_detail"]
             by_frequency = (
@@ -502,7 +524,10 @@ def main():
     for config in configs:
         key = tuple(
             config.get(name)
-            for name in ("commodity", "input_profile", "snapshot", "parquet", "answer")
+            for name in (
+                "commodity", "input_profile", "snapshot", "parquet", "answer",
+                "window_variable_filter",
+            )
         )
         if key not in inputs:
             inputs[key] = pipeline.load_inputs(ROOT, config)
@@ -521,7 +546,7 @@ def main():
             versions,
             code_hashes,
         )
-        if config["evaluation"] == "recency":
+        if config["evaluation"] == "recency" and "eval_start" not in config:
             comparisons.setdefault(key, []).append((inputs[key], output, metrics))
         failed |= metrics["status"] == "failed"
     compare_recency(study, comparisons, args.limit_windows)

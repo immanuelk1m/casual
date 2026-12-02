@@ -167,7 +167,10 @@ def quarterly_production_growth(releases):
     return pd.Series(growth.reindex(quarter).values, index=releases.index)
 
 
-def preprocess(raw, variables, target, close, transformations, release_flags, published_return=False):
+def preprocess(
+    raw, variables, target, close, transformations, release_flags,
+    published_return=False, window_variable_filter=False,
+):
     """Apply the selected series transformations on the original Sunday grid.
 
     published_return uses the Parquet's roll-adjusted `<commodity>_front_pct` (= answer 등락률) as the target
@@ -205,10 +208,12 @@ def preprocess(raw, variables, target, close, transformations, release_flags, pu
     frame[target] = (
         raw[target] if published_return else 100 * raw[close].pct_change(fill_method=None)
     )
-    common = raw[variables].dropna().index.min()
-    if pd.isna(common):
-        raise ValueError("No common input history across the selected series")
-    frame = frame.replace([np.inf, -np.inf], np.nan).loc[common:].astype("float64")
+    if not window_variable_filter:
+        common = raw[variables].dropna().index.min()
+        if pd.isna(common):
+            raise ValueError("No common input history across the selected series")
+        frame = frame.loc[common:]
+    frame = frame.replace([np.inf, -np.inf], np.nan).astype("float64")
     frame.index.name = "dt"
     return frame, updates.reindex(frame.index)
 
@@ -355,6 +360,7 @@ def load_inputs(root, config):
         transformations,
         flags_for_model,
         published_return=profile == "workbook",
+        window_variable_filter=config.get("window_variable_filter", False),
     )
     return StudyInput(
         raw,
@@ -472,6 +478,7 @@ def run_windows(data, config, dates, checkpoint_path, fingerprint, force):
     """Commit each fit as it finishes. Failed fits are retried on the next run."""
     frame = data.frame
     names = list(frame)
+    target_index = names.index(data.target)
     b_indices = {names.index(v) for v in data.b_vars}
     checkpoint_path.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(checkpoint_path)) as db:
@@ -513,6 +520,7 @@ def run_windows(data, config, dates, checkpoint_path, fingerprint, force):
                         names,
                         b_indices,
                         config,
+                        target_index,
                     )
                     for date, key in pending
                 )
@@ -526,13 +534,13 @@ def run_windows(data, config, dates, checkpoint_path, fingerprint, force):
     return [cached[key] for key in date_keys]
 
 
-def _fit_date(key, values, names, b_indices, config):
+def _fit_date(key, values, names, b_indices, config, target_index):
     if __package__:
         from .methods import fit_window
     else:
         from methods import fit_window
 
-    return (key, *fit_window(values, names, b_indices, config))
+    return (key, *fit_window(values, names, b_indices, config, target_index))
 
 
 def graph_tables(data, config, fits):

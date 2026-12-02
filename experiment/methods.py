@@ -644,16 +644,27 @@ def run_simulations(n_jobs=4, null_trials=1024, graph_repetitions=12):
     }
 
 
-def fit_window(values, names, b_indices, config):
+def fit_window(values, names, b_indices, config, target_index):
     """Return status, reason, compressed graph arrays, degeneracies, seconds."""
     started = monotonic()
     values = np.asarray(values)
     if values.shape != (config["window"], len(names)):
         return "untestable", "Incomplete window", None, 0, monotonic() - started
     invalid = ~np.isfinite(values).all(axis=0) | (np.ptp(values, axis=0) == 0)
+    excluded = ""
     if invalid.any():
-        reason = "Missing or constant columns: " + ", ".join(np.asarray(names)[invalid])
-        return "untestable", reason, None, 0, monotonic() - started
+        excluded = ", ".join(np.asarray(names)[invalid])
+        if (
+            not config.get("window_variable_filter", False)
+            or invalid[target_index]
+            or np.count_nonzero(~invalid) < 2
+        ):
+            reason = "Missing or constant columns: " + excluded
+            return "untestable", reason, None, 0, monotonic() - started
+        kept = np.flatnonzero(~invalid)
+        values = values[:, kept]
+        names = [names[index] for index in kept]
+        b_indices = {i for i, original in enumerate(kept) if original in b_indices}
     try:
         path = config.get("tigramite_path")
         if path and (
@@ -718,13 +729,21 @@ def fit_window(values, names, b_indices, config):
             (graph[index, index, 1:] != "").any() for index in b_indices
         ):
             raise AssertionError("Blocked B self-lag found in graph")
+        val, p = result["val_matrix"], result["p_matrix"]
+        if excluded:
+            # Keep saved graphs on the full feature grid used by scoring.
+            shape = (len(invalid), len(invalid), lag + 1)
+            indices = np.ix_(kept, kept, np.arange(lag + 1))
+            full_graph = np.full(shape, "", dtype=graph.dtype)
+            full_val = np.full(shape, np.nan, dtype=val.dtype)
+            full_p = np.full(shape, np.nan, dtype=p.dtype)
+            full_graph[indices], full_val[indices], full_p[indices] = graph, val, p
+            graph, val, p = full_graph, full_val, full_p
         buffer = io.BytesIO()
-        np.savez_compressed(
-            buffer, graph=graph, val=result["val_matrix"], p=result["p_matrix"]
-        )
+        np.savez_compressed(buffer, graph=graph, val=val, p=p)
         return (
             "ok",
-            "",
+            f"Excluded missing or constant columns: {excluded}" if excluded else "",
             buffer.getvalue(),
             getattr(model.cond_ind_test, "degenerate_tests", 0),
             monotonic() - started,

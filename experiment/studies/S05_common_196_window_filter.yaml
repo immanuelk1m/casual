@@ -1,0 +1,32 @@
+study: S05_common_196_window_filter
+defaults:
+  commodities: [copper, corn, gold, oil, wheat]
+  input_profile: workbook
+  snapshot: null
+  eval_start: "2023-01-01"
+  eval_end: "2026-09-27"
+  scoring: episodes
+  evaluation: baseline
+  window: 78
+  window_variable_filter: true
+  alpha: 0.05
+  jobs: 4
+  method: pcmci_plus
+  ci_test: analytic
+  tau_max: 1
+  block_b_self_lags: false
+  max_p_global: 8
+  hac_lag: 4
+arms:
+  - {name: E01}
+  - {name: E02, tau_max: 2}
+  - {name: E03, method: lpcmci}
+  - {name: E04, method: lpcmci, tau_max: 2}
+  - {name: E05, block_b_self_lags: true}
+  - {name: E06, tau_max: 2, block_b_self_lags: true}
+  - {name: E07, method: lpcmci, block_b_self_lags: true}
+  - {name: E08, method: lpcmci, tau_max: 2, block_b_self_lags: true}
+  - {name: e01_alpha10, evaluation: recency, max_p_global: null, alpha: 0.10}
+  - {name: hac_uniform, evaluation: recency, max_p_global: null, ci_test: hac}
+  - {name: hac_h52, evaluation: recency, max_p_global: null, ci_test: hac, half_life: 52}
+  - {name: hac_h26, evaluation: recency, max_p_global: null, ci_test: hac, half_life: 26}
